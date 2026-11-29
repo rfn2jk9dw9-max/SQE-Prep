@@ -153,7 +153,7 @@ def _is_canvas_name(stem: str) -> bool:
     """
     stem = stem.upper()
     return (stem.startswith("SLK") or "PROGRESS TASTER" in stem or "PROGRESS TEST" in stem
-            or (stem.startswith("QUIZZES") and "TASTER" in stem))
+            or (stem.startswith("QUIZZES") and ("TASTER" in stem or "PROGRESS" in stem)))
 
 def clean_text(text):
     """Remove H5P/Canvas icon glyphs and collapse whitespace."""
