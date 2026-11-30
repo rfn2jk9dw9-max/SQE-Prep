@@ -905,10 +905,98 @@ def map_wrong_answers_to_flashcards(wrong_answers: list[dict], why_file: list = 
             }
             if not why:
                 card["nowhy"] = True
+            card.update({"_stem": stem, "_answers": answers, "_labels": labels, "_n": len(cl)})
             cards.append(card)
-        by_key[fkey] = cards
+        by_key[fkey] = _apply_concepts(fkey, cards)
 
     return by_key
+
+
+# ── One card per CONCEPT (Ghita, 29 Nov 2026) ────────────────────────────────
+#
+# Different questions often test the same rule (three Saunders v Vautier
+# scenarios, three "fixed or discretionary trust?" scenarios...). Ghita asked
+# for one card per concept: flashcard_concepts.json groups the questions that
+# test one rule and gives the card a reworded front and the rule on the back.
+# Every wrong answer from every member question is still listed on the back,
+# so the Aug 2026 rule (every wrong answer reaches the flashcards) holds.
+#
+# Members are matched on the question STEM (bigram Dice >= 0.75 against the
+# stored snippet), not on a hash: re-parsing a PDF or resolving against the bank
+# can lengthen a stem, and a hash would silently drop the card out of its
+# concept. A card that matches no concept is shown as before. A concept with a
+# single member is used to repair one card (e.g. a missing correct answer).
+
+CONCEPTS_FILE = "flashcard_concepts.json"
+_CONCEPTS = None
+
+
+def _load_concepts() -> list:
+    global _CONCEPTS
+    if _CONCEPTS is None:
+        p = _HERE / CONCEPTS_FILE
+        _CONCEPTS = []
+        if p.exists():
+            try:
+                _CONCEPTS = json.loads(p.read_text(encoding="utf-8")).get("concepts", [])
+            except Exception as e:
+                print(f"  ⚠ Could not read {CONCEPTS_FILE}: {e}")
+        for c in _CONCEPTS:
+            c["_b"] = [_bigrams(m[:400]) for m in c.get("members", [])]
+    return _CONCEPTS
+
+
+def _concept_for(deck: str, stem: str):
+    B = _bigrams(stem[:400])
+    best = (0.0, None)
+    for c in _load_concepts():
+        if c.get("deck") != deck:
+            continue
+        for M in c["_b"]:
+            if B and M:
+                d = 2 * len(B & M) / (len(B) + len(M))
+                if d >= 0.75 and d > best[0]:
+                    best = (d, c)
+    return best[1]
+
+
+def _apply_concepts(deck: str, cards: list) -> list:
+    groups, order = {}, []
+    for card in cards:
+        c = _concept_for(deck, card["_stem"])
+        k = c["id"] if c else id(card)
+        if k not in groups:
+            groups[k] = (c, [])
+            order.append(k)
+        groups[k][1].append(card)
+    out, merged_in = [], 0
+    for k in order:
+        c, members = groups[k]
+        if c is None:
+            card = members[0]
+        else:
+            n = sum(m["_n"] for m in members)
+            labels = list(dict.fromkeys(l for m in members for l in m["_labels"]))
+            answers = []
+            for m in members:
+                for a in m["_answers"]:
+                    if a != _DEGENERATE_ANSWER and not any(_dice(a, x) >= 0.8 for x in answers):
+                        answers.append(a)
+            times = f" ×{n}" if n > 1 else ""
+            card = {
+                "q": f"⚠ Your mistake{times} — {', '.join(labels)}: {c['front']}",
+                "a": _card_answer_html(answers or [_DEGENERATE_ANSWER], c["rule"], c.get("why", "")),
+                "auto": True,
+            }
+            if not c.get("why"):
+                card["nowhy"] = True
+            merged_in += len(members)
+        for f in ("_stem", "_answers", "_labels", "_n"):
+            card.pop(f, None)
+        out.append(card)
+    if merged_in:
+        print(f"  [concepts] {deck}: {len(cards)} question card(s) → {len(out)} card(s)")
+    return out
 
 
 def _find_matching_bracket(text: str, open_idx: int, open_ch="[", close_ch="]") -> int:
@@ -1365,7 +1453,7 @@ def load_h5p_wrong_answers(tests_dir: Path, cache_file: Path = None) -> list[dic
     """
     sys.path.insert(0, str(SCRIPT_DIR))
     try:
-        from parse_questions import parse_pdf, subject_from_filename
+        from parse_questions import parse_pdf, subject_from_filename, _is_canvas_name
     except ImportError as e:
         print(f"  ⚠ Could not import parser: {e}")
         return []
@@ -1384,8 +1472,13 @@ def load_h5p_wrong_answers(tests_dir: Path, cache_file: Path = None) -> list[dic
     cache_dirty = False
 
     for pdf_path in pdf_paths:
-        if pdf_path.stem.upper().startswith("SLK"):
-            continue   # SLK Canvas PDFs handled separately
+        if pdf_path.stem.upper().startswith("SLK") or _is_canvas_name(pdf_path.stem):
+            # Canvas taster / progress tests are handled by
+            # load_canvas_wrong_answers. Parsing them here with the H5P parser
+            # returns 0 questions AND wrote that 0 into the shared parse cache
+            # over parse_all's good entry (29 Nov 2026: every card from the
+            # FLK2 Progress taster lost its correct answer).
+            continue
 
         subject, paper = subject_from_filename(pdf_path.name)
         source = pdf_path.stem
