@@ -221,6 +221,53 @@
      "picked_feedback": "This gives a conclusion about the individual question rather than stating the general restriction on leading questions in examination-in-chief requested by the question."
     }
    ]
+  },
+  "63f45c23-2002-4e11-bd52-ba552486295b": {
+   "title": "WEAK 1 · Crim Liability · homicide, OAPs, defences · draw 2",
+   "score": "80% 16/20",
+   "captured": "2026-12-03",
+   "mistakes": [
+    {
+     "q": 10,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A person argued with another in a crowded venue. After a brief scuffle, staff separated them. A security employee told the person he was being detained until police arrived. The person pulled away while gripping a heavy glass, which shattered. As the employee took hold of his arm, the person thrust his forearm to break free. The jagged glass edge cut the employee’s forearm, leaving a 3‑centimetre wound requiring sutures. Witnesses heard the person shout, “I’m not getting arrested,” while pushing towards the exit. In an interview, the person said he only wanted to get away and accepted he realised his struggling “might hurt him a bit,” but denied meaning to cause serious injury. Medical notes record a deep laceration to the employee’s forearm with bleeding, but no tendon damage. CCTV shows the struggle lasted a few seconds from the announcement of detention to the injury. Which of the following best states the appropriate charge on these facts?",
+     "picked": "The appropriate charge is s.20 OAPA unlawful wounding/inflicting GBH.",
+     "correct": "The appropriate charge is s.18 OAPA wounding/causing GBH with intent to resist lawful apprehension.",
+     "why": "This is the best option. A 3 cm laceration is a wound (Eisenhower), and the defendant clearly intended to resist detention (“I’m not getting arrested”). For the s.18 resist limb, intent to resist apprehension plus recklessness as to some harm suffices (Morrison; Mowatt). The completed wound satisfies the actus reus.",
+     "picked_feedback": "No. This is viable (wound plus recklessness as to some harm), but it omits the proven specific intent to resist apprehension. Given the facts, s.18 (resist lawful apprehension) is the correct and more serious charge."
+    },
+    {
+     "q": 19,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A person leaves a bar following a brief quarrel with another person. Outside, the other person stands on a concrete pavement near the kerb. The first person grabs the other person’s jacket and forcefully shoves him backwards. The other person falls, strikes his head on the kerb, and bleeds. The shove is deliberate. No weapon is used. The first person walks away immediately. The location is a public pavement adjacent to a road. The injured person later dies from the head injury sustained in the fall. Which of the following best states whether the defendant’s conduct meets the ‘dangerous act’ requirement for unlawful act manslaughter?",
+     "picked": "On these facts, the act is dangerous because the defendant foresaw harm when he shoved the victim.",
+     "correct": "On these facts, the act is dangerous because a sober and reasonable person would foresee some physical harm from forcefully shoving someone onto a hard pavement.",
+     "why": "This is the best option. The objective Church test is met because a sober and reasonable person would foresee a risk of some physical harm from a forceful shove causing a fall onto concrete near a kerb.",
+     "picked_feedback": "No. Dangerousness is assessed objectively under R v Church and DPP v Newbury and Jones; the defendant’s subjective foresight is irrelevant. The question is what a sober and reasonable person would foresee, not what this defendant actually foresaw."
+    },
+    {
+     "q": 9,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "After a domestic argument, a person is punched in the face by a partner who says, “When you come back I’ll smash your face in,” and threatens to upload private images. The person leaves the flat briefly, returns to collect belongings while the partner continues shouting from the kitchen, and, during a renewed confrontation, stabs the partner once with a kitchen knife. A child is asleep in a bedroom. Two hours have elapsed since the initial punch. The person had discovered messages about an affair earlier that day. Which of the following statements best describes the availability of the partial defence of loss of control on these facts?",
+     "picked": "On these facts, the partial defence of loss of control may be available provided the “things said or done” were of an extremely grave character and caused a justifiable sense of being seriously wronged.",
+     "correct": "Loss of control may be available: fear of serious violence is a qualifying trigger, suddenness is not required, and sexual infidelity is ignored as a trigger but can form part of the background.",
+     "why": "This is the best answer. Fear of serious violence is a qualifying trigger (s55(3)); suddenness is not required (s54(2)); and sexual infidelity is excluded as a trigger but may be contextual (R v Clinton).",
+     "picked_feedback": "No. This states one trigger (s55(4)) but omits the fear-of-violence trigger and the rule that the loss need not be sudden, so it is not the best overall statement."
+    },
+    {
+     "q": 14,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A person lived with a partner who had previously struck them during arguments. One evening, during a heated exchange, the partner threatened to harm their child and said the person was worthless. The partner also admitted ongoing sexual infidelity and described explicit encounters. The person left the flat, walked to a nearby friend’s home, and stayed for about an hour. They then returned with a kitchen knife. On returning, the partner continued to shout and repeated the threat. A struggle followed in the kitchen during which the person stabbed the partner once. The person had drunk two beers earlier that evening. Neighbours reported hearing raised voices before the stabbing. The child was not present. Police recovered the knife from the sink and seized the person’s phone and clothing. Which of the following statements best describes the availability of the partial defence of loss of control on these facts?",
+     "picked": "On these facts, returning with a knife after an hour shows a cooling-off period and planning, so s.54(4) automatically excludes loss of control as a revenge killing.",
+     "correct": "Potentially available: fear of serious violence and extremely grave things said/done apply. Sexual infidelity is ignored. No need for suddenness. Excluded if the jury finds revenge.",
+     "why": "Best answer: qualifying triggers arise from fear of serious violence and extremely grave things said/done; sexual infidelity is disregarded as a trigger (s.55(6)(c)); loss need not be sudden (s.54(2)); the defence is excluded if a considered desire for revenge is found (s.54(4)).",
+     "picked_feedback": "Retrieving a knife and the hour's delay are evidence that may suggest planning/revenge, but they do not conclusively prove a considered desire for revenge; whether s.54(4) applies is for the jury."
+    }
+   ]
   }
  }
 }

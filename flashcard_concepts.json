@@ -1428,6 +1428,17 @@
    "members": [
     "An adult is arrested for an offence of theft. The circumstances were that the suspect had entered a local supermarket and stole food to the value of £80. They were chased and detained by the store’s security guard before the police arrived and arrested them. At the police station, the suspect is detained for questioning and, during the interview, denies commission of the offence, alleging misident"
    ]
+  },
+  {
+   "id": "CRMP-youth-with-adult",
+   "deck": "CRMP",
+   "front": "A youth is jointly charged with an adult whose case goes to the Crown Court. Where is the youth tried?",
+   "rule": "The youth STAYS in the YOUTH COURT. The youth is sent to the Crown Court with the adult ONLY IF it is in the INTERESTS OF JUSTICE to try them together. No presumption of joint trial, and an INDICTABLE-ONLY offence does not by itself send the youth up (Crime and Disorder Act 1998 s 51(7)).",
+   "why": "The trap is assuming the youth follows the adult or the offence classification. The Youth Court is the default; joint trial in the Crown Court is the exception and needs an interests of justice finding.",
+   "members": [
+    "A young defendant (who is 17) and an adult co-defendant (who is 19) are being prosecuted together. They are both jointly charged with inflicting grievous bodily harm on victims A and B. The injuries were caused as part of the same fight. The matter is appearing in the magistrates’ court for the first time. The youth defendant will be pleading not guilty, and the adult is as yet undecided. The magi",
+    "A youth defendant (who is 17) is being prosecuted with an adult co- defendant (who is 24) for robbery (an indictable-only offence) of a victim. The prosecution case is that the adult defendant stood watch while the youth defendant threatened the victim with a knife and took their belongings. The adult defendant has denied being involved at all, while the victim claims that the adult defendant put "
+   ]
   }
  ],
  "reviewed": [
@@ -1634,6 +1645,8 @@
   "A contract dispute is progressing through the courts on the multi-track. The claim involves an unpaid delivery note in the sum of £45,000 for some gardening equipment which was provided by a company. The purchaser was not happy with the products supplied which they say are not fit for purpose. There have been no court orders specifically regarding costs budgets but there has been a first CCMC list",
   "A travel agent heard that a former customer has issued a claim against them. However, the travel agent has not received any formal paperwork from either their customer or the court. The customer previously raised a complaint with the travel agent regarding the hotel not being of the advertised standard and regarding building works allegedly taking place nearby. The travel agent believes that the f",
   "A harassment claim involving an office worker and their boss is progressing through the courts. The company where both parties worked is owned by the boss accused of harassment. The boss is accused of making lewd comments and sending inappropriate emails to the office worker over a prolonged period dating back 5 years. The office worker initially followed the company’s internal complaints procedur",
-  "A farmer is storing pesticides in plastic containers on their land. During a freak thunderstorm, a bolt of lightning strikes one of the containers and it splits, causing the pesticides to escape into the neighbouring field. Can the owner of the neighbouring field sue the farmer under the rule in Rylands v Fletcher?"
+  "A farmer is storing pesticides in plastic containers on their land. During a freak thunderstorm, a bolt of lightning strikes one of the containers and it splits, causing the pesticides to escape into the neighbouring field. Can the owner of the neighbouring field sue the farmer under the rule in Rylands v Fletcher?",
+  "A 15-year-old defendant has pleaded guilty to three counts of burglary. The offences were dwelling house burglaries committed at night when the occupants were at home and asleep in bed. The defendant is 16 and has no previous findings of guilt and seems to have been encouraged to commit the offences by another. The Youth Court considers the offences sufficiently serious for a custodial sentence of",
+  "A defendant is 14 years old and has been charged with manslaughter. Where will the defendant make their first appearance?"
  ]
 }
