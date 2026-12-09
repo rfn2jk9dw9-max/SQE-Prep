@@ -268,6 +268,43 @@
      "picked_feedback": "Retrieving a knife and the hour's delay are evidence that may suggest planning/revenge, but they do not conclusively prove a considered desire for revenge; whether s.54(4) applies is for the jury."
     }
    ]
+  },
+  "9d2e35ff-0a08-4268-99ba-de1479c99e64": {
+   "title": "WEAK 2 · Crim Liability · theft, fraud, parties · draw 2",
+   "score": "85% 17/20",
+   "captured": "2026-12-08",
+   "mistakes": [
+    {
+     "q": 2,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A person agrees to stand outside a mobile-phone shop while two acquaintances attempt to snatch a display handset. The person points out a CCTV blind spot near the entrance and stays by the door to whistle if staff approach. One acquaintance removes a handset and heads for the exit. A staff member blocks the doorway. The other acquaintance produces a folding knife, waves it at chest height, and pushes past, causing a superficial cut to the staff member’s hand. The person outside whistles and runs with them down the street. Before leaving home earlier, the person had said he did not want anyone hurt and believed force might be used only if confronted. He did not enter the shop or touch any property. Which of the following best describes the man's liability as a secondary party for the robbery?",
+     "picked": "On these facts, the man is liable as a secondary party to robbery because his lookout role encouraged the offence and he foresaw that force might be used.",
+     "correct": "On these facts, the man's liability for robbery remains to be determined because the prosecution must prove assistance plus intent that the principal commit robbery with its mens rea.",
+     "why": "This is the best option. Under Jogee, assistance must be accompanied by intent to assist the principal’s commission of robbery with its mens rea. His lookout role establishes assistance, but foresight of possible force is evidence of intent, not a substitute for it, and the jury must determine whether he had conditional intent.",
+     "picked_feedback": "No. Foresight that force might be used is insufficient after R v Jogee; it is only evidence from which intent may be inferred. Liability for robbery requires intent to assist or encourage the use of force to steal."
+    },
+    {
+     "q": 8,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A driver agreed to assist two others in a night-time burglary of a jeweller’s. Earlier that day, the driver provided a crowbar and gloves and had previously joined reconnaissance a week earlier. On the night, he drove the others to a rear service lane. Before they left the car, he told them plainly that he was withdrawing, asked for the tools back, and said he would not wait. They refused and walked toward the service door. From within earshot, he shouted that he was not taking part and would not be there. He immediately drove away, removing the getaway vehicle, called one participant’s phone leaving a message urging them to stop, and dialled 999 to report suspicious activity. Minutes later, the two forced the service door and entered the premises. Which of the following best states whether the driver’s withdrawal defeats secondary liability for the burglary by the two entrants?",
+     "picked": "Withdrawal is effective because he clearly communicated withdrawal before the principals entered and removed the getaway; his immediate 999 call further supports reasonable steps.",
+     "correct": "Withdrawal is effective because he unequivocally countermanded participation before entry and took reasonable steps proportionate to his aid by removing transport and urging cessation; success was not required.",
+     "why": "This is the best option. Effective withdrawal requires timely, unequivocal communication and reasonable steps proportionate to prior assistance; removing the getaway car, urging cessation, and calling 999 meet that test, and success is not required (R v O’Flaherty; R v Becerra).",
+     "picked_feedback": "No. This is close but omits the legal test’s emphasis on steps being proportionate to the aid and that success is unnecessary; another option states the full rule more precisely."
+    },
+    {
+     "q": 19,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A man entered a large supermarket during opening hours and walked through the aisles. He selected several high‑value electronic items, removed the packaging from some, and placed these items inside his coat and backpack. He approached the exit door at a brisk pace and was stopped by security staff before he left the store. The concealed items were recovered from his possession during a search on site. Which of the following statements best describes the legal position regarding the man's criminal liability for attempted theft?",
+     "picked": "The man can be liable for attempted theft because he concealed the goods with intent to permanently deprive.",
+     "correct": "The man can be liable for attempted theft as his actions went beyond mere preparation.",
+     "why": "This is the best option. It correctly invokes the s.1 Criminal Attempts Act 1981 test that the defendant must do an act 'more than merely preparatory' to committing the offence. Concealing goods, removing packaging and moving to the exit are factual steps that courts have treated as passing that threshold.",
+     "picked_feedback": "No. Concealment combined with intent to permanently deprive is relevant to mens rea, but concealment alone may still be merely preparatory; the prosecution must show the conduct passed the 'more than merely preparatory' threshold for attempt."
+    }
+   ]
   }
  }
 }

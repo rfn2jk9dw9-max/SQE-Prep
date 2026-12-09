@@ -834,16 +834,46 @@ def _h(t: str) -> str:
 
 
 def _card_answer_html(answers: list, corr: str, why: str) -> str:
-    """Back of a mistake card. 'Correct answer:' must stay the LAST occurrence
-    of that label and the correct text must run up to the next '<' — the
-    page's flCardKey() keys deleted cards on it."""
-    you = (answers[0] if len(answers) == 1 else
-           " | Another time: ".join(answers))
-    out = ('<div class="fc-ans"><div class="fc-corr">✓ Correct answer: ' + _h(corr) + '</div>'
-           '<div class="fc-you">✗ You answered: ' + _h(you) + '</div>')
+    """Back of a mistake card not yet rewritten as a rule card. 'Correct
+    answer:' must stay the LAST occurrence of that label and the correct text
+    must run up to the next '<' — the page's flCardKey() keys deleted cards on
+    it. Ghita (8 Dec 2026) does not want her own wrong answers on the back, so
+    `answers` is no longer shown; the parameter is kept for the callers."""
+    out = '<div class="fc-ans"><div class="fc-corr">✓ Correct answer: ' + _h(corr) + '</div>'
     if why:
         out += '<div class="fc-why"><b>Why:</b> ' + _h(why) + '</div>'
     return out + '</div>'
+
+
+def _rule_card(c: dict, stem: str, times: str, labels: list) -> dict:
+    """A rule card (flashcard_concepts.json entry with `rule_lines`).
+    Front: the question, plus a one-line example for a concept card, or the
+    original question for a single card. Back: the short answer (single
+    cards), the rule as numbered lines, the trap she fell into, any nuance.
+    `kq`/`kc` carry the text the card was keyed on before the rewrite, so
+    flCardKey() keeps her progress and deletions."""
+    head = f"⚠ Your mistake{times} — {', '.join(labels)}: "
+    if c.get("kind") == "single":
+        q = head + (_h(c["question"]) if c.get("question") else stem)
+    else:
+        q = head + _h(c["front"])
+        if c.get("example"):
+            q += '<div class="fc-ex">For example: ' + _h(c["example"]) + '</div>'
+    a = '<div class="fc-ans">'
+    if c.get("answer"):
+        a += '<div class="fc-corr">✓ ' + _h(c["answer"]) + '</div>'
+    a += ('<div class="fc-lbl">Rule</div><ul class="fc-rule">'
+          + ''.join('<li>' + _h(x) + '</li>' for x in c["rule_lines"]) + '</ul>')
+    if c.get("trap"):
+        a += '<div class="fc-trap"><div class="fc-lbl">Your trap</div>' + _h(c["trap"]) + '</div>'
+    if c.get("nuance"):
+        a += '<div class="fc-nu"><div class="fc-lbl">Nuance</div>' + _h(c["nuance"]) + '</div>'
+    a += '</div>'
+    card = {"q": q, "a": a, "auto": True, "cid": c["id"]}
+    lg = c.get("legacy") or {}
+    if lg:
+        card["kq"], card["kc"] = lg.get("q", ""), lg.get("c", "")
+    return card
 
 
 def map_wrong_answers_to_flashcards(wrong_answers: list[dict], why_file: list = None) -> dict[str, list[dict]]:
@@ -983,6 +1013,11 @@ def _apply_concepts(deck: str, cards: list) -> list:
                     if a != _DEGENERATE_ANSWER and not any(_dice(a, x) >= 0.8 for x in answers):
                         answers.append(a)
             times = f" ×{n}" if n > 1 else ""
+            if c.get("rule_lines"):
+                card = _rule_card(c, members[0]["_stem"], times, labels)
+                merged_in += len(members)
+                out.append(card)
+                continue
             card = {
                 "q": f"⚠ Your mistake{times} — {', '.join(labels)}: {c['front']}",
                 "a": _card_answer_html(answers or [_DEGENERATE_ANSWER], c["rule"], c.get("why", "")),

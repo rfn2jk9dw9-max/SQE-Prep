@@ -8,7 +8,10 @@
 
 patch.json: {"add":      [{"card": 3, "concept": "TRUS-unanimity"}],
              "new":      [{"id": "LAND-x", "deck": "LAND", "cards": [4, 7],
-                           "front": "...", "rule": "...", "why": "..."}],
+                           "front": "...", "rule": "...", "why": "...",
+                           "rule_lines": ["...", "..."], "trap": "...",
+                           "example": "...", "nuance": "..."}],
+             # one-question card: "kind": "single", "answer": "...", "rule_lines", "trap"
              "reviewed": [5, 6]}          # stand-alone cards, stop listing them
 Card numbers refer to the last `list` run (saved in .concepts_review_last.json).
 """
@@ -35,6 +38,8 @@ def auto_cards():
         b = s.find(E, a)
         deck = [d for p, d in starts if p < a][-1]
         for c in json.loads("[" + s[a + len(S):b].strip().rstrip(",") + "]"):
+            if c.get("cid"):          # already a rule card
+                continue
             m = re.match(r"⚠ Your mistake(?: ×\d+)? — [^:]+: (.*)", c["q"], re.S)
             if m:
                 out.append((deck, m.group(1), c["a"]))
@@ -77,8 +82,14 @@ def main():
             assert x["id"] not in byid, x["id"]
             mem = [todo[n]["stem"] for n in x["cards"]]
             assert all(todo[n]["deck"] == x["deck"] for n in x["cards"]), x
-            data["concepts"].append({"id": x["id"], "deck": x["deck"], "front": x["front"],
-                                     "rule": x["rule"], "why": x.get("why", ""), "members": mem})
+            c = {"id": x["id"], "deck": x["deck"], "front": x["front"],
+                 "rule": x["rule"], "why": x.get("why", ""), "members": mem}
+            # Rule-card fields (Dec 2026): rule_lines, trap, nuance, example;
+            # for a one-question card also kind="single", answer, question.
+            for k in ("rule_lines", "trap", "nuance", "example", "kind", "answer", "question"):
+                if x.get(k):
+                    c[k] = x[k]
+            data["concepts"].append(c)
         for n in patch.get("reviewed", []):
             data.setdefault("reviewed", []).append(todo[n]["stem"])
         CF.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
