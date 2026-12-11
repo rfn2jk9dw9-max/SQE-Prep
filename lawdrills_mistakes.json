@@ -382,6 +382,134 @@
     }
    ],
    "captured": "2026-12-10"
+  },
+  "9787d9bd-86a8-4711-912b-5a7f908a9767": {
+   "title": "Criminal law & practice · draw 2",
+   "score": "56% 14/25",
+   "captured": "2026-12-11",
+   "mistakes": [
+    {
+     "q": 1,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "subtopic": "Detention rights and time limits (PACE Code C)",
+     "stem": "Police arrested a person on suspicion of burglary. On arrival at a police station, the person immediately asked to consult a solicitor. An officer of inspector rank authorised delaying access to legal advice citing a risk that associates would be alerted and evidence interfered with. Forty minutes later, before any solicitor made contact, two officers began a recorded interview under caution. The person admitted entering the premises and described handling the stolen items. A duty solicitor then arrived during the interview. The officers did not pause to permit consultation. The interview concluded one hour after it began. Which statement best describes the correct basis on which the defence should seek to exclude the interview answers?",
+     "picked": "The defence should treat the serious breach of section 58 PACE as a statutory bar to admission, because the right arose on request.",
+     "correct": "The defence should seek exclusion under section 78 PACE, as the serious breaches involving the Annex B delay and premature interview rendered admission unfair.",
+     "why": "This is the best option. The delay was unlawfully authorised by an inspector (Annex B requires a superintendent), and interviewing before and without permitting consultation breached Code C 6.6. These serious breaches justify discretionary exclusion under s.78 PACE.",
+     "picked_feedback": "No. The right to legal advice arose on request, but breach of s.58 or Code C does not create a statutory bar to admission. Unless s.76 applies, admissibility is determined under the s.78 PACE fairness discretion, assessing the seriousness of the breach and its effect."
+    },
+    {
+     "q": 22,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "subtopic": "Identification procedures (PACE Code D)",
+     "stem": "A complainant reported that an intruder entered a flat at about 20:30. The complainant saw the person face‑to‑face for several seconds in a lit hallway and later described clothing and build. Two days after the report, a friend showed the complainant a social media profile of a person said to be the intruder. The complainant viewed the profile. Police obtained moderate‑quality CCTV from the building. Officers arrested a suspect near his home two days after the incident. The suspect denied involvement. The complainant is available and willing to assist. The police proposed a group identification at a nearby shopping centre; the suspect refused to participate in that procedure. Which of the following statements best describes the appropriate identification procedure now?",
+     "picked": "The police should arrange a confrontation, which requires the suspect's consent and cannot usually proceed without it.",
+     "correct": "The police should arrange a video identification as soon as practicable. Prior uncontrolled viewing does not prevent a formal procedure.",
+     "why": "This is the best option. Code D prefers video identification and requires a formal procedure where identification is disputed and a witness is available, even if there has been prior uncontrolled viewing.",
+     "picked_feedback": "No. Confrontation is an exceptional procedure and generally requires the suspect’s consent; it typically cannot proceed without it."
+    },
+    {
+     "q": 17,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "subtopic": "Advising on police questions and interviews",
+     "stem": "A 17-year-old suspect was detained in relation to aggravated burglary. The custody officer deemed the suspect vulnerable because of her age and a previously diagnosed difficulty in understanding complex language. The suspect's mother attended as the appropriate adult. During the video-recorded interview under caution, the officer posed lengthy, complex questions. The suspect requested a break, saying she was struggling to follow, but the officer continued. The solicitor present raised concerns about the suspect's comprehension and asked for questioning to stop until the officer simplified the questions and allowed a break. The officer permitted only a brief pause and then resumed the interview in the same way. The appropriate adult requested the interview be halted so the suspect could rest and receive clearer explanations but this was refused, and questioning continued with the officer stating delays should be avoided. The suspect agreed to answer a few questions but repeatedly stated she was confused. Throughout, both the solicitor and the appropriate adult renewed their requests for breaks and clarification. Which of the following best describes the duty of the interviewing officer in relation to the interview process with this vulnerable suspect under PACE guidelines?",
+     "picked": "The officer must ensure the suspect understands the questions and should restart or alter the interview to maintain fairness.",
+     "correct": "The officer is required to terminate or suspend the interview until the suspect's needs have been properly addressed.",
+     "why": "This is the best option. On these facts, PACE Code C requires suspension or termination until appropriate safeguards address the suspect's inability to understand and allow the interview to proceed fairly.",
+     "picked_feedback": "No. This option captures the general duty to ensure understanding and adapt questioning, but it fails to require a suspension or halt to address the suspect's persistent confusion in these circumstances."
+    },
+    {
+     "q": 23,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "subtopic": "First hearings and plea before venue",
+     "stem": "A woman is arrested outside a retail store and charged with theft. The prosecution case relies mainly on CCTV footage showing a person removing items from a shelf and placing them in a handbag, but the footage is unclear and does not reveal the person’s face. The woman states she was present in the store but denies taking any items. She has previous convictions for similar offences and expresses anxiety about the consequences of another conviction. The prosecution has not yet served the CCTV or a full list of evidence. The first hearing in the Magistrates' Court is scheduled in two days. A solicitor reviews the initial evidence and observes that key identification details are missing from the file. Further evidence from the prosecution is outstanding. Which of the following is the most appropriate advice for the solicitor to give the client regarding plea at this stage?",
+     "picked": "Recommend requesting an adjournment because service of the complete prosecution case is a legal precondition to taking a plea",
+     "correct": "Advise the client to enter a holding not guilty plea at the first hearing in order to allow time for disclosure and case preparation",
+     "why": "This is the best option. It preserves the client’s position and protects her rights while allowing time for the prosecution’s evidence to be served and for proper case preparation. Here, 'holding' means a not guilty plea reflecting her denial, which can be reconsidered on further instructions, rather than a special procedural category.",
+     "picked_feedback": "No. Complete service of the evidence is not a prerequisite to plea. A short adjournment may be appropriate if essential information is missing, but that is a discretionary case management decision."
+    },
+    {
+     "q": 25,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "subtopic": "First hearings and plea before venue",
+     "stem": "A defendant is charged with theft from a retail shop, alleged to have taken power tools valued at £650. He was interviewed under caution and denied the allegation. He was charged and bailed. Two weeks later he attends his first hearing in the magistrates’ court. The prosecutor serves initial details comprising a summary of the allegation, a list of exhibits including CCTV still images, and a printout of the defendant’s previous convictions. No full witness statements or schedules of unused material are served. The defence solicitor asks for all witness statements, the full CCTV footage, and disclosure of unused material before advising on plea. The prosecutor says the material will be served after an indication of plea and case management directions. The legal adviser asks for an indication of plea on this either‑way offence and indicates the court will consider allocation to trial venue on that basis. The defence repeats that disclosure is required first. Which of the following best describes the prosecution’s disclosure obligations at this first hearing?",
+     "picked": "At this first hearing, the prosecutor must serve all witness statements, exhibits and schedules of unused material before the defendant can be asked to indicate plea.",
+     "correct": "At this first hearing, the prosecutor must give initial details sufficient for plea and allocation. CPIA disclosure follows if not guilty, as soon as reasonably practicable.",
+     "why": "This is the best option. Under CrimPR Part 8, the prosecution need only provide Initial Details sufficient for plea and allocation at the first hearing. Full disclosure under the CPIA 1996 arises after a not guilty plea and is made as soon as reasonably practicable, in line with court directions.",
+     "picked_feedback": "No. Full witness statements and schedules of unused material are not required at the first hearing. Only Initial Details sufficient for plea and allocation are required (CrimPR Part 8); CPIA disclosure obligations arise later if there is a not guilty plea."
+    },
+    {
+     "q": 11,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "subtopic": "Allocation between magistrates' court and Crown Court",
+     "stem": "At a first hearing, an adult is charged with robbery and, on the same occasion, with theft from the same incident. He is also charged with driving without insurance arising as he left the scene. The theft is triable either way. The driving offence is summary‑only and carries discretionary disqualification. All charges are listed together before the magistrates’ court. Which of the following best states how the magistrates’ court should deal with venue for the theft and driving charges?",
+     "picked": "The magistrates’ court may accept a guilty plea to the theft before sending the robbery; the driving matter must be adjourned for separate summary trial.",
+     "correct": "The magistrates’ court must send the theft and the driving charge with the robbery to the Crown Court without allocation because they are related, and the driving offence meets the requisite condition.",
+     "why": "This is the best option. Robbery being indictable‑only triggers sending; the related either‑way theft is sent without allocation (CDA 1998, s. 50A). The related summary offence, punishable by discretionary disqualification, qualifies to be sent with the case (CDA 1998, s. 51(3), Sch 3 para 6).",
+     "picked_feedback": "No. The presence of an indictable‑only charge triggers sending and displaces plea-before-venue for a related either‑way count (CDA 1998, s. 50A). The related summary motoring offence, carrying discretionary disqualification, qualifies to be sent with the case and need not be tried separately (CDA 1998, s. 51(3), Sch 3 para 6)."
+    },
+    {
+     "q": 7,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "subtopic": "Case management and disclosure",
+     "stem": "A defendant is listed for a Plea and Trial Preparation Hearing in the Crown Court. He has indicated a not guilty plea to an alleged dwelling burglary. Two days before the hearing the prosecution served a large CCTV download and a 1,200‑page mobile phone extraction. On the morning of the hearing the prosecution also served a brief report from a proposed digital‐forensics expert. The defence solicitor has not yet reviewed the new material with the client. The indictment has been lodged. The single civilian eyewitness has not provided any further statement beyond the initial description. No previous case management directions have set deadlines for expert evidence. The prosecution says it can provide viewing access to the raw CCTV later in the week. Which of the following statements best describes the immediate case management step the defence should take at the PTPH?",
+     "picked": "The defence should apply for specific disclosure under section 8 CPIA identifying the items required, alongside directions and time to review.",
+     "correct": "The defence should request active case management directions compelling service of complete material with a short adjournment to consider it and take instructions.",
+     "why": "This is the best option. CrimPR r 3.2 mandates active case management. A short adjournment and directions for complete service (including expert materials per CrimPR r 19.3) cure the prejudice and enable fair, effective preparation.",
+     "picked_feedback": "No. s 8 CPIA concerns further disclosure of unused material after a Defence Statement. The immediate issue is late service of core evidence; the correct step is case management directions and time to review."
+    },
+    {
+     "q": 3,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "subtopic": "Evidence: admissibility, identification and silence inferences",
+     "stem": "A 19-year-old woman was arrested on suspicion of burglary and taken to a police station. She was informed of her right to consult a solicitor and exercised that right. During an interview under caution the woman remained silent throughout, following her solicitor's advice. The police stated that they had found tools in her rucksack which matched marks at the burglarised property. The woman has no relevant previous convictions. She was described as quiet and anxious by the appropriate adult who was present. The interview was video recorded. Which of the following best describes the circumstances in which the court could draw an adverse inference from the woman's silence?",
+     "picked": "An adverse inference may be drawn if she failed to mention a fact later relied upon in her defence, unless the silence was attributable to her solicitor’s advice.",
+     "correct": "Even where she remained silent on her solicitor's advice, the court may draw an adverse inference if the explanation for silence is not accepted as reasonable in all the circumstances.",
+     "why": "This is the best option. It reflects s.34 Criminal Justice and Public Order Act 1994 and case law: following a solicitor's advice does not automatically bar an adverse inference; the tribunal must decide whether that explanation was reasonable in the circumstances.",
+     "picked_feedback": "No. This wrongly implies that solicitor's advice automatically prevents adverse inferences. The correct test is whether the explanation of following that advice was reasonable, not an absolute bar."
+    },
+    {
+     "q": 14,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "subtopic": "Hearsay and confession evidence",
+     "stem": "During a burglary investigation, a security manager typed an incident report for the police summarising what employees said they observed and listing the suspect’s name. The prosecution seeks to rely on the report as proof of who was present. The manager is available to testify and says he still recalls compiling the report. The defence objects to hearsay. Which of the following best describes the admissibility of the report under the Criminal Justice Act 2003?",
+     "picked": "The court may admit the report under s.117 because it was created in the usual course of business, notwithstanding having been compiled for a police investigation.",
+     "correct": "The court may admit the report under s.117 only if a s.116(2) condition or inability to recall is shown, as it was prepared for an investigation.",
+     "why": "This is the best option. Under s.117(4) CJA 2003, statements in documents prepared for criminal proceedings or an investigation are admissible only if a s.116(2) condition applies to the information‑supplier or that person cannot reasonably be expected to recall the matters.",
+     "picked_feedback": "No. The ‘usual course of business’ route under s.117(2) is qualified by s.117(4), which restricts documents prepared for criminal proceedings or investigations unless s.116(2) or inability to recall is shown."
+    },
+    {
+     "q": 8,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "subtopic": "Sentencing",
+     "stem": "A defendant, aged 28, is convicted of four offences arising on separate occasions. First, a domestic burglary was committed at an occupied dwelling. Two weeks later, a second domestic burglary took place at a different address. During arrest for the second burglary, the defendant pushed and kicked a constable on the street outside the address. After charge, the defendant failed to surrender to bail for a listed hearing and was arrested on a warrant four days later. All offences are listed together for sentence. The two burglaries involved different households and property; no weapon was used. The assault caused no lasting injuries. The Bail Act offence stems from the non-attendance at court following the second burglary charge. The prosecution served a basis of facts and no factual dispute was raised. Defence mitigation refers to the limited value of goods and early admissions. Which of the following best describes how the court should structure the sentences to reflect totality?",
+     "picked": "The court should make the burglaries concurrent but order the assault and Bail Act offence to run consecutively, as they reflect separate elements needing recognition.",
+     "correct": "The court should order consecutive terms for both burglaries, the assault on the constable and the Bail Act offence, then adjust individual lengths to achieve totality.",
+     "why": "This is the best option. The two burglaries are separate incidents against different victims, the assault targets a distinct victim/interest, and the Bail Act offence is an offence against the administration of justice; these ordinarily run consecutively, then are checked and adjusted to ensure totality.",
+     "picked_feedback": "No. Separate dwelling burglaries on different occasions against different victims should not run concurrently; they ordinarily require consecutive terms to reflect distinct harms, even though the assault and Bail Act offence would also merit separate recognition."
+    },
+    {
+     "q": 4,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "subtopic": "Youth court procedure",
+     "stem": "A 14‑year‑old is convicted in the youth court of a domestic burglary committed at night while the occupier was away; entry was through an unlocked back door and property of modest value was taken. The offence is imprisonable. He has three prior community‑based disposals in the last 18 months and several recorded breaches, and the youth offending team report describes him as a persistent offender. A previous referral order was completed six months ago. The pre‑sentence report assesses a high risk of reoffending, recommends an intensive supervision and surveillance package with a curfew and activity requirement, and states that electronic monitoring is available. The prosecution does not invite a detention and training order but submits that the offending crosses the custody threshold. The court indicates it is considering a community disposal with strict oversight rather than detention. Which of the following statements best describes whether the court can impose a youth rehabilitation order with intensive supervision and surveillance (ISS)?",
+     "picked": "The court cannot impose ISS because a child under 15 is ineligible in law; 12–14‑year‑olds are barred even if persistent.",
+     "correct": "The court can impose a YRO with ISS: imprisonable offence, custody threshold met, and under 15, persistence shown.",
+     "why": "This is the best option. ISS requires an imprisonable offence, a finding that custody would otherwise be appropriate, and—where the child is under 15—a finding of persistent offending; all are satisfied on these facts.",
+     "picked_feedback": "No. Children aged 12–14 may receive ISS if the custody threshold is met and they are persistent offenders; under‑15s are not ineligible per se."
+    }
+   ]
   }
  }
 }

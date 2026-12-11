@@ -2563,7 +2563,8 @@
    "members": [
     "The defendant is charged with burglary. At the trial in the Crown Court, officers give evidence to the effect that, upon their arrival at the burgled house, they noticed that the kitchen glass window had been smashed and then saw the defendant hiding down a rear alleyway close to the burgled. The defendant was breathing heavily, sweating profusely and his trousers had a jagged tear. The evidence f",
     "The defendant is on trial for robbery. The prosecution case is that, during the course of the robbery, the complainant managed to scratch the right side of the defendant’s face before the defendant ran away. A few minutes later, the defendant was arrested by police officers and taken to the police station and was interviewed under caution. The defendant was specifically asked to explain why there ",
-    "A 16-year-old is arrested on suspicion of robbery after officers note dried blood on the sleeve of his jacket. At the police station he asks to consult a solicitor; the custody record logs his request. An appropriate adult attends the station. After about an hour, officers begin an interview without any consultation with a solicitor, citing operational reasons. Following the caution, an officer gi"
+    "A 16-year-old is arrested on suspicion of robbery after officers note dried blood on the sleeve of his jacket. At the police station he asks to consult a solicitor; the custody record logs his request. An appropriate adult attends the station. After about an hour, officers begin an interview without any consultation with a solicitor, citing operational reasons. Following the caution, an officer gi",
+    "A 19-year-old woman was arrested on suspicion of burglary and taken to a police station. She was informed of her right to consult a solicitor and exercised that right. During an interview under caution the woman remained silent throughout, following her solicitor's advice. The police stated that they had found tools in her rucksack which matched marks at the burglarised property. The woman has no "
    ],
    "legacy": {
     "q": "Silence in interview: can inferences be drawn?",
@@ -2573,10 +2574,11 @@
    "rule_lines": [
     "First gate: if D asked for a solicitor at the station and had not been allowed to consult one, no inference under ss 34, 36 or 37 (s 34(2A)).",
     "s 34: D relies at trial on a fact they could reasonably have been expected to mention when questioned.",
+    "Silence on a solicitor's advice does not block a s 34 inference. The jury decides whether D genuinely and reasonably relied on that advice (Beckles).",
     "s 36: failure to account for objects, substances or marks on D; s 37: failure to account for presence at the scene. Both need a special warning first.",
     "The court or jury may draw such inferences as appear proper. Silence alone cannot convict (s 38(3))."
    ],
-   "trap": "No legal advice offered means no inference, even after a special warning. s 36 covers marks and objects, not only presence."
+   "trap": "No legal advice offered means no inference. But advice given and followed is not a shield: it is one factor in whether the silence was reasonable."
   },
   {
    "id": "CRMP-delaying-rights",
@@ -2587,7 +2589,8 @@
    "members": [
     "A person has been arrested and detained on suspicion of criminal damage by daubing a £1,000 political advertising board with red paint (a summary offence). A police officer saw the person commit the offence and arrested them immediately. The person wishes to receive legal advice but a superintendent at the station has authorised a delay of legal advice on the basis that they have reasonable ground",
     "An adult has been arrested for an offence of wounding, following a fight with a landlord at a public house. They are brought before the Custody Officer, who informs them of their rights. The detainee then asks to be allowed to make a phone call to their mother. How should the Custody Officer best respond to the request? Correct Answer:",
-    "A detainee is arrested on suspicion of an indictable burglary. On arrival at a police station, the detainee asks to consult a solicitor. An officer of superintendent rank records reasons and authorises delaying access to the nominated solicitor. The officer has reasonable grounds to believe that the solicitor would, inadvertently or otherwise, pass on a message alerting an unarrested suspect and h"
+    "A detainee is arrested on suspicion of an indictable burglary. On arrival at a police station, the detainee asks to consult a solicitor. An officer of superintendent rank records reasons and authorises delaying access to the nominated solicitor. The officer has reasonable grounds to believe that the solicitor would, inadvertently or otherwise, pass on a message alerting an unarrested suspect and h",
+    "Police arrested a person on suspicion of burglary. On arrival at a police station, the person immediately asked to consult a solicitor. An officer of inspector rank authorised delaying access to legal advice citing a risk that associates would be alerted and evidence interfered with. Forty minutes later, before any solicitor made contact, two officers began a recorded interview under caution. The "
    ],
    "legacy": {
     "q": "Delaying a detainee's rights: when, by whom, and what follows?",
@@ -2599,9 +2602,11 @@
     "An inspector can delay the right to have someone informed (PACE s 56); a superintendent the right to legal advice (s 58).",
     "The officer needs reasonable grounds for believing that exercising the right will lead to one of the specified harms (interference with evidence or witnesses, alerting suspects, hindering recovery of property).",
     "Maximum 36 hours from arrival at the station.",
-    "During a valid delay, the police may interview without legal advice."
+    "During a valid delay, the police may interview without legal advice.",
+    "Delay authorised by the wrong rank (an inspector for legal advice), or an interview that carries on when the solicitor arrives, is a breach of s 58 and Code C 6.6.",
+    "A breach never bars the interview automatically: the defence asks the court to exclude it under s 78 (or s 76 if oppression or unreliability is in play)."
    ],
-   "trap": "The right is to have someone informed, not to make a phone call. Check the gate (indictable offence, right rank) before anything else."
+   "trap": "Check the gate first (indictable offence, superintendent for legal advice). If the rules were broken, the remedy is the s 78 discretion, not a statutory bar."
   },
   {
    "id": "CRMP-identification-code-d",
@@ -2615,7 +2620,8 @@
     "A defendant is being prosecuted for robbery but denies any involvement. He was arrested after the victim pointed him out on a nearby street when the police drove her around to find the robber. The police had earlier taken and recorded a description from the victim. The defendant requested an identification procedure, but the police refused to hold one. Which of the following is the most accurate r",
     "A defendant is facing trial for actual bodily harm on an adult male following a violent attack at a demonstration. The male victim tells the police that he thinks he knows who it was and describes someone matching the defendant’s description. Based on other intelligence they have, the police suspect the defendant, so they drive the victim to another demonstration that they believe the defendant wi",
     "A defendant is charged with common assault and appears in the magistrates’ court. The victim lives in the same flat hostel as the defendant and claims that the defendant hit them from behind following an argument in the shared kitchen. Two witnesses were also in the kitchen at the time, as was the defendant. He admits presence but denies assault, claiming that the allegation is fabricated. No iden",
-    "A robbery occurred at a local convenience shop. The witness gave police a description of the suspect at the scene. The witness did not previously know the man. Two days later, police arrested the man, who fit that description. The witness was shown the man sitting in a police car outside the station and indicated recognition as the robber. The man has a mild learning disability. Police did not arr"
+    "A robbery occurred at a local convenience shop. The witness gave police a description of the suspect at the scene. The witness did not previously know the man. Two days later, police arrested the man, who fit that description. The witness was shown the man sitting in a police car outside the station and indicated recognition as the robber. The man has a mild learning disability. Police did not arr",
+    "A complainant reported that an intruder entered a flat at about 20:30. The complainant saw the person face‑to‑face for several seconds in a lit hallway and later described clothing and build. Two days after the report, a friend showed the complainant a social media profile of a person said to be the intruder. The complainant viewed the profile. Police obtained moderate‑quality CCTV from the buildi"
    ],
    "legacy": {
     "q": "Identification: is a Code D procedure needed, and what if it was not held?",
@@ -2624,22 +2630,25 @@
    "example": "The victim, who glimpsed her attacker, later sees D in the street; D denies being the attacker.",
    "rule_lines": [
     "A known suspect who disputes identification: a formal procedure (usually a video identification) must be held, unless it would serve no useful purpose (Code D 3.12).",
+    "Video identification is the default. If the suspect refuses a group identification, go to video. Confrontation is a last resort.",
+    "An earlier uncontrolled viewing (a friend showing a social media photo) does not remove the duty to hold a formal procedure; it goes to weight.",
     "A street identification is proper before there is a known suspect, after the description is recorded.",
     "A breach of Code D does not make the evidence automatically inadmissible; it may be excluded under PACE s 78.",
     "If the evidence goes in, the judge gives a Turnbull direction, including about the breach.",
     "A description is not identification evidence."
    ],
-   "trap": "A group identification is not compulsory, and a breach does not lead automatically to exclusion."
+   "trap": "Neither a refused group identification nor an earlier informal viewing ends the duty: hold a video identification. A breach does not lead automatically to exclusion."
   },
   {
    "id": "CRMP-absent-witness-hearsay",
    "deck": "CRMP",
-   "front": "A witness will not attend: can their statement go in as hearsay?",
+   "front": "A witness will not or need not give evidence: can a statement or document go in as hearsay under s 116 or s 117?",
    "rule": "s 116 CJA 2003, for an IDENTIFIED witness: dead, unfit, abroad, CANNOT BE FOUND after reasonably practicable steps [s 116(2)(d)], or kept away through FEAR [s 116(2)(e)], fear needing the court's leave.",
    "why": "",
    "members": [
     "A defendant is on trial for fraud. An employee was working for the company for which the defendant works and overheard the defendant making various false promises over the phone that are the basis for the fraud offence. The employee is a little concerned that they might lose their job if they testify against the defendant. The prosecution wishes to adduce the witness statement of the employee by r",
-    "A defendant is being prosecuted for murder of a victim and is running the defence of loss of control. The defendant’s lawyers hoped to call a witness who was going to testify as to having been at the scene of the crime and having heard the victim say that the defendant was a “hopeless paedophile junkie”. By the time of trial, the witness cannot be found. The defendant has convictions for child sex"
+    "A defendant is being prosecuted for murder of a victim and is running the defence of loss of control. The defendant’s lawyers hoped to call a witness who was going to testify as to having been at the scene of the crime and having heard the victim say that the defendant was a “hopeless paedophile junkie”. By the time of trial, the witness cannot be found. The defendant has convictions for child sex",
+    "During a burglary investigation, a security manager typed an incident report for the police summarising what employees said they observed and listing the suspect’s name. The prosecution seeks to rely on the report as proof of who was present. The manager is available to testify and says he still recalls compiling the report. The defence objects to hearsay. Which of the following best describes the"
    ],
    "legacy": {
     "q": "A witness will not attend: can their statement go in as hearsay?",
@@ -2649,9 +2658,10 @@
    "rule_lines": [
     "CJA 2003 s 116: the witness must be identified, and their oral evidence would have been admissible.",
     "One of five conditions: dead; unfit; abroad and attendance not reasonably practicable; cannot be found after reasonably practicable steps; does not give evidence through fear.",
-    "Fear needs the court's leave, in the interests of justice."
+    "Fear needs the court's leave, in the interests of justice.",
+    "s 117 business documents: admissible if created in the course of a trade or business. But a document prepared for criminal proceedings or an investigation (s 117(4)) also needs a s 116(2) condition, or that the supplier cannot reasonably be expected to remember (s 117(5))."
    ],
-   "trap": "s 116 needs an identified, competent witness with first-hand knowledge. Repeating what others said is multiple hearsay."
+   "trap": "s 116 needs an identified, competent witness with first-hand knowledge. A report written for the police is not an ordinary business record: check s 117(4)."
   },
   {
    "id": "CRMP-confessions",
@@ -6812,65 +6822,70 @@
   {
    "id": "CRMP-s6",
    "deck": "CRMP",
-   "kind": "single",
-   "front": "",
-   "rule": "To identify them as a vulnerable detainee, ensure they are protected and take steps to appoint an appropriate adult to look after their interests.",
+   "front": "A vulnerable detainee at the police station: what must the custody officer and the interviewing officer do?",
+   "rule": "Identify the detainee as vulnerable and arrange an appropriate adult. If a vulnerable suspect cannot follow the interview, suspend or stop it until that is resolved.",
    "why": "The Custody Officer has an obligation to identify vulnerable detainees and ensure that these vulnerable detainees are protected. The suggestibility and inability to understand a situation suggest that the detainee should be identified as vulnerable and protected. An important part of that protection is to ensure they have an appropriate adult. See 9.2.4.",
    "members": [
-    "A male has been arrested for criminal damage following an attack on several shop windows on the High Street and detained at the police station. The detainee was arrested while committing the last of the attacks but has not shown any clear understanding of what he has done and seems to be willing to accept any suggestions put to him. The Custody Officer has ascertained his age to be 35. The detainee is represented at the police station by a solicitor. Which of the following best describes the obligations the Custody Officer has in relation to the detainee?"
+    "A male has been arrested for criminal damage following an attack on several shop windows on the High Street and detained at the police station. The detainee was arrested while committing the last of the attacks but has not shown any clear understanding of what he has done and seems to be willing to accept any suggestions put to him. The Custody Officer has ascertained his age to be 35. The detainee is represented at the police station by a solicitor. Which of the following best describes the obligations the Custody Officer has in relation to the detainee?",
+    "A 17-year-old suspect was detained in relation to aggravated burglary. The custody officer deemed the suspect vulnerable because of her age and a previously diagnosed difficulty in understanding complex language. The suspect's mother attended as the appropriate adult. During the video-recorded interview under caution, the officer posed lengthy, complex questions. The suspect requested a break, say"
    ],
    "legacy": {
     "q": "A male has been arrested for criminal damage following an attack on several shop windows on the High Street and detained at the police station. The detainee was arrested while committing the last of the attacks but has not shown any clear understanding of what he has done and seems to be willing to accept any suggestions put to him. The Custody Officer has ascertained his age to be 35. The detainee is represented at the police station by a solicitor. Which of the following best describes the obligations the Custody Officer has in relation to the detainee?",
     "c": " To identify them as a vulnerable detainee, ensure they are protected and take steps to appoint an appropriate adult to look after their interests."
    },
-   "answer": "Identify him as vulnerable, protect him, and arrange an appropriate adult.",
    "rule_lines": [
     "The custody officer must identify vulnerable detainees, including adults who may not understand or may be suggestible (Code C).",
-    "A vulnerable detainee must have an appropriate adult, even if a solicitor is present."
+    "A vulnerable detainee must have an appropriate adult, even if a solicitor is present.",
+    "In interview: if the suspect plainly cannot follow, the officer must suspend or stop the interview until the problem is dealt with. Simplifying the questions is not enough while the confusion persists.",
+    "Answers obtained otherwise are open to exclusion under s 76(2)(b) or s 78."
    ],
-   "trap": "Being an adult does not remove the duty."
+   "trap": "Being an adult does not remove the duty. 'Adapt the questions and carry on' is not the answer when confusion persists: suspend.",
+   "example": "A 17-year-old who struggles with complex language keeps saying she is confused during interview."
   },
   {
    "id": "CRMP-s7",
    "deck": "CRMP",
-   "kind": "single",
-   "front": "",
-   "rule": "The defendant will have the chance to object to summary trial and to elect Crown Court trial.",
+   "front": "Venue at the first hearing: allocation, election, or sending?",
+   "rule": "Indictable-only: send, with related either-way offences and related summary offences that are imprisonable or carry disqualification. Low-value shoplifting: summary, but D can elect.",
    "why": "There is a special rule in relation to “low-value shoplifting”, meaning theft of goods of a low value (currently, under £200) from a shop or other premises used for a trade or business. It is summary by default and, therefore, there is no allocation hearing. Such a case will be treated as summary only. However, a defendant can still elect trial in the Crown Court. See 9.4.6.",
    "members": [
-    "A defendant has indicated an intention to plead not guilty to one count of theft of goods worth a total of £102 from a shop while they were pretending to be a customer there. It is now the first appearance of the matter. The defendant does not want to be tried in the magistrates’ court. How will the defendant’s legal representative secure a Crown Court trial?"
+    "A defendant has indicated an intention to plead not guilty to one count of theft of goods worth a total of £102 from a shop while they were pretending to be a customer there. It is now the first appearance of the matter. The defendant does not want to be tried in the magistrates’ court. How will the defendant’s legal representative secure a Crown Court trial?",
+    "At a first hearing, an adult is charged with robbery and, on the same occasion, with theft from the same incident. He is also charged with driving without insurance arising as he left the scene. The theft is triable either way. The driving offence is summary‑only and carries discretionary disqualification. All charges are listed together before the magistrates’ court. Which of the following best s"
    ],
    "legacy": {
     "q": "A defendant has indicated an intention to plead not guilty to one count of theft of goods worth a total of £102 from a shop while they were pretending to be a customer there. It is now the first appearance of the matter. The defendant does not want to be tried in the magistrates’ court. How will the defendant’s legal representative secure a Crown Court trial?",
     "c": " The defendant will have the chance to object to summary trial and to elect Crown Court trial."
    },
-   "answer": "The defendant can elect Crown Court trial.",
    "rule_lines": [
-    "Low-value shoplifting (goods under £200) is treated as summary only, so there is no allocation.",
-    "But an adult who pleads not guilty can still elect Crown Court trial."
+    "Indictable-only offence: sent to the Crown Court at once (CDA 1998 s 51).",
+    "A related either-way offence is sent with it, without plea before venue or allocation.",
+    "A related summary offence is sent too if it is imprisonable or carries disqualification (s 51(3)).",
+    "Low-value shoplifting (goods under £200) is treated as summary only, so there is no allocation, but an adult pleading not guilty can still elect Crown Court trial."
    ],
-   "trap": "'Treated as summary' does not remove the right to elect."
+   "trap": "Once an indictable-only charge is sent, the related counts follow it: no plea before venue, no separate summary trial. 'Treated as summary' does not remove the right to elect.",
+   "example": "D is charged with robbery, a related theft, and driving without insurance on leaving the scene."
   },
   {
    "id": "CRMP-s8",
    "deck": "CRMP",
-   "kind": "single",
-   "front": "",
-   "rule": "2 years and 3 months for the burglary and 9 months for the assault occasioning actual bodily harm to be served concurrently.",
+   "front": "Several offences sentenced together: concurrent or consecutive?",
+   "rule": "Same incident: concurrent, lead sentence uplifted. Separate incidents or victims, assaults on officers, Bail Act offences: consecutive. Then adjust for totality.",
    "why": "Totality (Sentencing Council guideline): offences arising from the same incident usually get CONCURRENT sentences, with the lead sentence increased so that the total reflects all the offending. So the burglary goes up to 2 years 3 months, with 9 months concurrent. Your pick makes the sentences concurrent without the uplift, which under-punishes the overall criminality.",
    "members": [
-    "A defendant has been convicted of burglary of a shop late at night and assault occasioning actual bodily harm on a security guard while they were attempting to escape. Under the relevant sentencing guidelines, the judge decides that, if these offences were being sentenced separately, a 2-year sentence for the burglary and a 9-month sentence for the assault occasioning actual bodily harm would be appropriate. Having regard to the principle of totality, which of the following most accurately reflects how the judge is likely to impose sentence?"
+    "A defendant has been convicted of burglary of a shop late at night and assault occasioning actual bodily harm on a security guard while they were attempting to escape. Under the relevant sentencing guidelines, the judge decides that, if these offences were being sentenced separately, a 2-year sentence for the burglary and a 9-month sentence for the assault occasioning actual bodily harm would be appropriate. Having regard to the principle of totality, which of the following most accurately reflects how the judge is likely to impose sentence?",
+    "A defendant, aged 28, is convicted of four offences arising on separate occasions. First, a domestic burglary was committed at an occupied dwelling. Two weeks later, a second domestic burglary took place at a different address. During arrest for the second burglary, the defendant pushed and kicked a constable on the street outside the address. After charge, the defendant failed to surrender to bai"
    ],
    "legacy": {
     "q": "A defendant has been convicted of burglary of a shop late at night and assault occasioning actual bodily harm on a security guard while they were attempting to escape. Under the relevant sentencing guidelines, the judge decides that, if these offences were being sentenced separately, a 2-year sentence for the burglary and a 9-month sentence for the assault occasioning actual bodily harm would be appropriate. Having regard to the principle of totality, which of the following most accurately reflects how the judge is likely to impose sentence?",
     "c": " 2 years and 3 months for the burglary and 9 months for the assault occasioning actual bodily harm to be served concurrently."
    },
-   "answer": "2 years 3 months for the burglary, with 9 months concurrent for the ABH.",
    "rule_lines": [
-    "Offences from the same incident usually get concurrent sentences.",
-    "The lead sentence is increased so the total reflects all the offending (totality guideline)."
+    "Same incident or facts: usually concurrent, with the lead sentence increased so the total reflects all the offending.",
+    "Separate incidents, different victims, an assault on an officer, and Bail Act offences: usually consecutive.",
+    "Then check the total and adjust the individual terms so it is just and proportionate (totality guideline)."
    ],
-   "trap": "Concurrent sentences without lifting the lead sentence under-punish."
+   "trap": "Concurrent terms without lifting the lead sentence under-punish. Burglaries of different homes on different days are not one incident.",
+   "example": "Two dwelling burglaries two weeks apart, an assault on the arresting officer, and a failure to surrender."
   },
   {
    "id": "CRMP-s9",
@@ -7045,23 +7060,24 @@
   {
    "id": "CRMP-s17",
    "deck": "CRMP",
-   "kind": "single",
-   "front": "",
-   "rule": "The court may impose a referral order unless it considers detention more appropriate.",
+   "front": "Sentencing a youth: is a referral order compulsory, and is a YRO with ISS available?",
+   "rule": "Referral order compulsory on a first-time guilty plea to an imprisonable offence unless custody is proposed. YRO with ISS: imprisonable, custody threshold passed, and persistent if under 15.",
    "why": "",
    "members": [
-    "A 15-year-old defendant has pleaded guilty to three counts of burglary. The offences were dwelling house burglaries committed at night when the occupants were at home and asleep in bed. The defendant is 16 and has no previous findings of guilt and seems to have been encouraged to commit the offences by another. The Youth Court considers the offences sufficiently serious for a custodial sentence of 8 months detention and training to be appropriate. The defendant’s lawyer has argued that a referral order should be imposed instead. Should the Youth Court impose a referral order or a detention and training order?"
+    "A 15-year-old defendant has pleaded guilty to three counts of burglary. The offences were dwelling house burglaries committed at night when the occupants were at home and asleep in bed. The defendant is 16 and has no previous findings of guilt and seems to have been encouraged to commit the offences by another. The Youth Court considers the offences sufficiently serious for a custodial sentence of 8 months detention and training to be appropriate. The defendant’s lawyer has argued that a referral order should be imposed instead. Should the Youth Court impose a referral order or a detention and training order?",
+    "A 14‑year‑old is convicted in the youth court of a domestic burglary committed at night while the occupier was away; entry was through an unlocked back door and property of modest value was taken. The offence is imprisonable. He has three prior community‑based disposals in the last 18 months and several recorded breaches, and the youth offending team report describes him as a persistent offender. "
    ],
    "legacy": {
     "q": "A 15-year-old defendant has pleaded guilty to three counts of burglary. The offences were dwelling house burglaries committed at night when the occupants were at home and asleep in bed. The defendant is 16 and has no previous findings of guilt and seems to have been encouraged to commit the offences by another. The Youth Court considers the offences sufficiently serious for a custodial sentence of 8 months detention and training to be appropriate. The defendant’s lawyer has argued that a referral order should be imposed instead. Should the Youth Court impose a referral order or a detention and training order?",
     "c": " The court may impose a referral order unless it considers detention more appropriate."
    },
-   "answer": "It may impose a referral order unless it considers detention more appropriate.",
    "rule_lines": [
-    "A referral order is compulsory where a youth pleads guilty to an imprisonable offence on a first conviction, unless the court proposes custody, a hospital order or a discharge.",
-    "Here the court considers custody appropriate, so it is not compulsory."
+    "Referral order: compulsory for a guilty plea to an imprisonable offence on a first conviction, unless the court proposes custody, a hospital order or a discharge.",
+    "YRO with intensive supervision and surveillance: the offence is imprisonable, the custody threshold is passed, and, for a child under 15, D is a persistent offender.",
+    "A detention and training order for a 12 to 14-year-old also needs a persistent offender."
    ],
-   "trap": "'Must' ignores the custody exception."
+   "trap": "Under-15s are not barred from ISS: persistence is the extra condition. 'Must' on a referral order ignores the custody exception.",
+   "example": "A persistent 14-year-old burglar whose offending crosses the custody threshold."
   },
   {
    "id": "CRMP-s18",
@@ -7235,22 +7251,24 @@
   {
    "id": "CRMP-s26",
    "deck": "CRMP",
-   "kind": "single",
-   "front": "",
-   "rule": "The court should order both parties to comply within 7–10 days, specify tasks precisely, and indicate possible exclusion or other sanctions if deadlines are missed.",
+   "front": "Material is served late or not at all before trial: what does the court order, and what does the defence ask for?",
+   "rule": "Directions under CrimPR Part 3 with precise tasks, deadlines and a short adjournment if needed; proportionate sanctions; s 8 CPIA only for unused material after a defence statement.",
    "why": "It addresses both parties’ defaults with precise reciprocal tasks, sets tight realistic deadlines aligned to the CCTV’s availability, and warns of proportionate sanctions for breach (CrimPR rr.3.2, 3.5, 3.11; CPD V.5.4). Your answer: A 24‑hour unless order threatening strike‑out is disproportionate without prior warnings or persistent non‑compliance, and the material is said to be obtainable within a week. Sanctions must be proportionate (CrimPR r.3.11).",
    "members": [
-    "A defendant faces a summary assault charge. At the first hearing, the magistrates set case management directions requiring the prosecution to serve CCTV and witness statements within 14 days and the defence to confirm witness availability and any expert within 10 days. The trial was fixed for four weeks from the hearing. After 14 days, the prosecution has not served the CCTV or two statements and cites workload and delayed retrieval from the venue. The defence has provided no witness availability and says it is awaiting confirmation from one witness. Seven days before trial, the prosecutor seeks a 21‑day extension and proposes keeping the trial date under review. The defence applies to adjourn the trial and opposes sanctions. The court file records no prior sanctions for non‑compliance. The CCTV is said to be available within a week if directions are prioritised. Which of the following best describes appropriate case management directions under CrimPR Part 3 on these facts?"
+    "A defendant faces a summary assault charge. At the first hearing, the magistrates set case management directions requiring the prosecution to serve CCTV and witness statements within 14 days and the defence to confirm witness availability and any expert within 10 days. The trial was fixed for four weeks from the hearing. After 14 days, the prosecution has not served the CCTV or two statements and cites workload and delayed retrieval from the venue. The defence has provided no witness availability and says it is awaiting confirmation from one witness. Seven days before trial, the prosecutor seeks a 21‑day extension and proposes keeping the trial date under review. The defence applies to adjourn the trial and opposes sanctions. The court file records no prior sanctions for non‑compliance. The CCTV is said to be available within a week if directions are prioritised. Which of the following best describes appropriate case management directions under CrimPR Part 3 on these facts?",
+    "A defendant is listed for a Plea and Trial Preparation Hearing in the Crown Court. He has indicated a not guilty plea to an alleged dwelling burglary. Two days before the hearing the prosecution served a large CCTV download and a 1,200‑page mobile phone extraction. On the morning of the hearing the prosecution also served a brief report from a proposed digital‐forensics expert. The defence solicit"
    ],
    "legacy": {
     "q": "A defendant faces a summary assault charge. At the first hearing, the magistrates set case management directions requiring the prosecution to serve CCTV and witness statements within 14 days and the defence to confirm witness availability and any expert within 10 days. The trial was fixed for four weeks from the hearing. After 14 days, the prosecution has not served the CCTV or two statements and cites workload and delayed retrieval from the venue. The defence has provided no witness availability and says it is awaiting confirmation from one witness. Seven days before trial, the prosecutor seeks a 21‑day extension and proposes keeping the trial date under review. The defence applies to adjourn the trial and opposes sanctions. The court file records no prior sanctions for non‑compliance. The CCTV is said to be available within a week if directions are prioritised. Which of the following best describes appropriate case management directions under CrimPR Part 3 on these facts?",
     "c": " The court should order both parties to comply within 7–10 days, specify tasks precisely, and indicate possible exclusion or other sanctions if deadlines are missed."
    },
-   "answer": "Order both parties to comply within 7 to 10 days, with precise tasks and a warning of sanctions.",
    "rule_lines": [
-    "CrimPR Part 3: active case management, with directions and sanctions proportionate to the default."
+    "CrimPR Part 3: active case management. Directions with precise tasks and tight deadlines, and a short adjournment where needed to review the material and take instructions.",
+    "Sanctions must be proportionate: warn first; an immediate strike-out or exclusion is disproportionate without prior warnings or persistent default.",
+    "s 8 CPIA (specific disclosure) is only for unused material, after a defence statement. It is not the tool for late service of the prosecution's own evidence."
    ],
-   "trap": "An immediate strike-out is disproportionate with no prior warning."
+   "trap": "Do not reach for the strongest remedy. Late service of evidence calls for directions and time, not s 8 CPIA or a strike-out.",
+   "example": "Two days before the PTPH the prosecution serves a 1,200-page phone download and an expert report."
   },
   {
    "id": "CRMP-s27",
@@ -7317,6 +7335,26 @@
     "They should not reveal that the verdict was by a majority."
    ],
    "trap": "Reasons are compulsory, but the split between the justices stays private."
+  },
+  {
+   "id": "CRMP-first-hearing-plea-disclosure",
+   "deck": "CRMP",
+   "front": "First hearing in the magistrates' court: what must the prosecution serve, and can D be asked for a plea before full disclosure?",
+   "rule": "Only INITIAL DETAILS (CrimPR Part 8), enough to advise on plea and allocation. Full service and CPIA disclosure are NOT preconditions to plea. CPIA disclosure follows a not guilty plea, as soon as reasonably practicable.",
+   "why": "",
+   "members": [
+    "A woman is arrested outside a retail store and charged with theft. The prosecution case relies mainly on CCTV footage showing a person removing items from a shelf and placing them in a handbag, but the footage is unclear and does not reveal the person’s face. The woman states she was present in the store but denies taking any items. She has previous convictions for similar offences and expresses a",
+    "A defendant is charged with theft from a retail shop, alleged to have taken power tools valued at £650. He was interviewed under caution and denied the allegation. He was charged and bailed. Two weeks later he attends his first hearing in the magistrates’ court. The prosecutor serves initial details comprising a summary of the allegation, a list of exhibits including CCTV still images, and a print"
+   ],
+   "example": "D denies a shop theft; the CCTV has not been served and the defence wants all statements before advising on plea.",
+   "rule_lines": [
+    "At the first hearing the prosecution must serve initial details: enough to advise on plea and allocation (CrimPR Part 8).",
+    "Full witness statements and unused material are not a precondition to plea or to allocation.",
+    "CPIA initial disclosure follows a not guilty plea, as soon as reasonably practicable.",
+    "Advising a client who denies the offence on thin evidence: plead not guilty. The plea can be reviewed when the evidence is served."
+   ],
+   "trap": "There is no rule that the full case must be served before a plea. An adjournment is a case management discretion, not a right.",
+   "nuance": "A later change to guilty earns less credit than a guilty plea at the first stage."
   }
  ],
  "reviewed": [
