@@ -17,13 +17,13 @@ def _find_tests_dir():
     Session mount names change every run, so probe dynamically instead of
     hardcoding a path."""
     candidates = [
-        Path.home() / 'Library/Mobile Documents/com~apple~CloudDocs/GB LEX/Formation Solicitor/Tests',
+        Path.home() / 'Library/Mobile Documents/com~apple~CloudDocs/GB LEX/07 Formation SQE/Tests',
     ]
     sessions_root = Path('/sessions')
     if sessions_root.exists():
         try:
             for session in sessions_root.iterdir():
-                candidates.append(session / 'mnt' / 'Formation Solicitor' / 'Tests')
+                candidates.append(session / 'mnt' / '07 Formation SQE' / 'Tests')
         except PermissionError:
             pass
     for c in candidates:

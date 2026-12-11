@@ -305,6 +305,83 @@
      "picked_feedback": "No. Concealment combined with intent to permanently deprive is relevant to mens rea, but concealment alone may still be merely preparatory; the prosecution must show the conduct passed the 'more than merely preparatory' threshold for attempt."
     }
    ]
+  },
+  "f89c47d0-1b0a-4565-97b6-ec751ef06413": {
+   "title": "WEAK 10 · DR procedure · service, case management, costs, evidence",
+   "score": "65% 13/20",
+   "mistakes": [
+    {
+     "q": 12,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "An English company supplied machinery to a French company under a written contract signed on 12 June 2024. The contract contains a non‑exclusive jurisdiction clause in favour of the courts of England and Wales. Payment was due to a London bank account, and acceptance testing and delivery took place at the supplier’s facility in Birmingham. The French company did not pay the final instalment. The English company issued proceedings in the High Court on 15 July 2025. The claim form and particulars were validly served on the French company in France. The French company did not acknowledge service or file a defence. On 20 August 2025, the High Court entered a monetary judgment for the unpaid price and contractual interest. The English company intends to seek recognition and enforcement of that judgment in France. Which of the following best describes whether, and on what basis, the English judgment can be recognised in France?",
+     "picked": "Recognition will only be possible under French domestic law via exequatur because the clause was non‑exclusive and the defendant did not appear in England.",
+     "correct": "Recognition in France is available under the 2019 Hague Judgments Convention on the place‑of‑performance ground (England). The non‑exclusive clause is no bar.",
+     "why": "The Convention applies because proceedings were instituted on 15 July 2025, after it entered into force for the UK on 1 July 2025 (Art 16). An Article 5 basis is met: the price was payable to a London account and delivery/testing occurred in England, so performance was in the State of origin. A non‑exclusive clause does not prevent recognition, and default judgments are recognisable if service was proper.",
+     "picked_feedback": "No. The 2019 Hague Convention provides a treaty basis for recognition when Article 5 is satisfied, even for default judgments, provided service was proper. Resorting only to French exequatur is unnecessary here."
+    },
+    {
+     "q": 11,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A company based in England sues a corporation incorporated in Delaware with its principal place of business in New York. The contract for bespoke software contains a clause stating that the courts of England and Wales shall have jurisdiction over disputes arising from the agreement. The English company intends to issue a Part 7 claim in England and to serve the claim form and particulars on the defendant in New York. No other proceedings are pending between the parties. Which statement best describes the service position for the claim form?",
+     "picked": "On these facts, service out does not require permission, and no notice under CPR 6.34 is needed when relying on a contractual jurisdiction clause.",
+     "correct": "On these facts, service out does not require permission; the claimant must file and serve Form N510 stating grounds under CPR 6.34.",
+     "why": "This is the best option. An exclusive English jurisdiction clause permits service out without permission under CPR 6.33, and CPR 6.34 requires filing and serving a notice (Form N510) stating the grounds for serving without permission.",
+     "picked_feedback": "No. Although permission is not required under CPR 6.33, CPR 6.34 mandates filing a notice and serving a copy with the claim form (Form N510) stating the grounds for service without permission."
+    },
+    {
+     "q": 13,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A construction company sues a façade supplier for alleged design and manufacture defects in composite panels fitted to a commercial building. The claim pleads breach of contract and negligence regarding panel delamination and thermal bowing. The claimant issues an application for summary judgment on liability two weeks after the defendant files an acknowledgment of service. The claimant relies on a project manager’s lay witness statement, site photographs and snagging spreadsheets. No expert report on causation or design compliance has been served. The defendant serves a short preliminary expert report disputing causation and design duty, and points to design change records. Email chains include conflicting accounts about installation tolerances. The contract contains detailed technical standards and a tolerance schedule. No trial directions or expert directions have been made. The application is listed on the first available date after the defence deadline. Which of the following statements best states whether the court should give summary judgment on liability?",
+     "picked": "The court should refuse summary judgment because a fuller investigation of the contemporaneous documents and expert analysis is a compelling reason for trial.",
+     "correct": "The court should refuse summary judgment because the dispute turns on technical issues requiring expert evidence and there is at least a real prospect of a defence.",
+     "why": "This is the best option. CPR 24.2 requires the claimant to show the defence has no real prospect of success. Disputed technical causation and compliance with specifications demand expert evidence, and the defendant’s preliminary expert report shows a genuine triable issue, making summary judgment inappropriate.",
+     "picked_feedback": "No. This correctly invokes CPR 24.2’s “compelling reason” limb, but the more direct and decisive ground is that the defence already has a real prospect of success given the technical disputes, which precludes summary judgment."
+    },
+    {
+     "q": 9,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "An action involving negligence approaches trial in the High Court. Both parties have received a pre-trial checklist from the court, requesting information on compliance with case management directions. The claim involves substantial disclosure and expert evidence. The parties are asked to confirm exchange of all witness statements, agreement of trial bundles, and compliance with directions regarding expert reports and applications. The checklist requires details of the estimated trial length, availability of legal representatives, and any unresolved matters potentially affecting proceedings. The court has issued a hearing date and set a deadline for return of the completed checklist. Neither party has indicated non-compliance with previous directions. What is the principal purpose of the pre-trial checklist (listing questionnaire) in High Court proceedings in these circumstances?",
+     "picked": "To enable the court to allocate an appropriate amount of time for the trial based on the parties’ estimates.",
+     "correct": "To notify the court of compliance with case management directions and outstanding issues requiring appropriate action before trial.",
+     "why": "This is the best option. The checklist informs the court about compliance with case management directions and identifies outstanding issues requiring appropriate action before trial. The court uses that information to assess readiness and decide whether further directions are needed under CPR 29.6 and Practice Direction 29.",
+     "picked_feedback": "No. While trial length estimates are included in the checklist and inform listing, resource allocation is only one part of its function and not its main purpose."
+    },
+    {
+     "q": 19,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A contractor has lodged an appeal after a County Court decision. The contractor's claim for breach of contract against a supplier, concerning non-delivery of essential materials, resulted in a final judgment by a Deputy District Judge awarding only partial damages. The damages were reduced because the judge found that the contractor had partially failed to perform his contractual obligations. The contractor remains dissatisfied with the court's assessment and instructs a solicitor to explore the next step in the appellate process. Which judicial authority is the appropriate destination for the contractor's appeal?",
+     "picked": "The Court of Appeal.",
+     "correct": "A Circuit Judge in the County Court.",
+     "why": "This is the best option. An appeal from a final decision of a Deputy District Judge in the County Court is ordinarily heard by a Circuit Judge in the same court as the first-tier appellate step under the Civil Procedure Rules.",
+     "picked_feedback": "No. The Court of Appeal deals with second appeals or exceptional cases meeting statutory criteria; it is not the first-tier appellate destination for an appeal from a Deputy District Judge in the County Court."
+    },
+    {
+     "q": 6,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A professional negligence claim proceeded on the multi‑track, and the court made a costs management order (CMO) approving both parties’ Precedent H budgets. The claimant made a compliant Part 36 offer which the defendant did not accept. The relevant period expired. At trial, the claimant obtained a money judgment at least as advantageous as its own Part 36 offer. The claimant’s actual post‑expiry costs significantly exceed the approved budgeted figures for several phases. The defendant contends the excess must be disallowed because the approved budgets are binding. Which of the following best describes how the court will assess the claimant’s post‑expiry costs?",
+     "picked": "The court will assess the claimant’s post‑expiry costs on the indemnity basis; proportionality will not apply, and approved budgets will not constrain those costs.",
+     "correct": "The court will assess the claimant’s post‑expiry costs on the indemnity basis but will still treat the approved budgets as a cap absent good reason.",
+     "why": "This is the best option. Indemnity costs apply post‑expiry (CPR 36.17(4)(b)), but with a CMO the approved budget remains the default cap unless there is good reason to depart (CPR 3.18; Harrison), even though proportionality does not apply on indemnity.",
+     "picked_feedback": "No. While proportionality does not apply on indemnity (CPR 44.3(3)), approved budgets under a CMO still constrain recoverable costs absent good reason to depart (CPR 3.18; Harrison)."
+    },
+    {
+     "q": 18,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A small business bought a machine from a supplier. After installation, it complained by email and demanded a full refund within five days. Seven days later it issued a County Court claim for £165,000 without sending a formal letter of claim or providing technical reports. The email exchange shows the supplier proposed mediation before issue. The claimant did not respond to that suggestion. The defendant acknowledged service and indicated it will defend in full. A first case management conference is listed, and the parties have filed brief costs estimates for that hearing only. Which of the following best describes the likely costs order at the first case management conference in light of the claimant’s pre‑action non‑compliance?",
+     "picked": "The court is likely to order the claimant’s solicitors to pay wasted costs personally for issuing without proper pre‑action steps.",
+     "correct": "The court is likely to order the claimant to pay the defendant’s costs of this hearing on the standard basis, with sanctions reserved.",
+     "why": "This is the best option. It is a proportionate, immediate sanction for pre‑action non‑compliance and ignoring ADR (CPR 44.2; PD‑PAC para 16), with costs on the default standard basis (CPR 44.3), while leaving heavier sanctions to be considered later.",
+     "picked_feedback": "No. Wasted costs against solicitors require a separate process and proof of improper, unreasonable, or negligent conduct (CPR 46.8); the primary sanction for PD‑PAC breaches falls on the party, not their lawyers."
+    }
+   ],
+   "captured": "2026-12-10"
   }
  }
 }

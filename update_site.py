@@ -27,7 +27,7 @@ def _find_session_mounts():
         try:
             for session in sessions_root.iterdir():
                 mnt = session / 'mnt'
-                icloud_paths.append(mnt / 'Formation Solicitor' / 'Tests')
+                icloud_paths.append(mnt / '07 Formation SQE' / 'Tests')
                 script_paths.append(mnt / 'Mission solicitor')
         except PermissionError:
             pass
@@ -36,7 +36,7 @@ def _find_session_mounts():
 _dyn_icloud, _dyn_script = _find_session_mounts()
 
 _ICLOUD_CANDIDATES = [
-    Path.home() / "Library/Mobile Documents/com~apple~CloudDocs/GB LEX/Formation Solicitor/Tests",
+    Path.home() / "Library/Mobile Documents/com~apple~CloudDocs/GB LEX/07 Formation SQE/Tests",
 ] + _dyn_icloud
 
 _SCRIPT_CANDIDATES = [

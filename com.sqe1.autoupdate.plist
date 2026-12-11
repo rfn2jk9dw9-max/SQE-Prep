@@ -25,7 +25,7 @@
     <!-- Trigger when new PDFs are added to the Tests folder -->
     <key>WatchPaths</key>
     <array>
-        <string>/Users/ghitab/Library/Mobile Documents/com~apple~CloudDocs/GB LEX/Formation Solicitor/Tests</string>
+        <string>/Users/ghitab/Library/Mobile Documents/com~apple~CloudDocs/GB LEX/07 Formation SQE/Tests</string>
     </array>
 
     <!-- And every morning at 07:00, so changes made during the day are always

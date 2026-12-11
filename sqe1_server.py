@@ -40,7 +40,7 @@ def _find_dir_in_icloud(name):
 
 def find_tests_dir():
     # 1. Exact known iCloud path (fastest, most reliable)
-    exact = Path.home() / "Library/Mobile Documents/com~apple~CloudDocs/GB LEX/Formation Solicitor/Tests"
+    exact = Path.home() / "Library/Mobile Documents/com~apple~CloudDocs/GB LEX/07 Formation SQE/Tests"
     if exact.exists():
         return exact
     # 2. Next to the script (development fallback)
@@ -56,10 +56,10 @@ def find_tests_dir():
 
 def find_formation_dir():
     # 1. Exact known iCloud path
-    exact = Path.home() / "Library/Mobile Documents/com~apple~CloudDocs/GB LEX/Formation Solicitor"
+    exact = Path.home() / "Library/Mobile Documents/com~apple~CloudDocs/GB LEX/07 Formation SQE"
     if exact.exists():
         return exact
-    found = _find_dir_in_icloud("Formation Solicitor")
+    found = _find_dir_in_icloud("07 Formation SQE")
     if found:
         return found
     return SCRIPT_DIR

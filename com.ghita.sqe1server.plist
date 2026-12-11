@@ -36,9 +36,9 @@
   <!-- Note: the server itself writes detailed logs to server.log via Python logging.
        These files capture any crash output at the OS level. -->
   <key>StandardOutPath</key>
-  <string>/Users/ghitab/Library/Mobile Documents/com~apple~CloudDocs/GB LEX/Formation Solicitor/server_stdout.log</string>
+  <string>/Users/ghitab/Library/Mobile Documents/com~apple~CloudDocs/GB LEX/07 Formation SQE/server_stdout.log</string>
   <key>StandardErrorPath</key>
-  <string>/Users/ghitab/Library/Mobile Documents/com~apple~CloudDocs/GB LEX/Formation Solicitor/server_stderr.log</string>
+  <string>/Users/ghitab/Library/Mobile Documents/com~apple~CloudDocs/GB LEX/07 Formation SQE/server_stderr.log</string>
 
   <!-- ── Environment ──────────────────────────────────────────────── -->
   <key>EnvironmentVariables</key>
