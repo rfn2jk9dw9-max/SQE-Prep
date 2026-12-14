@@ -1327,11 +1327,15 @@ function makeFlashRow(prefix, status, date, slot) {
 // Nothing runs between the papers (14-18 Jan): that window is for rest.
 const DRILL_APP = 'https://app.practice.works/practice/set/';
 const DRILL_SETS = [
-  { n:1, subj:['CRML'], paper:'FLK2', id:'9d9afbee-74a3-44ff-8f1c-13286f4bff39',
+  // boost on sets 1, 2, 6 and 10 set 14 Dec 2026 from the Law Drills scores so far,
+  // because CRML weakness is shared by sets 1 and 2 and kept theft coming back:
+  // theft/fraud 85/85/90% (0.4), homicide 70/80/70% (1.2), CLP 56/56% (2),
+  // DR procedure 65% (1.5). CLP draw 6 added the same day for its 4th sitting.
+  { n:1, boost:1.2, subj:['CRML'], paper:'FLK2', id:'9d9afbee-74a3-44ff-8f1c-13286f4bff39',
     draws:['63f45c23-2002-4e11-bd52-ba552486295b', '0b277b35-9631-4e0f-8909-d26498a46d61', '4a8370f9-1e8f-45a5-acba-204e6459e78d', 'f91770b0-8a67-464b-8e2c-7cc2bc5e38bd', '3c45ba11-c969-4404-9228-031705701df1', '48b4aa90-84d6-4c62-9b15-73635a7e46f2', 'ab51f2c7-2ac6-4501-8924-e7ae5e337320'],
     title:'Crim liability: homicide, OAPs, defences',
-    focus:'mens rea thresholds, loss of control triggers, UAM causation' },
-  { n:2, subj:['CRML'], paper:'FLK2', id:'8d2b731b-a235-42c6-8b9b-48ee8515b734',
+    focus:'s 18 vs s 20 on the evidence of intent, Church dangerousness, GNM risk at the time of breach' },
+  { n:2, boost:0.4, subj:['CRML'], paper:'FLK2', id:'8d2b731b-a235-42c6-8b9b-48ee8515b734',
     draws:['9d2e35ff-0a08-4268-99ba-de1479c99e64', '525c17af-f3af-4218-870b-95befb755817', '5c1393e4-91ad-456c-96e3-42a01e880dac', 'e0213026-851a-4e43-a34d-0b1b00e26e5e', 'cf934aed-65c9-4ca1-b767-0c6f62905fe8', '5c34b6be-577c-401f-b6a2-252b0dcd6fca', '4142dd7d-ce5e-49b5-96fc-287af24fb06b'],
     title:'Crim liability: theft, fraud, parties',
     focus:'s 9(1)(a) vs (b), s 10 timing, robbery force "in order to steal"' },
@@ -1346,8 +1350,8 @@ const DRILL_SETS = [
     draws:['99339eff-19c1-4da1-9fb9-b73bccea7d98', 'e30c99c1-5211-4e7b-8340-8c39e199473b', 'ba8ded46-9536-4e02-a5b1-44b985a699d4'],
     title:'DR jurisdiction & limitation + legal system',
     focus:'Rome I, where to issue, limitation start dates, court hierarchy' },
-  { n:6, subj:['CRMP'], paper:'FLK2', id:'a3f624bf-486b-4e8a-ae0a-0521dde8a665',
-    draws:['9787d9bd-86a8-4711-912b-5a7f908a9767', '8e947636-0cbb-4a7c-9b86-1ebc751acf6d', 'f02a9037-a917-44fe-a813-e0bfa7267ea1', 'feebf40f-aa96-475a-9885-afc97d8ae9cb'],
+  { n:6, boost:2, subj:['CRMP'], paper:'FLK2', id:'a3f624bf-486b-4e8a-ae0a-0521dde8a665',
+    draws:['9787d9bd-86a8-4711-912b-5a7f908a9767', '8e947636-0cbb-4a7c-9b86-1ebc751acf6d', 'f02a9037-a917-44fe-a813-e0bfa7267ea1', 'feebf40f-aa96-475a-9885-afc97d8ae9cb', '64e7c98a-f30a-4e83-abdd-a0a3f60bef82'],
     title:'Criminal law & practice (25 q)', focus:'whole subject' },
   // Added 1 Dec 2026 from the SLK Progress Tests 4A/4B (29 Nov): the subjects
   // under 72% there that no set covered yet. Original + 3 draws each.
@@ -1363,7 +1367,7 @@ const DRILL_SETS = [
     draws:['6f0b8979-099e-4126-ab27-9e4c32c2c448', 'bde3e8fc-8a37-493f-b8fd-0e7f19621b31', '64d5ee83-1c98-4268-a180-fa2c5ee9e2d6'],
     title:'Business law: directors, decisions, accounts, insolvency',
     focus:'board or members, written resolutions, clawback periods, balance sheet terms' },
-  { n:10, subj:['DISP'], paper:'FLK1', id:'f89c47d0-1b0a-4565-97b6-ec751ef06413',
+  { n:10, boost:1.5, subj:['DISP'], paper:'FLK1', id:'f89c47d0-1b0a-4565-97b6-ec751ef06413',
     draws:['bd99c536-9e2a-43b2-9aee-2dcf40eafab7', '17290c94-5429-4c3a-a391-2393c65c90eb', '93d7089e-696e-4af6-b9ab-035cbf76c0d1'],
     title:'DR procedure: service, case management, costs, evidence',
     focus:'costs budgets, service out of the jurisdiction, forcing service, preservation and disclosure' },

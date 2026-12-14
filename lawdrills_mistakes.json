@@ -577,6 +577,33 @@
     }
    ],
    "captured": "2026-12-14"
+  },
+  "525c17af-f3af-4218-870b-95befb755817": {
+   "title": "WEAK 2 · Crim Liability · theft, fraud, parties · draw 3",
+   "score": "90% 18/20",
+   "captured": "2026-12-14",
+   "mistakes": [
+    {
+     "q": 4,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "At 11 p.m., a person climbed through a ground‑floor kitchen window of an occupied house as a trespasser. They took a wallet from a hallway table and moved towards the back door. The occupier stepped into the hallway. The trespasser pulled a screwdriver from a belt pouch, held it chest‑high, and said, “Get back or I’ll stab you,” before leaving through the back door with the wallet. The screwdriver was a standard tool, not adapted. Police later recovered the wallet nearby and the screwdriver in a hedge behind the property. Which of the following best describes the correct classification of the liability on these facts?",
+     "picked": "The defendant is liable for aggravated burglary because ‘has with him’ is satisfied when the item is accessible during the burglary, even if not in hand on entry.",
+     "correct": "The defendant is liable for aggravated burglary under s.10 because they committed a burglary and, at the time, had with them a weapon of offence.",
+     "why": "This is the best option. The defendant committed burglary (s.9(1)(b)) and had a screwdriver which, by threatening to stab, he intended to use to cause injury, making it a weapon of offence at the time (s.10(1)(b); R v Kelly; R v O’Leary).",
+     "picked_feedback": "No. While accessibility satisfies ‘has with him’, this option omits the crucial element that the screwdriver was intended for use to cause injury, which is why it qualifies as a weapon of offence under s.10."
+    },
+    {
+     "q": 10,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "At dusk, D approached E seated in a parked car. D said, “This ends now,” raised a sawn‑off shotgun, aimed at E’s chest through the open window from about one metre, and pulled the trigger twice. The gun discharged; the pellets missed as E ducked. D ran away. Later, in a recorded call, D told a friend, “I only wanted to scare him.” Which of the following statements best describes D’s criminal liability on these facts?",
+     "picked": "On these facts, D is guilty of attempted murder because impossibility and failure do not prevent liability once the trigger is pulled at a vital area.",
+     "correct": "On these facts, D is guilty of attempted murder: firing a loaded shotgun at close range is more than merely preparatory and evidences an intent to kill.",
+     "why": "This is the best option. Firing a loaded shotgun at a vital area from one metre is more than merely preparatory (CAA 1981, s.1(1)), and the lethal act permits inference of the specific intent to kill required for attempted murder (R v Whybrow).",
+     "picked_feedback": "No. While failure or impossibility does not negate attempt (Criminal Attempts Act 1981, s.1(2)), this statement omits the essential specific intent to kill for attempted murder. The better description links ‘more than merely preparatory’ conduct with evidence of an intent to kill, which is required."
+    }
+   ]
   }
  }
 }
