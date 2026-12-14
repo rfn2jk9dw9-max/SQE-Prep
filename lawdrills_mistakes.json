@@ -510,6 +510,73 @@
      "picked_feedback": "No. Children aged 12–14 may receive ISS if the custody threshold is met and they are persistent offenders; under‑15s are not ineligible per se."
     }
    ]
+  },
+  "0b277b35-9631-4e0f-8909-d26498a46d61": {
+   "title": "WEAK 1 · Crim Liability · homicide, OAPs, defences · draw 3",
+   "score": "70% 14/20",
+   "mistakes": [
+    {
+     "q": 14,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "Outside a public house, a person swung a thick glass tumbler at another person’s face from close range. The glass shattered on impact, causing deep lacerations requiring 24 stitches. The assailant stated he wanted to “teach him a lesson” after an insult. He denied intending serious injury but admitted foreseeing that the blow would cause some injury. He was sober and struck only once. No other weapon was used. Police arrested him at the scene after witnesses pointed him out. Which of the following best describes the most appropriate charge on these facts?",
+     "picked": "The most appropriate charge is s.18 causing grievous bodily harm with intent, given the deliberate blow with a glass to the face.",
+     "correct": "The most appropriate charge is s.20 wounding/inflicting grievous bodily harm, since he foresaw some harm and caused serious injury with the glass.",
+     "why": "This is the best option. S.20 requires a wound/GBH plus intention or recklessness as to some physical harm; his admission that he foresaw some injury satisfies the mens rea, and the lacerations meet the actus reus (Savage; Parmenter; Mowatt).",
+     "picked_feedback": "No. S.18 demands specific intent to cause GBH; although glassing the face is serious, he expressly denied intending serious injury, so s.20—proved by foresight of some harm—is the more certain charge on these facts."
+    },
+    {
+     "q": 12,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "On a narrow canal footpath without railings, a person approached another from behind and pushed the other’s shoulder with both hands as a prank. The other stumbled, fell from the path into shallow water, struck their head on a concrete ledge, and later died. The pusher had not spoken to the other beforehand. Several pedestrians nearby saw the push and said the path edge was uneven and close to the water. There was no prior confrontation. The push was delivered with enough force to move the other off balance while both were walking. The water was knee‑deep near the edge, with a steeper drop and submerged ledge adjacent to where the fall occurred. Which of the following best states whether unlawful act manslaughter is established on these facts?",
+     "picked": "Unlawful act manslaughter is made out because any unlawful battery suffices even if a reasonable person would not foresee a risk of harm.",
+     "correct": "Unlawful act manslaughter is made out: the push was a battery; a sober and reasonable person would foresee some physical harm; it caused death.",
+     "why": "This is the best option. The push is a battery; in that setting a reasonable person would foresee some physical harm; the act caused death, and mens rea for battery suffices.",
+     "picked_feedback": "No. A battery alone is insufficient; the act must be objectively dangerous, carrying a risk of some physical harm in the circumstances."
+    },
+    {
+     "q": 15,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A host held a dinner party at her home, where a guest consumed a large amount of alcohol and became aggressive. During a fight with another guest, the aggressive guest punched the other guest, causing him to fall onto a glass coffee table. The impact shattered the glass, resulting in deep cuts and a blow to the other guest's head. The host intervened to separate them and called an ambulance. Before it arrived, the injured guest lost a significant amount of blood. Despite medical assistance, he later died due to his injuries. The aggressive guest was subsequently charged with manslaughter. Witnesses confirmed that the injured guest was near the table when the fight occurred. The aggressive guest's lawyer argued that the injuries were not directly caused by the punch but by the presence of the glass table. The prosecution contended that the punch was the initiating factor in the events leading to the death. Which of the following best describes whether the aggressive guest's actions legally caused the other guest's death?",
+     "picked": "Yes, even if other factors contributed to the outcome.",
+     "correct": "Yes, because there was no break in the chain of causation.",
+     "why": "This is the best option. The aggressive guest's punch was an operating and substantial cause of death; neither the glass table's presence nor the host's reasonable rescue efforts amount to a novus actus interveniens, so legal causation is established.",
+     "picked_feedback": "No. It is true liability can exist despite contributing factors, but this option is incomplete because it does not address whether any subsequent act was an intervening event sufficient to break the chain of causation."
+    },
+    {
+     "q": 20,
+     "status": "unanswered",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "An urgent care centre triages an adult with severe headache and repeated vomiting after a minor fall earlier that week. Observations are within normal limits. A clinician arranges a non‑contrast CT head and is paged that the scanner has recorded an “alert: potential artefact, review recommended”. The clinician does not open the images during the shift and records a plan to review with radiology the next morning. The patient is discharged with safety‑net advice and returns home. Overnight the patient collapses and dies. A post‑mortem reveals an acute subdural haematoma with mass effect. The saved CT images show a clear hyperdense crescent which would have been visible had they been opened. The triage notes, the vital signs, and the alert wording are as described; no further information was available to the clinician at the time. Which of the following statements best states whether a serious and obvious risk of death was present at the time of the breach for gross negligence manslaughter?",
+     "picked": "",
+     "correct": "The risk did not exist because the time-of-breach, objective test excludes the unopened CT images.",
+     "why": "This is the best option. Under R v Rose, the existence of a serious and obvious risk of death is judged objectively at the time of breach, excluding information the defendant would have learned but for the breach. The unopened CT images cannot be used to establish such a risk at that moment.",
+     "picked_feedback": ""
+    },
+    {
+     "q": 7,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A person spends an evening drinking several double spirits in a busy bar. After a brief argument with a stranger, the person throws a heavy pint glass towards the stranger’s head from close range. The glass shatters and causes a deep facial laceration with tendon damage. The injury requires immediate suturing and later surgical treatment. Police arrest the person a few hours later. In interview, the person says there is no memory of the incident and that the drinking was voluntary to celebrate a birthday. Witnesses report that the person looked angry and appeared to aim the throw at the stranger’s head. Which offence under the Offences Against the Person Act 1861 best fits these facts, taking voluntary intoxication into account?",
+     "picked": "On these facts, s.18 is made out because the injuries were grave and aiming at the head proves an intent to cause serious harm.",
+     "correct": "On these facts, s.20 is made out because he was at least reckless about some harm and voluntary intoxication provides no defence.",
+     "why": "This is the best option. The wound and serious injury satisfy the actus reus of s.20, and throwing the heavy glass towards the stranger’s head supports at least recklessness as to some physical harm (R v Mowatt; R v Savage; DPP v Parmenter). Voluntary intoxication provides no defence to this basic intent offence (DPP v Majewski).",
+     "picked_feedback": "No. Although aiming at the head suggests intent, s.18 requires specific intent to cause GBH; voluntary intoxication can undermine proof of that intent (Majewski). Section 20 is the more secure, doctrine-backed conviction."
+    },
+    {
+     "q": 17,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A man diagnosed with recurrent depressive disorder stopped his prescribed medication two weeks earlier. On an evening at home he drank a large quantity of spirits over four hours. Neighbours heard shouting from the kitchen. Shortly afterwards, the emergency services found his partner with multiple stab wounds and a broken bottle on the floor. The man had superficial cuts to his hands and admitted using a kitchen knife. He said during a recorded interview that he had ‘lost control’ after an argument about finances. A forensic psychiatrist assessed him within 48 hours. Clinical notes record a depressive episode with psychotic features and prior episodes over the past year. The psychiatrist describes the condition as a recognised medical condition and states it significantly impaired his ability to form rational judgment and exercise self‑control at the time. A breath test taken on arrest two hours after the incident read 82 micrograms of alcohol per 100 millilitres of breath. There is no diagnosis of alcohol dependence syndrome. Text messages sent earlier that afternoon mention hearing accusatory voices and stopping medication. Which of the following statements best describes the availability of the partial defence of diminished responsibility on these facts?",
+     "picked": "On these facts, the partial defence of diminished responsibility is potentially available if the abnormality significantly contributed to the killing; it need not be the only cause provided it explains the conduct.",
+     "correct": "On these facts, the partial defence of diminished responsibility is potentially available because an abnormality from a recognised medical condition may substantially impair rational judgment or self‑control and explain the killing despite intoxication.",
+     "why": "This is the best option. A recognised medical condition with expert evidence of substantial impairment can found the defence even where the defendant was intoxicated; the jury must assess impairment due to the condition alone and whether it explains the conduct (CJA 2009 s.52; Dietschmann; Joyce).",
+     "picked_feedback": "No. Although it correctly states the ‘significant contributory factor’ test in s.52(1B), it omits the crucial mixed-intoxication direction that the jury must disregard alcohol’s effects; it is therefore less precise for these facts."
+    }
+   ],
+   "captured": "2026-12-14"
   }
  }
 }
