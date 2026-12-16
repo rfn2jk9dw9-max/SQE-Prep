@@ -604,6 +604,63 @@
      "picked_feedback": "No. While failure or impossibility does not negate attempt (Criminal Attempts Act 1981, s.1(2)), this statement omits the essential specific intent to kill for attempted murder. The better description links ‘more than merely preparatory’ conduct with evidence of an intent to kill, which is required."
     }
    ]
+  },
+  "8e947636-0cbb-4a7c-9b86-1ebc751acf6d": {
+   "title": "Criminal law & practice · draw 3",
+   "score": "80% 20/25",
+   "mistakes": [
+    {
+     "q": 22,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "stem": "A 16-year-old boy is taken to a police station in Manchester on suspicion of burglary. The custody sergeant is informed that the boy wishes to speak with a solicitor. The boy’s mother is abroad, and his uncle arrives after being contacted by the police. The boy is withdrawn, finds communication difficult, and tells the solicitor he does not understand what is happening. The custody record states the boy has been at the station for three hours. No interview has taken place. An officer intends to conduct the interview after the solicitor arrives. The boy has mild learning difficulties and is on a care plan with the local authority but is not 'looked after' (he is not in local authority care). No appropriate adult is present at the station. The uncle remains in the waiting area and has not met the boy. No interpreter is needed for communication. Which of the following best describes the required procedure before the police interview of the boy may commence?",
+     "picked": "Both the appropriate adult and the solicitor should be present during the police interview for the boy",
+     "correct": "An appropriate adult must be present before interviewing the boy, given his age and vulnerabilities",
+     "why": "This is the best option. The law requires that a suitable appropriate adult be physically present before interviewing a juvenile or a vulnerable suspect, such as this 16‑year‑old with learning difficulties, in order to safeguard his rights and ensure effective communication.",
+     "picked_feedback": "No. While it may be good practice for both to attend, the mandatory, non-waivable precondition for interviewing a juvenile or vulnerable suspect is the presence of a suitable appropriate adult; a solicitor’s attendance is a right which the suspect may exercise but is not a prerequisite for the interview to proceed if an appropriate adult is present."
+    },
+    {
+     "q": 25,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "stem": "A woman with moderate learning difficulties is charged with theft. She is due to appear for her first hearing at the magistrates’ court. Before the hearing, the woman meets with her solicitor. She expresses confusion about the process and asks whether she should plead guilty or not guilty. The prosecution has disclosed CCTV footage showing a person resembling the woman near the scene but not actually carrying out any theft. The woman maintains she did not take any property and is unsure why she was arrested. The solicitor observes that the woman is anxious and needs extra time to understand questions. No clear evidence links her to the taking of property. The woman wonders if pleading guilty would result in a quicker resolution and less stress. An appropriate adult has been arranged to assist the woman during the hearing in view of her communication needs. Which of the following actions best demonstrates the solicitor’s duties in advising the woman on her plea at the first hearing?",
+     "picked": "Ensure the woman understands the difference between guilty and not guilty pleas and the implications of each",
+     "correct": "Take time to ensure the woman’s instructions are informed, voluntary, and properly understood",
+     "why": "This is the best option. It encapsulates the solicitor’s duty to secure an informed, voluntary plea from a vulnerable client by adapting communication, checking comprehension and confirming instructions before any plea is entered.",
+     "picked_feedback": "No. Ensuring understanding of plea implications is essential but is only one element; the solicitor must also verify voluntariness and the client’s genuine instructions before a plea is entered."
+    },
+    {
+     "q": 18,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "stem": "A 32-year-old man has been charged with burglary of a commercial property, an either-way offence. The incident involved alleged theft of electronic equipment valued at £4,500 during business hours. The defendant has one previous conviction for a similar offence from five years ago. At his first appearance before the magistrates' court, the charge is read out. The prosecution outlines the facts and confirms the value of the items and the previous conviction. The defendant is legally represented and instructs his solicitor that he wishes to plead not guilty. His solicitor communicates this to the court. The defendant states that he would prefer summary trial due to concerns about delay if the case is sent to the Crown Court. Which of the following statements best describes the correct procedure for determining the appropriate trial venue for this case?",
+     "picked": "The seriousness of the offence and the defendant’s record are relevant to allocation; however, summary trial is permitted if not particularly complex.",
+     "correct": "If the defendant pleads not guilty to an either-way offence, the magistrates decide on allocation before the defendant's election.",
+     "why": "This is the best option. After a not guilty plea to an either-way offence the magistrates must first hold an allocation (mode of trial) hearing and decide whether to accept summary jurisdiction; only once they have decided to accept jurisdiction is the defendant invited to elect trial in the magistrates' court or in the Crown Court.",
+     "picked_feedback": "No. This mixes correct allocation factors with an oversimplified test (complexity is only one factor). It does not set out the statutory, sequential procedure (allocation hearing first, then defendant election if magistrates accept jurisdiction)."
+    },
+    {
+     "q": 24,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "stem": "A street robbery occurred at dusk. A single eye‑witness saw the assailant’s face briefly from across the road for a few seconds under weak street lighting. The eye‑witness had not previously known the suspect. There is no forensic or other supporting evidence. The prosecution case relies on the eye‑witness’s visual identification. The suspect contests being the assailant. Which of the following best describes the trial judge’s duty under the Turnbull guidance on this identification evidence?",
+     "picked": "The judge should leave the case to the jury with a full Turnbull warning, as any weaknesses go to weight rather than admissibility.",
+     "correct": "The judge should withdraw the case from the jury and direct an acquittal because the identification was a fleeting glance in difficult conditions without support.",
+     "why": "This is the best option. Turnbull requires withdrawal and an acquittal where the identification evidence is of poor quality (fleeting glance, weak lighting, distance, no prior familiarity) and there is no other evidence supporting its accuracy.",
+     "picked_feedback": "No. Under Turnbull, if the identification is of poor quality and there is no supporting evidence, the judge must withdraw the case and direct an acquittal, not simply leave it with a warning; the issue is sufficiency and safety, not mere admissibility."
+    },
+    {
+     "q": 12,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "stem": "A man is being prosecuted in the Crown Court for assault occasioning actual bodily harm following an incident at his family home. His wife was present during the alleged incident and has told the police she witnessed the events. The prosecution wishes to call the wife as a witness against her husband. The wife does not wish to give evidence, and she confirms she has not been threatened or coerced. The incident did not involve any allegation against a child, and the wife is not alleged to be a victim of the offence. Which of the following best describes the position regarding whether his wife can be compelled to give evidence for the prosecution in these proceedings?",
+     "picked": "His wife is not compellable by the prosecution because she is not alleged to be a victim and the offence does not involve a child.",
+     "correct": "His wife is compellable only if she is alleged to be a victim or the offence involves a child, which does not apply here.",
+     "why": "This is the best option. It precisely identifies both statutory exceptions to spousal compellability under section 80 PACE 1984 and expressly confirms that neither applies in this case, correctly applying the law to the facts.",
+     "picked_feedback": "No. While this statement correctly identifies the relevant circumstances, it lacks the clarity that these are the exclusive statutory conditions under which a spouse becomes compellable."
+    }
+   ],
+   "captured": "2026-12-16"
   }
  }
 }

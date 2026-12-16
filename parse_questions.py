@@ -201,7 +201,11 @@ _FOOTER_RE = re.compile(
     # e.g. "...ensure the client does - 21/09/2026, 16: not take action".
     # 35 bank options carried it. Anchored on dash + full date + comma +
     # hour + colon, which real option text never contains.
-    r'|(?<!\S)[-–—]\s*\d{1,2}/\d{1,2}/20\d{2},\s*\d{1,2}:\d{0,2}',
+    r'|(?<!\S)[-–—]\s*\d{1,2}/\d{1,2}/20\d{2},\s*\d{1,2}:\d{0,2}'
+    # H5P test titles carry "(updated Jan 2023)" / "(Jan updated 2023)", and
+    # the title header lands in options like the date does ("(updated Jan
+    # 2023) £4,493.75"; one option was the suffix twice and nothing else).
+    r'|\((?:Jan(?:uary)?\s+)?updated\s+(?:Jan(?:uary)?\s+)?20\d\d\)',
     re.I,
 )
 
@@ -212,6 +216,32 @@ def scrub_option(raw_text):
     text = _FOOTER_RE.sub("", raw_text)
     text = _PUA_RE.sub("", text)   # strip all private-use area glyphs
     return " ".join(text.split())
+
+
+# Canvas prints "Quizzes - Results            09/08/2026, 10:18" at the top of
+# every page. The "Quizzes - Results" half was already stripped from feedback
+# text, the date half was not, so 111 explanations in the bank carried
+# "... the solicitor has 09/08/2026, 10:18 breached both Principles ...".
+_EXPL_DATE_RE = re.compile(r'\s*\b\d{1,2}/\d{1,2}/20\d{2},\s*\d{1,2}:\d{2}\b\s*')
+# Canvas feedback opens with its verdict on the option she clicked WHEN SHE
+# SAT THE CANVAS TEST ("Based on your answer Incorrect. ..."). In the mock
+# that verdict is about a different attempt and can contradict the review
+# screen (Q58, 16 Dec: "Correct." printed under a question marked wrong).
+_EXPL_VERDICT_RE = re.compile(
+    r'^\s*(?:Based on your answer\s*)?(?:Correct|Incorrect)\s*(?:[.:!]|\s[-–—])\s*',
+    re.I,
+)
+
+def clean_explanation(text):
+    """Strip page-header dates and the stale Correct/Incorrect verdict."""
+    if not text:
+        return text
+    text = _EXPL_DATE_RE.sub(" ", text)
+    text = re.sub(r'Quizzes\s*-\s*Results', ' ', text)
+    text = " ".join(text.split())
+    text = re.sub(r'^Based on your answer\s*', '', text)
+    text = _EXPL_VERDICT_RE.sub('', text)
+    return text.strip()
 
 
 def _cell_has_colored_bg(page, cell_bbox):
@@ -898,13 +928,32 @@ def _parse_canvas_block(block, score):
             break
     classified = classified[start_idx:]
 
+    # A stem can contain an indented list ("comprising: / UK assets valued at
+    # £2,750,000, and / UK liabilities of £1,455,000.") at option indent. Those
+    # lines used to open the options early, the stem's own question line was
+    # then taken for an option, and the real five options were merged into
+    # one. If a body-indent line ending in "?" comes later, everything up to
+    # it is stem, whatever its indent.
+    stem_end = -1
+    for j, (ind, txt) in enumerate(classified):
+        if ind == -1:
+            continue
+        if ind <= 8 and re.match(r'Correct\b|Answer\s*:', txt):
+            break
+        if 0 <= ind <= 8 and txt.endswith('?'):
+            stem_end = j
+
     body_parts    = []
     option_groups = []   # list of [is_selected:bool, parts:list[str]]
+    sel_indent    = None # indent of the open selected option's first line
     correct_parts = []   # text fragments from "Correct An-"/"swer:" label
     state = 'body'
 
-    for ind, txt in classified:
+    for j, (ind, txt) in enumerate(classified):
         if ind == -1:           # blank line — skip without flushing
+            continue
+        if j <= stem_end:       # indented list inside the stem
+            body_parts.append(txt)
             continue
 
         # ── "Correct Answer:" label (0/1 questions) ──────────────────────────
@@ -963,11 +1012,23 @@ def _parse_canvas_block(block, score):
         if state == 'options':
             is_sel = (ind >= 14)
             if is_sel:
+                # On a 0/1 question Canvas prints a "Correct Answer:" box
+                # straight under her pick, one column further in (17 vs 16),
+                # with the "Correct An-"/"swer:" label interleaved. Its first
+                # and last lines used to be appended to her pick, so the
+                # picked option read "<her option> <head of correct answer>
+                # <tail of correct answer>" (Q81 and Q10, mock 16 Dec 2026).
+                # Anything indented past the pick's own first line is box text.
+                if (score < 1.0 and option_groups and option_groups[-1][0]
+                        and sel_indent is not None and ind > sel_indent):
+                    correct_parts.append(txt)
+                    continue
                 # Selected option (indent ~16): extend current selected group or start one
                 if option_groups and option_groups[-1][0]:
                     option_groups[-1][1].append(txt)
                 else:
                     option_groups.append([True, [txt]])
+                    sel_indent = ind
             else:
                 # Regular option (indent ~10)
                 # New option when: first option, starts uppercase/digit/symbol, or previous was selected
@@ -1149,8 +1210,9 @@ def parse_canvas_pdf(pdf_path, subject, paper):
         explanation = re.sub(r'Page \d+ of \d+', '', explanation)
         explanation = re.sub(r'Quizzes\s*-\s*Results', '', explanation)
         explanation = re.sub(r'\s{2,}', ' ', explanation).strip()
-        # "Based on your answer" prefixes the per-option feedback; drop it.
-        explanation = re.sub(r'^Based on your answer\s*', '', explanation).strip()
+        # "Based on your answer" prefixes the per-option feedback; drop it,
+        # together with the page-header date and the stale verdict.
+        explanation = clean_explanation(explanation)
 
         chap = re.search(r'See (\d+\.\d+(?:\.\d+)*)', explanation)
 
@@ -1495,6 +1557,41 @@ def drop_garbled_stems(questions):
     return kept
 
 
+def strip_correct_box_splice(questions):
+    """
+    Cached Canvas questions parsed before the box fix (16 Dec 2026) still carry
+    the "Correct Answer:" box glued to the option she picked: "<her option>.
+    <first line of the correct answer> <last line of it>". Cut such an option at
+    the point where the correct answer's opening words reappear.
+
+    Canvas sources only, and only when the text before the cut is a complete
+    sentence and the repeated opening is at least 7 words: H5P papers have
+    real options that embed another option ("Main residence, Premium Bonds and
+    the holiday home." vs "Premium Bonds and the holiday home.").
+    """
+    fixed = 0
+    for q in questions:
+        if not _is_canvas_name(q.get("source", "")):
+            continue
+        opts, ci = q.get("options") or [], q.get("correct_index")
+        if ci is None or not (0 <= ci < len(opts)):
+            continue
+        words = opts[ci].split()
+        if len(words) < 7:
+            continue
+        head = " ".join(words[:7])
+        for i, o in enumerate(opts):
+            if i == ci:
+                continue
+            pos = o.find(head)
+            if pos > 0 and re.search(r'[.?!]["”)]?$', o[:pos].rstrip()):
+                opts[i] = o[:pos].rstrip()
+                fixed += 1
+    if fixed:
+        _dbg(f"  [box] cut the Canvas Correct-Answer box out of {fixed} option(s)")
+    return questions
+
+
 def parse_all(tests_dir, cache_file=None):
     """
     Parse all PDFs in tests_dir, deduplicate by topic key (keeping the most
@@ -1628,6 +1725,11 @@ def parse_all(tests_dir, cache_file=None):
         _dbg(f"  [scrub] dropped {dropped} question(s) with an option that was "
              f"page furniture only")
     all_q = cleaned
+
+    for q in all_q:
+        if q.get("explanation"):
+            q["explanation"] = clean_explanation(q["explanation"])
+    all_q = strip_correct_box_splice(all_q)
 
     all_q = drop_garbled_stems(all_q)
     all_q = repair_wrapped_options(all_q)
