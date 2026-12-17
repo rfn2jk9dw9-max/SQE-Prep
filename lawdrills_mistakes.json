@@ -661,6 +661,43 @@
     }
    ],
    "captured": "2026-12-16"
+  },
+  "bd99c536-9e2a-43b2-9aee-2dcf40eafab7": {
+   "title": "WEAK 10 · DR procedure · service, case management, costs, evidence · draw 2",
+   "score": "85% 17/20",
+   "mistakes": [
+    {
+     "q": 5,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "An English company and an Italian company signed a contract in London for the supply of goods. The contract includes an arbitration clause specifying that any dispute is to be referred to arbitration in Milan under the rules of the Milan Chamber of Arbitration. The contract states that it is governed by English law. Later, a dispute arose regarding late delivery. The Italian company initiated proceedings in the courts of Milan. The English company objected, referring to the arbitration clause. The Italian company argued it was not bound by the arbitration clause and pointed to the contract's reference to English law and its preference for court proceedings. Neither party has commenced arbitration proceedings. The contract does not mention which courts have jurisdiction. No prior agreement exists between the parties regarding jurisdiction or dispute resolution, and the contract includes a provision on applicable law but does not address enforcement or the validity of the arbitration clause. Neither party has sought to stay or otherwise contest the Italian proceedings in another jurisdiction. Which of the following statements best describes the enforceability of the arbitration clause and jurisdiction in this scenario?",
+     "picked": "The arbitration clause is likely enforceable and the arbitral tribunal will ultimately have jurisdiction, regardless of the substantive governing law.",
+     "correct": "The arbitration clause's validity is governed by English law, but enforcement (whether the Italian court stays proceedings) depends on Italian procedural law.",
+     "why": "This is the best option. The parties chose English law to govern the contract and therefore the clause's substantive validity is governed by English law. Whether an Italian court stays or dismisses proceedings is a matter of Italian procedural law and international instruments such as the New York Convention.",
+     "picked_feedback": "No. While the clause may be substantively valid under English law, national courts (here, the Italian court seized first) apply their procedural rules to decide whether to stay proceedings; they also consider the clause's validity under the parties' chosen law as part of that assessment."
+    },
+    {
+     "q": 9,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A professional negligence claim for £500,000 has been issued in the High Court. The claimant is a private company incorporated in England and Wales. It alleges that a firm’s advisory errors caused loss on a failed investment. The defendant obtains the claimant’s latest filed accounts and a commercial credit report. The documents show minimal cash, net current liabilities of £150,000, and three unsatisfied county court judgments totalling £90,000. Correspondence exchanged during pre‑action and after issue does not identify any after‑the‑event insurance. Six weeks after issue, the defendant files an application supported by a witness statement exhibiting the accounts and credit report, seeking security for its costs ahead of the case management conference. Which of the following statements best describes whether the court will order security for costs?",
+     "picked": "The court will only consider security for costs after a defence has been filed and case management directions given.",
+     "correct": "Security is likely: the claimant is a company and there is reason to believe it cannot pay the defendant's costs if ordered.",
+     "why": "CPR 25.13(2)(c) is met: the claimant is a company and the evidence (unsatisfied CCJs, net current liabilities, no ATE indicated) gives reason to believe it cannot pay a costs order. The order remains discretionary (Keary factors), but on these facts it is likely.",
+     "picked_feedback": "No. Under CPR 25.12 an application for security for costs may be made at any stage; it need not await the defence or case management."
+    },
+    {
+     "q": 14,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A supplier entered into a contract to sell 2,000 units of construction material to a company in Manchester. Delivery was agreed to be in monthly instalments. After three months, the company failed to pay for two instalments, despite being contacted by the supplier's solicitors. In response, the company sent a letter denying liability for the sums claimed but did not provide any details of a defence. The supplier issued a claim in the County Court for the outstanding amounts, providing the contract, delivery notes, and copies of correspondence. Within one month of service, the supplier's solicitors applied to the court for summary judgment. The application included a witness statement from the supplier, the contract, and supporting invoices. The company has not filed a formal defence but previously indicated it intends to contest the claim. No evidence from the company has been filed with the court at the time of the application. The court has listed a hearing for the application. Which of the following statements best describes the court's approach to the supplier's application for summary judgment in these circumstances?",
+     "picked": "If the court grants summary judgment, it may grant judgment for part or all of the sum claimed",
+     "correct": "The court will consider whether the company has a real prospect of successfully defending the claim based on all material before it",
+     "why": "This is the best option. It accurately states the CPR test: the court assesses whether the defendant has a real prospect of success using all material placed before it when deciding a summary judgment application.",
+     "picked_feedback": "No. While this correctly states that judgment may be given for part or all of the sum claimed, it describes a possible outcome rather than the substantive test the court applies when deciding whether to grant summary judgment."
+    }
+   ],
+   "captured": "2026-12-17"
   }
  }
 }

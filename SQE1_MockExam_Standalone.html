@@ -120,6 +120,44 @@ button { cursor: pointer; font-family: inherit; }
   padding: 7px 14px; font-size: 0.82rem; border: 1.5px solid #6b7280;
   color: #6b7280; background: #fff; border-radius: 6px; font-weight: 500;
 }
+#btn-pause {
+  padding: 7px 14px; font-size: 0.82rem; border: 1.5px solid #1a56db;
+  color: #1a56db; background: #fff; border-radius: 6px; font-weight: 500;
+}
+#pause-overlay {
+  position: fixed; inset: 0; background: #f4f6fb; z-index: 1500;
+  display: none; align-items: center; justify-content: center;
+}
+#pause-overlay.visible { display: flex; }
+#pause-box {
+  background: #fff; border: 1px solid #ddd; border-radius: 12px;
+  padding: 36px 40px; max-width: 440px; width: 90%; text-align: center;
+}
+#pause-box h2 { font-size: 1.3rem; margin-bottom: 8px; }
+#pause-time { font-size: 2rem; font-weight: 700; color: #1a56db;
+  font-variant-numeric: tabular-nums; margin: 10px 0 6px; }
+#pause-stats { color: #555; font-size: 0.9rem; margin-bottom: 22px; }
+#pause-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+#btn-resume {
+  padding: 10px 26px; background: #1a56db; color: #fff; border: none;
+  border-radius: 7px; font-weight: 600; font-size: 0.95rem;
+}
+#btn-save-exit {
+  padding: 10px 22px; border: 1.5px solid #ddd; border-radius: 7px;
+  background: #fff; color: #333; font-weight: 500; font-size: 0.95rem;
+}
+#pause-note { font-size: 0.8rem; color: #888; margin-top: 16px; line-height: 1.5; }
+#resume-banner {
+  display: none; background: #eff6ff; border: 1.5px solid #93c5fd;
+  border-radius: 10px; padding: 16px 20px; margin-bottom: 20px;
+}
+#resume-banner.visible { display: block; }
+#resume-banner strong { display: block; margin-bottom: 4px; color: #1e3a8a; }
+#resume-banner .rb-info { font-size: 0.88rem; color: #333; margin-bottom: 12px; }
+#resume-banner button { padding: 8px 18px; border-radius: 6px; font-weight: 600;
+  font-size: 0.88rem; margin-right: 8px; }
+#btn-resume-saved { background: #1a56db; color: #fff; border: none; }
+#btn-discard-saved { background: #fff; color: #dc2626; border: 1.5px solid #dc2626; }
 #btn-end {
   padding: 7px 14px; font-size: 0.82rem; border: 1.5px solid #dc2626;
   color: #dc2626; background: #fff; border-radius: 6px; font-weight: 500;
@@ -413,8 +451,9 @@ button { cursor: pointer; font-family: inherit; }
     </div>
   </div>
 
-  <div class="setup-card">
+  <div class="setup-card" id="duration-card">
     <h2>Session Duration</h2>
+    <div id="duration-fixed-note" style="display:none;font-size:0.85rem;color:#1e3a8a;margin-bottom:10px"></div>
     <div class="radio-grid cols4">
       <div class="radio-option">
         <input type="radio" name="duration" id="d-30" value="30" checked>
@@ -430,7 +469,7 @@ button { cursor: pointer; font-family: inherit; }
       </div>
       <div class="radio-option">
         <input type="radio" name="duration" id="d-full" value="153">
-        <label for="d-full">Full session<div class="sub">85 q · 153 min</div></label>
+        <label for="d-full">Full session<div class="sub">85 q · 2 h 33 min</div></label>
       </div>
     </div>
   </div>
@@ -447,6 +486,12 @@ button { cursor: pointer; font-family: inherit; }
   </div>
 
   <div id="coverage-banner"></div>
+  <div id="resume-banner">
+    <strong>Paused session</strong>
+    <div class="rb-info" id="resume-info"></div>
+    <button id="btn-resume-saved">Resume</button>
+    <button id="btn-discard-saved">Discard</button>
+  </div>
   <button id="btn-start">Begin Session</button>
 </div>
 
@@ -463,6 +508,7 @@ button { cursor: pointer; font-family: inherit; }
     </div>
     <div class="exam-actions">
       <button id="btn-flag">⚑ Flag</button>
+      <button id="btn-pause">❚❚ Pause</button>
       <button id="btn-calc">⊞ Calculator</button>
       <button id="btn-end">End Session</button>
     </div>
@@ -489,6 +535,20 @@ button { cursor: pointer; font-family: inherit; }
       <button id="btn-confirm" disabled>Confirm Answer →</button>
       <p id="confirm-hint">Select an answer to continue. Answers cannot be changed after confirming.</p>
     </div>
+  </div>
+</div>
+
+<!-- ══════════ PAUSE OVERLAY ══════════ -->
+<div id="pause-overlay">
+  <div id="pause-box">
+    <h2>Session paused</h2>
+    <div id="pause-time">00:00</div>
+    <div id="pause-stats"></div>
+    <div id="pause-actions">
+      <button id="btn-resume">Resume</button>
+      <button id="btn-save-exit">Save &amp; exit</button>
+    </div>
+    <p id="pause-note">The clock is stopped and the question is hidden. Progress is saved in this browser, so you can close the page and resume later from the setup screen.</p>
   </div>
 </div>
 
@@ -1191,6 +1251,14 @@ function getPool(paper, source, sitting) {
 }
 
 // Show which subjects each session covers, on the session radio labels.
+// The SRA sample set is timed from its question count at the January 2027 pace
+// (153 min / 85 q = 1.8 min a question): 110 questions -> 198 min (3:18:00).
+// The duration radios do not apply to it. Revise sets keep the chosen timer.
+const MIN_PER_Q = 1.8;
+function fixedTimerMinutes(source, nQ) {
+  return source === 'sra' ? Math.round(nQ * MIN_PER_Q) : null;
+}
+
 function refreshSittingLabels() {
   const paperEl = document.querySelector('input[name="paper"]:checked');
   if (!paperEl) return;
@@ -1208,6 +1276,18 @@ function refreshSittingLabels() {
     const fixed = getSource() !== 'bank';
     card.style.opacity = fixed ? '0.5' : '';
     card.querySelectorAll('input[name="sitting"]').forEach(i => { i.disabled = fixed; });
+  }
+  const dcard = document.getElementById('duration-card');
+  const note  = document.getElementById('duration-fixed-note');
+  if (dcard && note) {
+    const src  = getSource();
+    const nQ   = src === 'sra' ? getPool(paper, src, null).length : 0;
+    const mins = fixedTimerMinutes(src, nQ);
+    dcard.querySelectorAll('input[name="duration"]').forEach(i => { i.disabled = mins != null; });
+    dcard.querySelectorAll('.radio-grid').forEach(g => { g.style.opacity = mins != null ? '0.5' : ''; });
+    note.style.display = mins != null ? 'block' : 'none';
+    if (mins != null) note.textContent =
+      `Timer set from the question count: ${nQ} questions × ${MIN_PER_Q} min = ${fmtClock(mins * 60)}.`;
   }
 }
 
@@ -1235,7 +1315,9 @@ function buildBankSummary() {
       banner.textContent = '⚠ This sample set has no questions for ' + paper + '.';
     } else {
       banner.style.display = 'block';
-      banner.textContent = `ℹ Published paper in the pre-2027 structure: all 90 questions of the book session across the whole of ${paper}, in book order with the book's question numbers (Q1–Q90). The session choice does not apply; the duration you pick only sets the timer (153 min = the real 2h33).`;
+      banner.textContent = source === 'sra'
+        ? `ℹ SRA sample questions: all ${pool.length} published questions for ${paper}, in the SRA's order. The session choice does not apply. The timer is fixed at ${fmtClock(fixedTimerMinutes(source, pool.length) * 60)} (${MIN_PER_Q} min a question, the January 2027 pace).`
+        : `ℹ Published paper in the pre-2027 structure: all 90 questions of the book session across the whole of ${paper}, in book order with the book's question numbers (Q1–Q90). The session choice does not apply; the duration you pick only sets the timer (153 min = the real 2h33).`;
     }
     return;
   }
@@ -1447,6 +1529,8 @@ function refreshStudiedSummary() {
 }
 
 function startSession(paper, durationMinutes, source, sitting) {
+  if (loadActive() && !confirm('You have a paused session. Starting a new one will discard it. Continue?')) return;
+  clearActive();
   source = source || 'bank';
   // The fixed sample sets predate the session split and are sat whole.
   sitting = (source === 'bank') ? String(sitting || '1') : null;
@@ -1458,6 +1542,9 @@ function startSession(paper, durationMinutes, source, sitting) {
       ? "No questions available for this session. Add PDFs to the Tests folder and regenerate the exam."
       : "This sample set has no questions for this paper."); return;
   }
+
+  const fixedMins = fixedTimerMinutes(source, qs.length);
+  if (fixedMins != null) durationMinutes = fixedMins;
 
   session = {
     paper, sitting, source, totalMinutes: durationMinutes,
@@ -1571,6 +1658,7 @@ document.getElementById('btn-confirm').addEventListener('click', () => {
   if (!checked) return;
   session.answers[session.currentIdx] = parseInt(checked.value);
   updateNav();
+  persistActive();
 
   const next = session.currentIdx + 1;
   if (next < session.questions.length) {
@@ -1590,6 +1678,7 @@ document.getElementById('btn-confirm').addEventListener('click', () => {
 document.getElementById('btn-flag').addEventListener('click', () => {
   const i = session.currentIdx;
   session.flags[i] = !session.flags[i];
+  persistActive();
   document.getElementById('btn-flag').classList.toggle('flagged', session.flags[i]);
   document.getElementById('btn-flag').textContent = session.flags[i] ? '⚑ Flagged' : '⚑ Flag';
   updateNav();
@@ -1620,6 +1709,9 @@ function submitExam() {
   closeModal();
   stopTimer();
   session.submitted = true;
+  session.paused = false;
+  document.getElementById('pause-overlay').classList.remove('visible');
+  clearActive();
 
   // Build result and save to Hostinger
   const qs = session.questions;
@@ -1673,24 +1765,137 @@ function submitExam() {
 //  TIMER
 // ══════════════════════════════════════════════════════════
 function startTimer() {
+  stopTimer();
   updateTimerDisplay();
   session.timerInterval = setInterval(() => {
     session.secondsLeft--;
     updateTimerDisplay();
+    if (session.secondsLeft % 15 === 0) persistActive();
     if (session.secondsLeft <= 0) {
       stopTimer();
       submitExam();
     }
   }, 1000);
 }
-function stopTimer() { clearInterval(session.timerInterval); }
+function stopTimer() { clearInterval(session.timerInterval); session.timerInterval = null; }
+// H:MM:SS once a sitting runs past an hour (a full session reads 2:33:00, not 153:00).
+function fmtClock(secs) {
+  secs = Math.max(0, secs | 0);
+  const h = Math.floor(secs / 3600), m = Math.floor(secs % 3600 / 60), s = secs % 60;
+  const mm = String(m).padStart(2,'0'), ss = String(s).padStart(2,'0');
+  return h > 0 ? `${h}:${mm}:${ss}` : `${mm}:${ss}`;
+}
 function updateTimerDisplay() {
-  const m = Math.floor(session.secondsLeft / 60);
-  const s = session.secondsLeft % 60;
   const el = document.getElementById('timer');
-  el.textContent = `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  el.textContent = fmtClock(session.secondsLeft);
   el.classList.toggle('warn', session.secondsLeft <= 300);
 }
+
+// ══════════════════════════════════════════════════════════
+//  PAUSE / RESUME
+// ══════════════════════════════════════════════════════════
+// The sitting in progress is kept in localStorage (answers, flags, the exact
+// paper drawn with its shuffled options, time left). Pausing stops the clock
+// and hides the question. Closing the page mid-sitting acts as a pause: the
+// clock resumes from the last save (every 15 s, every answer, and on pagehide).
+const LS_ACTIVE = 'sqe1_active_session';
+
+function persistActive() {
+  if (!session || session.submitted || !session.questions || !session.questions.length) return;
+  try {
+    const { timerInterval, ...rest } = session;
+    localStorage.setItem(LS_ACTIVE, JSON.stringify({ ...rest, savedAt: new Date().toISOString() }));
+  } catch(e) { console.warn('Could not save session in progress:', e); }
+}
+function loadActive() {
+  try {
+    const v = JSON.parse(localStorage.getItem(LS_ACTIVE));
+    return (v && Array.isArray(v.questions) && v.questions.length && !v.submitted) ? v : null;
+  } catch(e) { return null; }
+}
+function clearActive() { try { localStorage.removeItem(LS_ACTIVE); } catch(e) {} }
+
+function pauseStatsText() {
+  const n = session.questions.length;
+  const done = session.answers.filter(a => a !== null).length;
+  const fl = session.flags.filter(Boolean).length;
+  return `${done} of ${n} answered` + (fl ? ` · ${fl} flagged` : '') + ' · time remaining';
+}
+
+function pauseExam() {
+  if (session.submitted || session.paused) return;
+  stopTimer();
+  session.paused = true;
+  persistActive();
+  document.getElementById('calculator').classList.remove('visible');
+  document.getElementById('pause-time').textContent = fmtClock(session.secondsLeft);
+  document.getElementById('pause-stats').textContent = pauseStatsText();
+  document.getElementById('pause-overlay').classList.add('visible');
+}
+
+function resumeExam() {
+  if (session.submitted) return;
+  session.paused = false;
+  document.getElementById('pause-overlay').classList.remove('visible');
+  persistActive();
+  startTimer();
+}
+
+function saveAndExit() {
+  stopTimer();
+  session.paused = true;
+  persistActive();
+  document.getElementById('pause-overlay').classList.remove('visible');
+  showScreen('setup');
+  renderResumeBanner();
+  buildBankSummary();
+  document.getElementById('dash-loading').style.display = 'block';
+  document.getElementById('dash-content').style.display = 'none';
+  fetchSessions().then(renderDashboard);
+}
+
+function restoreActive() {
+  const saved = loadActive();
+  if (!saved) { renderResumeBanner(); return; }
+  session = { ...saved, timerInterval: null, paused: false, submitted: false };
+  delete session.savedAt;
+  document.getElementById('resume-banner').classList.remove('visible');
+  showScreen('exam');
+  buildNavGrid();
+  const first = session.answers.findIndex(a => a === null);
+  renderQuestion(first >= 0 ? first : Math.min(session.currentIdx || 0, session.questions.length - 1));
+  updateTimerDisplay();
+  pauseExam();   // reopen on the pause screen; the clock starts on Resume
+}
+
+function renderResumeBanner() {
+  const b = document.getElementById('resume-banner');
+  const saved = loadActive();
+  if (!saved) { b.classList.remove('visible'); return; }
+  const n = saved.questions.length;
+  const done = (saved.answers || []).filter(a => a !== null).length;
+  const src = saved.source === 'sra' ? ' · SRA Official'
+            : saved.source === 'revise1' ? ' · Revise SQE S1'
+            : saved.source === 'revise2' ? ' · Revise SQE S2' : '';
+  const when = saved.savedAt ? new Date(saved.savedAt).toLocaleString('en-GB',
+    { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
+  document.getElementById('resume-info').textContent =
+    `${saved.paper}${saved.sitting ? ' Session ' + saved.sitting : ''}${src} · ` +
+    `${done} of ${n} answered · ${fmtClock(saved.secondsLeft)} left` + (when ? ` · paused ${when}` : '');
+  b.classList.add('visible');
+}
+
+document.getElementById('btn-pause').addEventListener('click', pauseExam);
+document.getElementById('btn-resume').addEventListener('click', resumeExam);
+document.getElementById('btn-save-exit').addEventListener('click', saveAndExit);
+document.getElementById('btn-resume-saved').addEventListener('click', restoreActive);
+document.getElementById('btn-discard-saved').addEventListener('click', () => {
+  if (!confirm('Discard the paused session? Its answers will not be scored or saved.')) return;
+  clearActive();
+  renderResumeBanner();
+});
+window.addEventListener('pagehide', persistActive);
+renderResumeBanner();
 
 // ══════════════════════════════════════════════════════════
 //  RESULTS
