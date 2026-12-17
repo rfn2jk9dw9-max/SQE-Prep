@@ -86,7 +86,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-seri
 
 <div class="header">
   <h1>COLP Revision <em>Programme</em></h1>
-  <p>New chapters done by 27 Dec · one revisit, flashcards and a Law Drills set a day · Unseen Revise papers 28 &amp; 30 Dec, SRA 7 &amp; 8 Jan · No Saturdays · No COLP days · Ends 13 Jan 2027</p>
+  <p>New chapters done by 27 Dec · one revisit, flashcards and a Law Drills set a day · SRA papers 17 Dec, unseen Revise papers 21 &amp; 24 Dec · No Saturdays · No COLP days · Ends 13 Jan 2027</p>
 </div>
 
 <div class="stats" id="stats"></div>
@@ -209,18 +209,18 @@ const FIRST_PASS_END = '2026-12-27';
 // free days: no chapter, revisit, flashcards or drill on them.
 const MOCK_TOOL = 'https://rfn2jk9dw9-max.github.io/SQE-Prep/SQE1_MockExam_Standalone.html';
 const UNSEEN_PAPERS = {
-  '2026-12-28': { flk:'FLK1', src:'Revise SQE FLK1 practice assessment', qs:180,
-    how:'Mock tool, paper FLK1: "Revise SQE Sample, Session 1" (90 q, 2h42), break, then "Session 2" (90 q). No checking answers in between.' },
-  '2026-12-30': { flk:'FLK2', src:'Revise SQE FLK2 practice assessment', qs:180,
-    how:'Mock tool, paper FLK2: "Revise SQE Sample, Session 1" (90 q, 2h42), break, then "Session 2" (90 q).' },
-  '2027-01-07': { flk:'FLK1', src:'SRA sample questions FLK1', qs:110,
-    how:'Mock tool, paper FLK1: "SRA Official Samples" (all 110 FLK1 questions, about 3h20 at 1.8 min a question). One break at the halfway point.' },
-  '2027-01-08': { flk:'FLK2', src:'SRA sample questions FLK2', qs:110,
-    how:'Mock tool, paper FLK2: "SRA Official Samples" (all 110 FLK2 questions, about 3h20). One break at the halfway point.' },
+  // Moved 17 Dec 2026: both SRA papers sat on 17 Dec (FLK1 in the morning,
+  // 77%), the Revise papers brought forward to the week of 21 Dec, no Wednesday.
+  '2026-12-17': { flk:'FLK1+2', src:'SRA sample questions FLK1 and FLK2', qs:220,
+    how:'Mock tool, "SRA Official Samples": FLK1 in the morning (done, 77%), FLK2 in the afternoon (all 110 FLK2 questions, the timer sets itself to 3h18).' },
+  '2026-12-21': { flk:'FLK1', src:'Revise SQE FLK1 practice assessment', qs:180,
+    how:'Mock tool, paper FLK1: "Revise SQE Sample, Session 1" (90 q, Full session timer), break, then "Session 2" (90 q). No checking answers in between.' },
+  '2026-12-24': { flk:'FLK2', src:'Revise SQE FLK2 practice assessment', qs:180,
+    how:'Mock tool, paper FLK2: "Revise SQE Sample, Session 1" (90 q, Full session timer), break, then "Session 2" (90 q).' },
 };
 // The day after each Revise paper is a free day, but its drill slot is given
 // over to reviewing that paper's explanations (the drill would compete with it).
-const REVIEW_DAYS = { '2026-12-29': '2026-12-28', '2026-12-31': '2026-12-30' };
+const REVIEW_DAYS = { '2026-12-22': '2026-12-21', '2026-12-25': '2026-12-24' };
 // Modules taught after this date can't get a slot before Dec 14
 const DEFAULT_DONE = ['CONT1.1','CONT1.2','CONT1.3'];
 
