@@ -53,7 +53,17 @@
     out.push({ q: +n, status: /incorrect/.test(lab) ? 'wrong' : 'unanswered',
                subject: subj[n] || '', stem, picked, correct, why, picked_feedback: pickedFb });
   }
-  const res = { set_id: location.pathname.split('/').pop(), title, score: score.trim(), mistakes: out };
+  // Questions and wrong answers per subject, over EVERY question of the set
+  // (17 Dec 2026), so the weak-spot ranking can count the right answers too.
+  const by_subject = {};
+  [...document.querySelectorAll('button[aria-label*="jump to question"]')].forEach(b => {
+    const lab = b.getAttribute('aria-label') || '';
+    const n = (lab.match(/Question (\d+)/) || [])[1];
+    const k = subj[n] || '';
+    const r = by_subject[k] = by_subject[k] || [0, 0];
+    r[0]++; if (!/, correct/.test(lab)) r[1]++;
+  });
+  const res = { set_id: location.pathname.split('/').pop(), title, score: score.trim(), by_subject, mistakes: out };
   const pre = document.createElement('pre'); pre.style.whiteSpace = 'pre-wrap';
   pre.textContent = JSON.stringify(res, null, 1);
   const m0 = document.querySelector('main'); m0.replaceChildren(pre);

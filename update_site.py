@@ -412,6 +412,16 @@ def main():
     except Exception as e:
         print(f"  ⚠ Could not refresh topic-test record: {e}")
 
+    # One weak-spot rule (17 Dec 2026): Law Drills results into the revision
+    # page, then the rule copied into weak_spots.js for the mock exam page.
+    # Must run after the topic-test record above, which it copies.
+    try:
+        import build_weak_spots
+        n = build_weak_spots.main()
+        print(f"  ✓ weak_spots.js rebuilt ({n} Law Drills rows)")
+    except Exception as e:
+        print(f"  ⚠ Could not rebuild weak_spots.js: {e}")
+
     # ── 2b. Inject personal mistakes into revision guide FLASHCARDS ──
     # (Mistakes belong in the flip-card flashcard deck, NOT woven into the
     # chapter notes prose — see extract_mistakes.inject_mistake_flashcards.)
@@ -490,6 +500,8 @@ def main():
         # `git add -A`, but the sandbox path pushes an explicit list — without
         # this entry the two paths publish different things.
         "SQE1_COLP_Revision.html": SCRIPT_DIR / "SQE1_COLP_Revision.html",
+        # Shared weak-spot rule, loaded by the mock exam page (build_weak_spots.py).
+        "weak_spots.js": SCRIPT_DIR / "weak_spots.js",
     }
     index_html = SCRIPT_DIR / "index.html"
     if index_html.exists():
