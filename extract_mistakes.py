@@ -1695,8 +1695,37 @@ def _gather_all_wrong_answers(tests_dir: Path, progress_file: Path, cache_file: 
     print(f"  Mock exam PDFs: {len(mock)} wrong answers")
     wrong.extend(mock)
 
+    retagged = retag_fixed_sets(wrong)
+    if retagged:
+        print(f"  Fixed-set subjects applied: {retagged} (SRA sample / Revise SQE)")
     print(f"  Total wrong answers: {len(wrong)}")
     return wrong
+
+
+def retag_fixed_sets(wrong: list) -> int:
+    """SRA sample questions were saved, and printed in mock PDFs, with their
+    set's name as the subject ("SRA Original Sample", "SRA Sample Set"), which
+    matches no flashcard deck, so those mistakes were silently dropped. Give
+    every SRA / Revise question its real subject from fixed_set_tags.json
+    (written by tag_fixed_sets.py), looked up on the first 100 characters of
+    the normalised stem. Returns how many entries changed."""
+    f = Path(__file__).resolve().parent / "fixed_set_tags.json"
+    try:
+        tags = json.loads(f.read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"  ⚠ fixed_set_tags.json unreadable, SRA mistakes keep set labels: {e}")
+        return 0
+    k = lambda t: re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()[:100]
+    by = {k(t["stem"]): t for t in tags}
+    n = 0
+    for e in wrong:
+        t = by.get(k(e.get("questionText")))
+        if t and e.get("subject") != t["subject"]:
+            e["subject"] = t["subject"]
+            if t.get("chapter"):
+                e["chapter"] = t["chapter"]
+            n += 1
+    return n
 
 
 def get_personal_notes(tests_dir: Path, progress_file: Path, cache_file: Path = None) -> dict[str, list[str]]:

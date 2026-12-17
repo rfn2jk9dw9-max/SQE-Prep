@@ -350,7 +350,8 @@
     "An airport worker negligently pulls an aeroplane too close to an exit tunnel, causing damage to the tunnel, resulting in significant delays to passengers arriving at the airport. One affected passenger is on a plane that lands at 5am, but they are not able to disembark until 10.30am. They had intended to drive their family straight home from the airport. However, as a result of the delay, the pass",
     "A water company is digging in the public highway outside of a biscuit factory and negligently cuts through a power cable which is the only source of electricity into the factory. All of the biscuit mix currently in the system is destroyed, and the factory remains without power for 3 days, meaning it cannot continue production during that time. Which losses can the factory owner recover from the wa",
     "While discussing an ongoing legal matter, a solicitor told the client that they were working on a large corporate deal, which would result in the merger of two high street banks. The client had long held shares in one of the banks, and the solicitor confirmed that the value of those shares would increase significantly in a few weeks. The client asked whether the deal would definitely go through, a",
-    "A businessperson has agreed to meet a friend for lunch, just a couple of miles away from their office. As they are tight for time and do not want to be late, they choose to drive and pay for parking in an expensive city centre multi-storey car park. In fact, the friend was 30 minutes late. If the businessperson had known that the friend would be late, they could have walked the couple of miles and"
+    "A businessperson has agreed to meet a friend for lunch, just a couple of miles away from their office. As they are tight for time and do not want to be late, they choose to drive and pay for parking in an expensive city centre multi-storey car park. In fact, the friend was 30 minutes late. If the businessperson had known that the friend would be late, they could have walked the couple of miles and",
+    "A woman is given a new electronic tablet (‘the Tablet’) as a birthday present from her friend. The friend bought it from a local retailer (‘the Retailer’). The Retailer was unaware that the friend was buying it as a present for the woman. When the woman tries to use the Tablet, she is unable to switch it on as there is a fault with the power button. The woman does not want to tell her friend that "
    ],
    "legacy": {
     "q": "Pure economic loss: what can be recovered in negligence?",
@@ -361,7 +362,8 @@
     "Recoverable: personal injury, damage to the claimant's property, and financial loss that flows from that damage.",
     "Not recoverable as a rule: pure economic loss, meaning financial loss not caused by damage to the claimant's person or property (Spartan Steel).",
     "Exception: an assumption of responsibility, such as a negligent statement relied on in a special relationship (Hedley Byrne).",
-    "A solicitor can owe a duty to a third party for financial loss (White v Jones)."
+    "A solicitor can owe a duty to a third party for financial loss (White v Jones).",
+    "A defect in the product itself (the cost of repairing or replacing it) is pure economic loss. Negligence has no strict liability."
    ],
    "trap": "Split the losses. The damaged batch and the profit on it are recoverable; profits lost while the power was off are not. 'All financial losses' is wrong, and so is ruling out a solicitor's liability only because the loss is financial."
   },
@@ -374,7 +376,8 @@
    "members": [
     "A smoker has lung cancer as a result of smoking for several years. The smoker has only ever smoked the same brand of cigarettes, all produced by the same manufacturer. Can the smoker sue the manufacturer under the Consumer Protection Act 1987 (the Act)?",
     "A customer purchased a flat-pack desk from a high street store for their home office. The desk is part of a range of furniture supplied to retailers by a wholesaler, under the wholesaler’s own brand. However, the pack is manufactured by another company. The assembly instructions in the pack did not differentiate between two types of screw, both of which were supplied. The customer used the wrong t",
-    "A vaccine has been produced to protect humans against a new virus. The manufacturer of the vaccine uses new technology in the creation of the vaccine, and it passes the necessary safety checks before being released to market. The manufacturer has made significant profits from sales of the new vaccine. After the vaccine has been in circulation for several months, it becomes clear that the vaccine h"
+    "A vaccine has been produced to protect humans against a new virus. The manufacturer of the vaccine uses new technology in the creation of the vaccine, and it passes the necessary safety checks before being released to market. The manufacturer has made significant profits from sales of the new vaccine. After the vaccine has been in circulation for several months, it becomes clear that the vaccine h",
+    "A man is using his new mountain bike which is a state of the art product. It has a specially developed metal frame which enhances the bike’s performance over rough terrain. However, due to metal corrosion in some of the screws, which was unforeseeable, the handle bar snaps in two when the man is using it. He breaks both wrists. Which of the following best explains whether the man can recover damag"
    ],
    "legacy": {
     "q": "Consumer Protection Act 1987: is the product defective, who is liable, and which defences apply?",
@@ -388,7 +391,7 @@
     "Development risks defence (s 4): the state of scientific and technical knowledge did not allow the defect to be discovered.",
     "Reasonable care is not a defence."
    ],
-   "trap": "'The manufacturer took reasonable care' never defeats a CPA claim. Cigarettes are not excluded from the Act; they are not defective because they meet what people generally expect."
+   "trap": "'The manufacturer took reasonable care' never defeats a CPA claim. Cigarettes are not excluded from the Act; they are not defective because they meet what people generally expect. Foreseeability of the defect is irrelevant: ask only whether the product is defective."
   },
   {
    "id": "TORT-occupiers-liability",
@@ -417,12 +420,13 @@
   {
    "id": "TORT-nuisance-remedies",
    "deck": "TORT",
-   "front": "Private nuisance: which remedies are available?",
+   "front": "Private nuisance: which defences and remedies are available?",
    "rule": "ABATEMENT: cut overhanging branches back to the boundary, and the branches belong to the tree owner, so offer them back. INJUNCTION: the usual remedy for a CONTINUING nuisance, because damages are not adequate.",
    "why": "Self-help is limited to the boundary; a continuing interference points to an injunction.",
    "members": [
     "A homeowner notices that a neighbour’s tree is overhanging their garden. What advice would you give to the homeowner?",
-    "A tenant finds that their neighbour is regularly playing loud music in the middle of the night. They ask the neighbour to stop, but the disturbance continues. Which one of the following statements best describes whether it is likely that the tenant could obtain an injunction to prevent the neighbour from playing the music?"
+    "A tenant finds that their neighbour is regularly playing loud music in the middle of the night. They ask the neighbour to stop, but the disturbance continues. Which one of the following statements best describes whether it is likely that the tenant could obtain an injunction to prevent the neighbour from playing the music?",
+    "For the last 24 years a man has run a business from premises on the outskirts of a village. The man obtained planning permission for this business use when he started his business. The only house in the immediate vicinity of the man’s business has been owned and occupied by a woman for the last 22 years. The noise from the man’s business has always been considerable but the woman did not complain "
    ],
    "legacy": {
     "q": "Nuisance: which remedies are available?",
@@ -430,11 +434,13 @@
    },
    "example": "A neighbour's branches overhang the garden and their music plays loudly every night.",
    "rule_lines": [
+    "Prescription is a defence once the nuisance has been actionable for 20 years without force, secrecy or permission (Sturges v Bridgman). Putting up with it out of friendship is not permission.",
+    "Coming to the nuisance and planning permission are not defences.",
     "Abatement: the claimant may cut overhanging branches back to the boundary, and must offer the cuttings back to the tree's owner.",
     "Injunction: the usual remedy for a continuing nuisance, but always discretionary.",
     "The court may award damages instead of an injunction (Coventry v Lawrence)."
    ],
-   "trap": "An injunction is never available as of right."
+   "trap": "An injunction is never available as of right. Prescription does apply to private nuisance."
   },
   {
    "id": "SERV-equality-act",
@@ -499,7 +505,8 @@
     "A client has sold their 40% shareholding in X PLC (an unlisted company) for £5m to a company incorporated in the British Virgin Islands which already holds 10% of the voting shares in X PLC. A solicitor’s firm is dealing with the negotiation of the terms on which the sale will be concluded. The client wants advice about tax efficient investments for the proceeds. Can solicitor’s team arrange this ",
     "A firm of solicitors is considering providing financial services to its clients. The firm intends to offer a full range of financial options, including shares, debentures, insurance, and pensions. The firm is not authorised by the Financial Conduct Authority (FCA). Clients will be billed separately for legal and financial advice. Which of the following best represents the firm’s options?",
     "An experienced solicitor in a firm specialising in family law is advising a client who has just obtained a substantial settlement in a divorce. The client wishes to purchase a property with part of the settlement and will need a mortgage. The client also wishes to invest the rest of the settlement and asks the solicitor for advice on investing in company stock and shares. The solicitor has experie",
-    "A registered law firm has recently decided to expand by venturing into the provision of regulated financial services activities. The partners wish to know whether the type of activities the firm intends to provide can be offered by a law firm. Which is the best advice to give to the partners of this firm about financial services activities?"
+    "A registered law firm has recently decided to expand by venturing into the provision of regulated financial services activities. The partners wish to know whether the type of activities the firm intends to provide can be offered by a law firm. Which is the best advice to give to the partners of this firm about financial services activities?",
+    "A solicitor is employed by a law firm. Neither the solicitor nor her firm are authorised by the Financial Conduct Authority to make financial promotions in accordance with the Financial Services and Markets Act 2000 and associated secondary legislation (FSMA). The solicitor takes part in a half marathon. At the end of the run the solicitor talks to another runner who admires the solicitor’s sungla"
    ],
    "legacy": {
     "q": "Financial services: can the firm do this without FCA authorisation?",
@@ -511,19 +518,21 @@
     "Step 2: does an exclusion apply? For example, the sale of a body corporate, or acting as trustee or personal representative.",
     "Step 3: does the Part 20 exemption for professional firms apply? The activity must arise out of and be incidental to the legal work, and any commission must be accounted for to the client.",
     "Even under Part 20, the firm must not recommend that a client buys a particular investment.",
-    "With no authorisation, exclusion or exemption, carrying on a regulated activity is a criminal offence."
+    "With no authorisation, exclusion or exemption, carrying on a regulated activity is a criminal offence.",
+    "Financial promotion (FSMA s 21) only covers communications made in the course of business. A chat at a race between private individuals is not one."
    ],
    "trap": "Run the three steps in order before deciding. Your wrong answers jumped straight to 'offence' or to competence, which is a separate question."
   },
   {
    "id": "SERV-legal-aid",
    "deck": "SERV",
-   "front": "Legal aid: is the matter in scope, and how is means assessed?",
+   "front": "Legal aid: is the matter in scope, how is means assessed, and is police-station advice free?",
    "rule": "Most private family law is OUTSIDE scope after LASPO 2012, but cases to prevent child abduction are in scope with NO means test. In means testing, a PARTNER's gross income is AGGREGATED with the applicant's.",
    "why": "Scope first, then means.",
    "members": [
     "A couple is going through divorce proceedings, and they have a 12-year- old child of the marriage. One day, the mother takes the child from school with the intention to take the child to another country. The father wants to apply for prohibited steps order. Is legal aid available in this case?",
-    "A veterinarian has been charged with fraud and the trial will take place in the Crown Court. The veterinarian is currently unemployed but is married to a teacher who is in full time employment. Will the veterinarian’s partner’s income be considered when calculating eligibility for legal aid?"
+    "A veterinarian has been charged with fraud and the trial will take place in the Crown Court. The veterinarian is currently unemployed but is married to a teacher who is in full time employment. Will the veterinarian’s partner’s income be considered when calculating eligibility for legal aid?",
+    "A man is arrested and detained at a police station on suspicion of common assault which is a summary only offence. The man is homeless and has no income. The man is not legally represented during his interview under caution, in which he denies the offence. After the interview the man is told that he will be charged with the offence. The man states that he now wants legal advice as he does not want"
    ],
    "legacy": {
     "q": "Legal aid: is the matter in scope, and how is means assessed?",
@@ -534,7 +543,8 @@
     "Scope first (LASPO 2012 Sch 1). Most private family law is out of scope.",
     "Child abduction cases are in scope, with no means test.",
     "Private family cases with evidence of domestic abuse or child abuse are in scope, subject to means.",
-    "In the means test, a partner's income and capital are added to the applicant's, unless the partner is the opponent."
+    "In the means test, a partner's income and capital are added to the applicant's, unless the partner is the opponent.",
+    "Advice at the police station is free to anyone arrested and held in custody: no means test, no merits test, whatever the offence."
    ],
    "trap": "Not every case about children is in scope. Answer scope before means."
   },
@@ -657,13 +667,14 @@
   {
    "id": "SYS-hra-s3-s4",
    "deck": "SYS",
-   "front": "Human Rights Act 1998: what can a court do with an Act that conflicts with the Convention?",
+   "front": "Human Rights Act 1998: who can bring a claim, and what can a court do with an Act that conflicts with the Convention?",
    "rule": "s 3: interpret it, AS FAR AS POSSIBLE, compatibly with Convention rights. If that is impossible, s 4: a DECLARATION OF INCOMPATIBILITY. The court can never quash or disapply an Act.",
    "why": "s 3 before s 4. The declaration leaves the Act in force; Parliament decides what to do.",
    "members": [
     "A person made an application for judicial review on the grounds of Human Rights Act 1998. The person alleges that the Disability Act 2001, which requires disabled individuals not to leave the house unless they are accompanied, is in breach of the Convention rights. The court has found the Disability Act incompatible with the Convention. Which of the following remedies is the court likely to award ",
     "The Supreme Court has been asked to interpret Anti-Terror Act 2020 (the Act) s 2. While interpreting the legislation, the court followed Human Rights Act 1998 s 3. Which of the below best describes what the judge is trying to do?",
-    "When interpreting Criminal Offences Act 1975 s 6, the court found that the section is not compatible with the European Convention on Human Rights. As a result, the judge interpreted the law in such a way as to make it compatible. However, in doing so, the judge went against the original intention of the legislation. Which of the following statements best explains what the judge is permitted do?"
+    "When interpreting Criminal Offences Act 1975 s 6, the court found that the section is not compatible with the European Convention on Human Rights. As a result, the judge interpreted the law in such a way as to make it compatible. However, in doing so, the judge went against the original intention of the legislation. Which of the following statements best explains what the judge is permitted do?",
+    "A woman in the UK asserts that her rights under Article 8 of the European Convention on Human Rights (ECHR) have been infringed by a public authority. Although she wishes to protest, she is unwilling to bring court proceedings under the Human Rights Act 1998 (HRA) against the public authority, because of the publicity she might receive, and because of the possible cost. The woman’s wealthy cousin "
    ],
    "legacy": {
     "q": "Human Rights Act 1998: what can a court do with an Act that conflicts with the Convention?",
@@ -671,6 +682,7 @@
    },
    "example": "A claimant says a section of an Act breaches Article 8.",
    "rule_lines": [
+    "s 7: only the victim of the act can bring proceedings. A relative or other representative has no standing.",
     "s 3: read and give effect to the legislation, as far as possible, compatibly with Convention rights.",
     "s 4: if that is impossible, the higher courts may make a declaration of incompatibility.",
     "The Act stays in force; Parliament decides what to do.",
@@ -3305,27 +3317,6 @@
    "trap": "Look for who owed and breached a duty. The other passenger's act does not relieve the airline."
   },
   {
-   "id": "TORT-s4",
-   "deck": "TORT",
-   "kind": "single",
-   "front": "",
-   "rule": "Neither a primary nor a secondary victim because they were not at risk of physical harm and do not meet the criteria to be secondary victim.",
-   "why": "Proximity in time and space is one of the criteria to establish someone as a secondary victim, not a primary victim. See 2.1.6.2.",
-   "members": [
-    "A large crane accidentally dropped a 25-tonne block of concrete on a bus, killing nine people and seriously injuring 12 more. It has since been found that the crane operator was drunk when operating the crane. A banker was shopping on a nearby street when they heard the crash and they rushed to help, as they are trained in first aid. They assisted the paramedics that were already at the scene. Later, the banker discovered that one of the people killed had been in their class in primary school. Since the accident, the banker has suffered from post-traumatic stress disorder and has had to give up their job as a result. In the context of a negligence claim based on a psychiatric illness, how is the banker likely to be classified?"
-   ],
-   "legacy": {
-    "q": "A large crane accidentally dropped a 25-tonne block of concrete on a bus, killing nine people and seriously injuring 12 more. It has since been found that the crane operator was drunk when operating the crane. A banker was shopping on a nearby street when they heard the crash and they rushed to help, as they are trained in first aid. They assisted the paramedics that were already at the scene. Later, the banker discovered that one of the people killed had been in their class in primary school. Since the accident, the banker has suffered from post-traumatic stress disorder and has had to give up their job as a result. In the context of a negligence claim based on a psychiatric illness, how is the banker likely to be classified?",
-    "c": " Neither a primary nor a secondary victim because they were not at risk of physical harm and do not meet the criteria to be secondary victim."
-   },
-   "answer": "Neither a primary nor a secondary victim.",
-   "rule_lines": [
-    "Primary victim: in the zone of physical danger, or reasonably believing so (Page v Smith).",
-    "Secondary victim: close tie of love and affection with the person harmed, presence at the event or its immediate aftermath, and perception with their own senses (Alcock)."
-   ],
-   "trap": "Proximity in time and space is a secondary-victim requirement, not what makes a primary victim."
-  },
-  {
    "id": "TORT-s5",
    "deck": "TORT",
    "kind": "single",
@@ -4532,27 +4523,6 @@
     "Devolved: justice and policing, health, education, agriculture, the environment, tourism, economic development, internal transport."
    ],
    "trap": "Social welfare is largely reserved to Westminster."
-  },
-  {
-   "id": "SYS-s5",
-   "deck": "SYS",
-   "kind": "single",
-   "front": "",
-   "rule": "The judge must apply the precedent if the circumstances are not sufficiently different to distinguish it.",
-   "why": "Under the principle of vertical precedent, a High Court judge is bound by a ratio of the Supreme Court if the circumstances are similar. A judge can only distinguish a binding precedent if the circumstances are different. See 11.1.6. 04/10/2026, 19:21",
-   "members": [
-    "During proceedings, counsel for a claimant has referred the judge hearing a civil case in the High Court to a recent precedent from the Supreme Court which has almost identical facts and the legal reasoning given was the ratio. However, the judge does not agree with the precedent decision. Which of the following statements best summarises the impact of this precedent decision upon the judge in the High Court?"
-   ],
-   "legacy": {
-    "q": "During proceedings, counsel for a claimant has referred the judge hearing a civil case in the High Court to a recent precedent from the Supreme Court which has almost identical facts and the legal reasoning given was the ratio. However, the judge does not agree with the precedent decision. Which of the following statements best summarises the impact of this precedent decision upon the judge in the High Court?",
-    "c": " The judge must apply the precedent if the circumstances are not sufficiently different to distinguish it."
-   },
-   "answer": "The judge must follow it unless the facts are different enough to distinguish it.",
-   "rule_lines": [
-    "Vertical precedent: the High Court is bound by the ratio of the Supreme Court and the Court of Appeal.",
-    "A judge may distinguish only where the material facts differ, never because they disagree."
-   ],
-   "trap": "Disagreement is not a reason to distinguish."
   },
   {
    "id": "SYS-s6",
@@ -5932,27 +5902,6 @@
    "trap": "You reversed the adjustments."
   },
   {
-   "id": "BUS7-s24",
-   "deck": "BUS7",
-   "kind": "single",
-   "front": "",
-   "rule": "£20,000.",
-   "why": "",
-   "members": [
-    "A basic rate UK resident and domiciled taxpayer had the following gains in this tax year: a gain of £40,000 on a vintage Porsche, a gain of £10,000 on a Treasury bond and a gain of £20,000 on a painting. How much was the taxpayer’s chargeable gains in this year before the annual allowance?"
-   ],
-   "legacy": {
-    "q": "A basic rate UK resident and domiciled taxpayer had the following gains in this tax year: a gain of £40,000 on a vintage Porsche, a gain of £10,000 on a Treasury bond and a gain of £20,000 on a painting. How much was the taxpayer’s chargeable gains in this year before the annual allowance?",
-    "c": " £20,000."
-   },
-   "answer": "£20,000.",
-   "rule_lines": [
-    "Exempt from CGT: cars (including vintage cars) and gilts (Treasury bonds).",
-    "The painting is chargeable."
-   ],
-   "trap": "A vintage car is still a car."
-  },
-  {
    "id": "BUS7-s25",
    "deck": "BUS7",
    "kind": "single",
@@ -5993,27 +5942,6 @@
     "They decide matters reserved to members, such as changing the articles and removing directors. Directors run the business day to day."
    ],
    "trap": "Shareholders do have influence through their votes."
-  },
-  {
-   "id": "BUS7-s27",
-   "deck": "BUS7",
-   "kind": "single",
-   "front": "",
-   "rule": "A majority (over 50%) of shareholder votes cast at the meeting is needed to pass the resolution. As this threshold has not been reached, the director remains in office.",
-   "why": "Removing a director (s 168) needs an ORDINARY resolution: a simple majority, i.e. MORE than 50% of votes cast. A 50:50 tie fails, so the director stays. The Model Articles for private companies give the chair NO casting vote at a general meeting (only at board meetings, art 13).",
-   "members": [
-    "A private limited company adopts the Model Articles as provided by the Companies Act. Special notice of a general meeting to remove a director has been given and a general meeting is being held to vote on the resolution to remove the director. Exactly 50% of the votes cast in the meeting are cast for the resolution, the other 50% against. Which of the following summaries best describe the outcome of the vote?"
-   ],
-   "legacy": {
-    "q": "A private limited company adopts the Model Articles as provided by the Companies Act. Special notice of a general meeting to remove a director has been given and a general meeting is being held to vote on the resolution to remove the director. Exactly 50% of the votes cast in the meeting are cast for the resolution, the other 50% against. Which of the following summaries best describe the outcome of the vote?",
-    "c": " A majority (over 50%) of shareholder votes cast at the meeting is needed to pass the resolution. As this threshold has not been reached, the director remains in office."
-   },
-   "answer": "The resolution fails: more than 50% is needed, so the director stays.",
-   "rule_lines": [
-    "Removal of a director (s 168) needs an ordinary resolution: more than 50% of votes cast.",
-    "Under the Model Articles for private companies, the chair has no casting vote at a general meeting."
-   ],
-   "trap": "50% is not a majority."
   },
   {
    "id": "BUS7-s28",
@@ -7376,8 +7304,255 @@
    "why": "Inherited from a spouse is not a fresh start: the deceased spouse's ownership period is added. With replacement property, spending any of the proceeds on non-business assets means BR is unavailable.",
    "members": [
     "A UK taxpayer owns the following investments, with a total value of £2m, some of which they are considering transferring by way of gift. They have made no other transfer of business property in the previous 7 years. Which one of the following proposed gifts would already be eligible for business relief (BR) on the information given?",
-    "A UK taxpayer owned shares in an unquoted trading company. The shares were purchased for £40,000 and had been owned for over 10 years before being sold for £140,000. The taxpayer used the proceeds to purchase an interest in a trading partnership a month later for £130,000. The taxpayer had spent the other £10,000 on Christmas presents. Three months after the purchase of the interest in the partner"
-   ]
+    "A UK taxpayer owned shares in an unquoted trading company. The shares were purchased for £40,000 and had been owned for over 10 years before being sold for £140,000. The taxpayer used the proceeds to purchase an interest in a trading partnership a month later for £130,000. The taxpayer had spent the other £10,000 on Christmas presents. Three months after the purchase of the interest in the partner",
+    "Three solicitors set up in partnership six months ago. They shared profits equally and ran their business from an office owned personally by one of the partners which he bought seven months ago. The partner who owned the office has now died. At the date of his death, the partnership business was valued at £900,000 and the office was valued at £700,000. Which of the following best describes the ava"
+   ],
+   "nuance": "Land owned by a partner and used by the partnership gets 50% BR, and only if the partnership interest itself qualifies. Six months' trading gives nothing on either.",
+   "rule_lines": [
+    "Business relief needs two years' ownership immediately before the transfer (IHTA 1984 s 106).",
+    "Property inherited from a spouse or civil partner counts the spouse's period of ownership too (s 108).",
+    "Replacement property can count the old property's ownership (two of the last five years), but only if all the sale proceeds were reinvested in business property (s 107)."
+   ],
+   "trap": "Inheriting from a spouse is not a fresh start. A business run for six months, or an office bought seven months ago, gets no relief at all.",
+   "example": "A partner dies six months after the firm started, owning the office it trades from."
+  },
+  {
+   "id": "TORT-psychiatric-harm",
+   "deck": "TORT",
+   "front": "Psychiatric harm: is the claimant a primary or secondary victim, and is any duty owed?",
+   "rule": "Primary victim: in the zone of physical danger, or reasonably believing so (Page v Smith). Secondary victim: close tie of love and affection with the person harmed, presence at the event or its immediate aftermath, and perception with their own senses (Alcock). A bystander with no close tie to the victim is owed no duty.",
+   "why": "No tie, no duty: the answer turns on duty, not remoteness or a recognised condition. Proximity in time and space is a secondary-victim requirement, not what makes a primary victim.",
+   "members": [
+    "A large crane accidentally dropped a 25-tonne block of concrete on a bus, killing nine people and seriously injuring 12 more. It has since been found that the crane operator was drunk when operating the crane. A banker was shopping on a nearby street when they heard the crash and they rushed to help, as they are trained in first aid. They assisted the paramedics that were already at the scene. Later, the banker discovered that one of the people killed had been in their class in primary school. Since the accident, the banker has suffered from post-traumatic stress disorder and has had to give up their job as a result. In the context of a negligence claim based on a psychiatric illness, how is the banker likely to be classified?",
+    "A man and a woman who had never met each other were at a swimming pool. The man had a lesson from a qualified instructor but due to the negligence of the instructor the man struggled in the deep end of the pool and drowned. The woman saw the entire incident and developed traumatic neurosis as a result. Can the woman recover damages against the instructor for the traumatic neurosis?"
+   ],
+   "rule_lines": [
+    "Primary victim: in the zone of physical danger, or reasonably believing so (Page v Smith).",
+    "Secondary victim: close tie of love and affection with the person harmed, presence at the event or its immediate aftermath, and perception with their own senses (Alcock).",
+    "A bystander with no close tie to the victim is owed no duty."
+   ],
+   "trap": "No tie, no duty: the answer turns on duty, not remoteness or a recognised condition. Proximity in time and space is a secondary-victim requirement, not what makes a primary victim.",
+   "example": "A stranger watches a swimmer drown through an instructor's negligence and develops PTSD."
+  },
+  {
+   "id": "BUS-cgt-rules",
+   "deck": "BUS7",
+   "front": "CGT: who pays on a partnership gain, what is exempt, and what carries forward?",
+   "rule": "Partnership gain: each partner pays CGT on their share, in the capital profit-sharing ratio. The firm pays nothing. Allowable losses carry forward indefinitely. The annual exempt amount cannot be carried forward. Exempt from CGT: cars (including vintage cars) and gilts (Treasury bonds).",
+   "why": "A capital gain is never income tax. Losses carry forward, the annual exemption does not. A vintage car is still a car.",
+   "members": [
+    "A basic rate UK resident and domiciled taxpayer had the following gains in this tax year: a gain of £40,000 on a vintage Porsche, a gain of £10,000 on a Treasury bond and a gain of £20,000 on a painting. How much was the taxpayer’s chargeable gains in this year before the annual allowance?",
+    "An ordinary trading partnership has three partners: the senior partner, the managing partner, and the junior partner. The three partners share income profits equally and capital profits in accordance with their capital contributions as follows: Senior partner: 50% Managing partner: 30% Junior partner: 20% Five years ago, the firm purchased office premises. The premises have just been sold for a pr",
+    "A woman does not make any disposals for Capital Gains Tax (CGT) purposes in the 2025/26 tax year. She made £2,000 losses for CGT purposes in the 2024/25 tax year. Which of the following statements best describes the woman’s CGT position?"
+   ],
+   "rule_lines": [
+    "Partnership gain: each partner pays CGT on their share, in the capital profit-sharing ratio. The firm pays nothing.",
+    "Allowable losses carry forward indefinitely.",
+    "The annual exempt amount cannot be carried forward.",
+    "Exempt from CGT: cars (including vintage cars) and gilts (Treasury bonds)."
+   ],
+   "trap": "A capital gain is never income tax. Losses carry forward, the annual exemption does not. A vintage car is still a car."
+  },
+  {
+   "id": "BUS-ordinary-resolution",
+   "deck": "BUS7",
+   "front": "Ordinary resolution: a majority of what?",
+   "rule": "More than 50% of the votes cast by members present and entitled to vote (CA 2006 s 282). On a poll, votes are counted per share. Absent shareholders do not count. Removing a director (s 168) and approving a director's service contract for more than two years (s 188) both need an ordinary resolution. Under the Model Articles for private companies, the chair has no casting vote at a general meeting.",
+   "why": "The base is votes cast, not all shareholders. Exactly 50% fails.",
+   "members": [
+    "A private limited company adopts the Model Articles as provided by the Companies Act. Special notice of a general meeting to remove a director has been given and a general meeting is being held to vote on the resolution to remove the director. Exactly 50% of the votes cast in the meeting are cast for the resolution, the other 50% against. Which of the following summaries best describe the outcome of the vote?",
+    "A private limited company has four ordinary shareholders. Shareholder 1 and Shareholder 2 each own 30% of the company’s ordinary shares; Shareholder 3 and Shareholder 4 each own 20% of the company’s ordinary shares. The company has unamended model articles as set out in Schedule 1 to the Companies (Model Articles) Regulations 2008. Recently, the shareholders all received proper notice of a members"
+   ],
+   "rule_lines": [
+    "More than 50% of the votes cast by members present and entitled to vote (CA 2006 s 282). On a poll, votes are counted per share.",
+    "Absent shareholders do not count.",
+    "Removing a director (s 168) and approving a director's service contract for more than two years (s 188) both need an ordinary resolution.",
+    "Under the Model Articles for private companies, the chair has no casting vote at a general meeting."
+   ],
+   "trap": "The base is votes cast, not all shareholders. Exactly 50% fails.",
+   "example": "On a poll, 30% of the shares vote for, 20% against and the holders of 50% stay away."
+  },
+  {
+   "id": "SYS-precedent",
+   "deck": "SYS",
+   "front": "Precedent: which earlier decisions bind this court?",
+   "rule": "Vertical precedent: the High Court is bound by the ratio of the Supreme Court and the Court of Appeal. The Court of Appeal is bound by its own earlier decisions, subject to the Young v Bristol Aeroplane exceptions. Privy Council decisions are persuasive only, unless the Board expressly directs domestic courts to follow it (Willers v Joyce). A judge may distinguish only where the material facts differ, never because they disagree.",
+   "why": "A Privy Council decision does not displace the Court of Appeal's own precedent. Disagreement is not a reason to distinguish.",
+   "members": [
+    "During proceedings, counsel for a claimant has referred the judge hearing a civil case in the High Court to a recent precedent from the Supreme Court which has almost identical facts and the legal reasoning given was the ratio. However, the judge does not agree with the precedent decision. Which of the following statements best summarises the impact of this precedent decision upon the judge in the High Court?",
+    "In an appeal before the Court of Appeal, the appellant relies in argument on an earlier decision of the Judicial Committee of the Privy Council (JCPC) which indicates that the appeal should be allowed. The respondent relies in argument on an earlier decision of the Court of Appeal which indicates that the appeal should not be allowed. How should the Court of Appeal treat the two decisions to which"
+   ],
+   "rule_lines": [
+    "Vertical precedent: the High Court is bound by the ratio of the Supreme Court and the Court of Appeal.",
+    "The Court of Appeal is bound by its own earlier decisions, subject to the Young v Bristol Aeroplane exceptions.",
+    "Privy Council decisions are persuasive only, unless the Board expressly directs domestic courts to follow it (Willers v Joyce).",
+    "A judge may distinguish only where the material facts differ, never because they disagree."
+   ],
+   "trap": "A Privy Council decision does not displace the Court of Appeal's own precedent. Disagreement is not a reason to distinguish."
+  },
+  {
+   "id": "TORT-duty-new-situation",
+   "deck": "TORT",
+   "front": "Duty of care in a situation with no precedent: what does the court consider?",
+   "rule": "Established category (for example physical damage caused by a positive act): the duty follows precedent (Robinson v CC West Yorkshire). No precedent: all three Caparo questions. Was harm foreseeable, is there proximity, and is it fair, just and reasonable to impose a duty?",
+   "why": "With no precedent the court asks all three questions, not two of them.",
+   "members": [
+    "A woman is driving her car along a road when she sees the warning light indicating low engine oil light up. The woman stops the car at the side of the road and turns on the car’s hazard warning lights. A passing motorist (‘the Motorist’) sees the woman’s car and stops to offer his assistance. The Motorist has some spare engine oil and the woman agrees that he should pour some of this into the woma"
+   ],
+   "rule_lines": [
+    "Established category (for example physical damage caused by a positive act): the duty follows precedent (Robinson v CC West Yorkshire).",
+    "No precedent: all three Caparo questions. Was harm foreseeable, is there proximity, and is it fair, just and reasonable to impose a duty?"
+   ],
+   "trap": "With no precedent the court asks all three questions, not two of them."
+  },
+  {
+   "id": "TORT-injury-death-damages",
+   "deck": "TORT",
+   "front": "Injury and death claims: what is recoverable, and who gets bereavement damages?",
+   "rule": "Bereavement damages (FAA 1976 s 1A): the spouse or civil partner, or a cohabitant of at least two years. Parents only where the deceased was an unmarried minor. Children never. Dependency damages are a separate claim open to all dependants. Private medical treatment is recoverable even if the NHS would have treated the claimant (Law Reform (Personal Injuries) Act 1948 s 2(4)). Other property damaged in the accident is recoverable, including business equipment and valuables.",
+   "why": "Being dependent does not entitle anyone to bereavement damages. A damaged business laptop is property damage, not pure economic loss.",
+   "members": [
+    "An adult man is killed in a car accident. A woman is liable in negligence for causing the accident and the man’s death. The man was married at the time of his death and is survived by his wife and their one-year old son. The man is also survived by both his parents. The man’s wife, son and parents are all dependent on the man. The man had made a will leaving all his estate to his wife and son. Who",
+    "A motorist negligently causes a collision with another car which is driven by a woman. As a result of the negligent collision, the woman suffers several losses. She suffers serious hand and arm injuries which will require extensive physiotherapy. The woman intends to pay for private physiotherapy as the waiting list on the National Health Service is many months long. Her car is badly damaged and r"
+   ],
+   "rule_lines": [
+    "Bereavement damages (FAA 1976 s 1A): the spouse or civil partner, or a cohabitant of at least two years. Parents only where the deceased was an unmarried minor. Children never.",
+    "Dependency damages are a separate claim open to all dependants.",
+    "Private medical treatment is recoverable even if the NHS would have treated the claimant (Law Reform (Personal Injuries) Act 1948 s 2(4)).",
+    "Other property damaged in the accident is recoverable, including business equipment and valuables."
+   ],
+   "trap": "Being dependent does not entitle anyone to bereavement damages. A damaged business laptop is property damage, not pure economic loss."
+  },
+  {
+   "id": "BUS-charges",
+   "deck": "BUS7",
+   "front": "Company charges: what happens if a charge is not registered, and can the company sell charged assets?",
+   "rule": "An unregistered charge is void against a liquidator, an administrator and the company's creditors (CA 2006 s 859H). The debt stays payable but unsecured. Notice of the unregistered charge does not save it. Fixed charge: the company cannot dispose of the asset without the chargeholder's consent. Floating charge: the company deals with the assets freely until the charge crystallises.",
+   "why": "Notice and the order of creation do not rescue an unregistered charge. 'Not yet crystallised' describes a floating charge, never a fixed one.",
+   "members": [
+    "A company created a floating charge over all its assets in favour of a trade supplier, as security for sums due from time to time. Five years later, the same company entered into a debenture with a bank, creating a floating charge over all the assets of the company, as security for a loan from the bank. The trade supplier’s charge was not registered at Companies House. However, before the debentur",
+    "A company has created a fixed charge in favour of its bank over machinery owned by the company and used in the company’s factory. The company is solvent. The fixed charge has been correctly registered at Companies House. The company now wishes to sell some of the machinery and seeks legal advice on how to proceed. What advice should the company receive in relation to the sale of the machinery?"
+   ],
+   "rule_lines": [
+    "An unregistered charge is void against a liquidator, an administrator and the company's creditors (CA 2006 s 859H). The debt stays payable but unsecured.",
+    "Notice of the unregistered charge does not save it.",
+    "Fixed charge: the company cannot dispose of the asset without the chargeholder's consent.",
+    "Floating charge: the company deals with the assets freely until the charge crystallises."
+   ],
+   "trap": "Notice and the order of creation do not rescue an unregistered charge. 'Not yet crystallised' describes a floating charge, never a fixed one."
+  },
+  {
+   "id": "SYS-jr-grounds",
+   "deck": "SYS",
+   "front": "Judicial review: which ground do the facts show?",
+   "rule": "Illegality: the body acted outside its statutory power, for example using a power to build houses and access roads to build a cinema and shopping complex. Apparent bias: would a fair-minded and informed observer conclude that there was a real possibility of bias (Porter v Magill)? Automatic disqualification is narrow: the decision-maker is a party or has a direct financial interest in the outcome (Dimes; Pinochet). Otherwise use the Porter v Magill test.",
+   "why": "Do not mix the two bias tests: the fair-minded observer belongs to apparent bias. Having a statutory power is no answer where the plan goes beyond it.",
+   "members": [
+    "A client objects to a decision which has been made to grant planning permission for the building of a supermarket on land near his home. The client has discovered that the chairman of the planning committee that made the decision is a non-executive director of the supermarket chain in question. Which of the following best describes the status of this decision?",
+    "A local authority has statutory power to compulsorily purchase land for the purpose of building residential houses and access roads to the houses. The local authority approves a development plan and intends to acquire the land needed for the development plan by way of compulsory purchase. The development plan includes a new housing estate and a large cinema and shopping complex, with a dual carria"
+   ],
+   "rule_lines": [
+    "Illegality: the body acted outside its statutory power, for example using a power to build houses and access roads to build a cinema and shopping complex.",
+    "Apparent bias: would a fair-minded and informed observer conclude that there was a real possibility of bias (Porter v Magill)?",
+    "Automatic disqualification is narrow: the decision-maker is a party or has a direct financial interest in the outcome (Dimes; Pinochet). Otherwise use the Porter v Magill test."
+   ],
+   "trap": "Do not mix the two bias tests: the fair-minded observer belongs to apparent bias. Having a statutory power is no answer where the plan goes beyond it."
+  },
+  {
+   "id": "SERV-cfa",
+   "deck": "SERV",
+   "front": "Conditional fee agreement: what can the solicitor charge the client?",
+   "rule": "Base costs plus the success fee, a percentage uplift on base costs of up to 100%. The success fee cannot be recovered from the losing side; the client pays it. Personal injury only: the success fee is capped at 25% of damages, excluding future losses.",
+   "why": "The 25% cap applies to personal injury claims only.",
+   "members": [
+    "A claim for damages for professional negligence is settled on terms that the defendant surveyor must pay to the claimant damages of £60,000 together with the claimant’s legal costs, to be assessed on the standard basis. A year ago, the claimant had entered into a written conditional fee agreement with her solicitor which provided for a success fee of 90%. The solicitor has calculated his professio"
+   ],
+   "rule_lines": [
+    "Base costs plus the success fee, a percentage uplift on base costs of up to 100%.",
+    "The success fee cannot be recovered from the losing side; the client pays it.",
+    "Personal injury only: the success fee is capped at 25% of damages, excluding future losses."
+   ],
+   "trap": "The 25% cap applies to personal injury claims only.",
+   "example": "Professional negligence claim, base costs £20,000, success fee 90%: the client can be charged £38,000."
+  },
+  {
+   "id": "COND-referrals",
+   "deck": "COND",
+   "front": "Referring a client to a third party: what must the solicitor do?",
+   "rule": "Tell the client about any financial or other interest in the referral (Code 5.1), such as a family link, even if no fee is paid. The referral must be in the client's best interests and must not compromise the solicitor's independence.",
+   "why": "The answer is disclosure. Routing the referral through someone else does not remove the interest.",
+   "members": [
+    "A solicitor has been instructed by a client company that is suffering cash flow difficulties. The solicitor has been instructed by the client to advise on its directors’ duties in respect of monitoring the company’s financial position. In the course of discussions, the client mentions that it is considering attempting to improve its financial position by investing in equity securities and asks whe"
+   ],
+   "rule_lines": [
+    "Tell the client about any financial or other interest in the referral (Code 5.1), such as a family link, even if no fee is paid.",
+    "The referral must be in the client's best interests and must not compromise the solicitor's independence."
+   ],
+   "trap": "The answer is disclosure. Routing the referral through someone else does not remove the interest."
+  },
+  {
+   "id": "COND-court-time",
+   "deck": "COND",
+   "front": "Duties to the court: may a solicitor take on two hearings that might clash?",
+   "rule": "Do not waste the court's time (Code 2.6). Taking on overlapping hearings and arriving late breaches it, whatever the motive. Saving the client costs is no justification; instruct someone else to cover.",
+   "why": "This is not a conflict of interest between the two clients.",
+   "members": [
+    "A solicitor works in a litigation department at a firm of solicitors. She realises that two of her matters are listed for hearings of 30 minutes each, in the same court centre on the same morning, but before different judges. The first hearing is scheduled to start at 10.30am (‘the First Hearing’). The second hearing is scheduled to start at 11am (‘the Second Hearing’). The solicitor intends to at"
+   ],
+   "rule_lines": [
+    "Do not waste the court's time (Code 2.6).",
+    "Taking on overlapping hearings and arriving late breaches it, whatever the motive. Saving the client costs is no justification; instruct someone else to cover."
+   ],
+   "trap": "This is not a conflict of interest between the two clients."
+  },
+  {
+   "id": "CONT-third-party-rights",
+   "deck": "CONT",
+   "front": "Can someone who is not a party enforce the contract?",
+   "rule": "Privity: only the parties can enforce it. Contracts (Rights of Third Parties) Act 1999: a third party can enforce a term that expressly allows it, or that purports to confer a benefit on them, if the contract identifies them by name, class or description. A gift bought for someone else, with nothing in the contract about them, gives them no rights.",
+   "why": "It is not enough that the goods were objectively likely to be a gift. The recipient must be identified in the contract.",
+   "members": [
+    "A customer buys a television from a shopkeeper on 24 December. It is a gift for his daughter. He does not inform the shopkeeper that it is a gift for someone else. When his daughter opens the box she discovers the television is defective. She travels to the shop on 26 December and asks for a replacement or refund. The shopkeeper refuses. What advice should be given to the daughter?"
+   ],
+   "rule_lines": [
+    "Privity: only the parties can enforce it.",
+    "Contracts (Rights of Third Parties) Act 1999: a third party can enforce a term that expressly allows it, or that purports to confer a benefit on them, if the contract identifies them by name, class or description.",
+    "A gift bought for someone else, with nothing in the contract about them, gives them no rights."
+   ],
+   "trap": "It is not enough that the goods were objectively likely to be a gift. The recipient must be identified in the contract."
+  },
+  {
+   "id": "CONT-exclusion-implied-terms",
+   "deck": "CONT",
+   "front": "Exclusion clauses: which implied terms can never be excluded?",
+   "rule": "Title (SGA 1979 s 12): can never be excluded (UCTA 1977 s 6(1)). Description, quality and fitness for purpose (SGA ss 13-15): between businesses, excludable if reasonable (UCTA s 6(1A)); against a consumer, never (CRA 2015 s 31). Liability for death or personal injury caused by negligence: never (UCTA s 2(1)).",
+   "why": "Fitness for purpose can be excluded between businesses. Title cannot.",
+   "members": [
+    "A self-employed builder who wishes to buy goods from a building supplies company contacts a solicitor for advice about the one page written contract that the company has sent to him. The reverse of the contract states the company’s standard written terms of business. The builder has been asked to sign, date and return the contract to the company if he wishes to use the company to supply goods. The"
+   ],
+   "rule_lines": [
+    "Title (SGA 1979 s 12): can never be excluded (UCTA 1977 s 6(1)).",
+    "Description, quality and fitness for purpose (SGA ss 13-15): between businesses, excludable if reasonable (UCTA s 6(1A)); against a consumer, never (CRA 2015 s 31).",
+    "Liability for death or personal injury caused by negligence: never (UCTA s 2(1))."
+   ],
+   "trap": "Fitness for purpose can be excluded between businesses. Title cannot."
+  },
+  {
+   "id": "DISP-forms-of-address",
+   "deck": "DISP",
+   "front": "How do you address the judge?",
+   "rule": "District Judge (county court or magistrates' court): 'Judge'. Circuit Judge: 'Your Honour'. High Court Judge: 'My Lord' or 'My Lady'. Master of the High Court: 'Master'.",
+   "why": "'Your Honour' is for a Circuit Judge, not a District Judge.",
+   "members": [
+    "A solicitor is instructed by a claimant in a personal injury claim. The matter proceeds to trial where the solicitor appears before a male District Judge in the County Court at a hearing centre which is located outside London. How should the solicitor address the judge?"
+   ],
+   "rule_lines": [
+    "District Judge (county court or magistrates' court): 'Judge'.",
+    "Circuit Judge: 'Your Honour'.",
+    "High Court Judge: 'My Lord' or 'My Lady'.",
+    "Master of the High Court: 'Master'."
+   ],
+   "trap": "'Your Honour' is for a Circuit Judge, not a District Judge."
   }
  ],
  "reviewed": [
