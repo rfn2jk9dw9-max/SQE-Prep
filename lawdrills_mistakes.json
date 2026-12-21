@@ -698,6 +698,49 @@
     }
    ],
    "captured": "2026-12-17"
+  },
+  "1dcd1825-9872-488b-bd6d-91264ec4ca29": {
+   "title": "WEAK 11 · BLP · tax, security, bankruptcy",
+   "score": "85% 17/20",
+   "by_subject": {
+    "BUSINESS LAW AND PRACTICE": [
+     20,
+     3
+    ]
+   },
+   "mistakes": [
+    {
+     "q": 8,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "An individual is UK‑resident in England. For 2026/27: personal allowance £12,570; basic rate band to £50,270 total income; higher rate to £125,140; dividend allowance £500; dividend tax rates 10.75% (basic rate band) and 35.75% (higher rate band); PSA £1,000/£500/£0 (basic/higher/additional). Employment income is £60,000. Bank interest is £800. Dividends are £1,200. No other reliefs apply. For 2026/27 income tax is charged at 20% (basic rate) and 40% (higher rate) on non-savings and savings income, and the starting rate for savings is 0% on up to £5,000 of savings income, reduced £1 for £1 by taxable non-savings income above the personal allowance. What is the 2026/27 income tax liability (to the nearest pound)?",
+     "picked": "The 2026/27 income tax liability is £11,981.",
+     "correct": "The 2026/27 income tax liability is £11,802.",
+     "why": "This is the best option. After PA, £47,430 employment is taxed (£37,700 @ 20% and £9,730 @ 40%). Interest £800 uses the £500 PSA, leaving £300 @ 40% (£120). Dividends £1,200 use the £500 dividend allowance, leaving £700 @ 35.75% (£250.25). Total £11,802.25, rounded to £11,802.",
+     "picked_feedback": "No. This ignores the £500 dividend allowance, taxing the full £1,200 of dividends at 35.75% (£429 rather than £250.25), which overstates the liability."
+    },
+    {
+     "q": 10,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "A UK employer informed an employee in early March that a discretionary bonus would be awarded for the completed financial year. The employer did not pay any cash salary for the bonus in March. Instead, an employee benefit trust (EBT) to which the employer contributes was used. On 15 March, the EBT’s trustee resolved to advance a loan of £120,000 to the employee on commercial terms at 1% interest, repayable on demand. The trustee paid the loan into the employee’s personal bank account on the same day. The trustee’s resolution referred to the employee’s performance in the financial year. The employer recorded a staff cost but did not account for PAYE or NICs in March payroll. The employee remained employed by the same employer. The loan was outstanding on 5 April. No other payments or benefits relating to the bonus were provided in that period. Which of the following best states when the employment income charge arises and who must operate PAYE on these arrangements?",
+     "picked": "For the tax year of the employer’s bonus award, the sum is general earnings, so PAYE applies then, irrespective of any later trust loan or assignment arrangements taken.",
+     "correct": "For the tax year in which the trustee made the loan, that amount counts as employment income under Part 7A, and the employer must operate PAYE unless the trustee has done so.",
+     "why": "This is the best option. An EBT loan is a Part 7A ‘relevant step’ (ITEPA 2003 s 554C), taxed as employment income in the year of the step; PAYE applies, and if the trustee (primary payer) does not operate PAYE, the employer must account under s 689.",
+     "picked_feedback": "No. Part 7A overrides ordinary general earnings timing where remuneration is routed via a third party; the charge arises on the relevant step (the loan), not the award announcement."
+    },
+    {
+     "q": 3,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "An individual domiciled in England and Wales died. The estate includes the following business interests. There is a holding of 35% ordinary shares in an an unquoted company that operates a chain of cafés. The company also owns two residential letting properties which account for about 15% of its income and 10% of its asset value. The shareholding has been owned for three years. There is a holding of 10% ordinary shares in an unquoted company whose business is acquiring, holding and letting commercial properties. The shareholding has been owned for four years. There is a 20% partnership interest in a trading partnership that manufactures furniture. The partnership interest was acquired 18 months before death. There is also a holding of shares in an AIM‑listed trading company. The AIM shares have been held for 30 months. Which of the following best states how Business Property Relief applies on death to these holdings?",
+     "picked": "On these facts, BPR applies at 100% to the cafés company shares only. AIM shares are quoted and excluded, and unquoted investment company shares qualify for relief at 50%.",
+     "correct": "On these facts, BPR applies to the cafés company shares at 100% within the available combined APR/BPR allowance and at 50% on any excess, and to the AIM trading shares at 50%. It does not apply to the property letting company shares or to the partnership interest.",
+     "why": "This is the best option. For deaths on or after 6 April 2026, qualifying unquoted trading company shares held for two years receive 100% relief within the available combined APR/BPR allowance and 50% on any excess. The allowance is £2.5 million per person, increased by any valid transfer of unused allowance from a spouse or civil partner. Qualifying AIM trading shares held for two years receive 50% relief and do not use that allowance. Shares in a company mainly holding investments do not. A sub‑two‑year partnership interest fails.",
+     "picked_feedback": "No. AIM trading shares held for two years qualify for BPR at 50% for deaths on or after 6 April 2026. Unquoted investment company shares do not qualify for BPR at 50% either."
+    }
+   ],
+   "captured": "2026-12-21"
   }
  }
 }
