@@ -1804,5 +1804,11 @@
   "stem": "A person dies in 2023/2024 when the nil rate band (NRB) is £325,000 and the residence NRB is £175,000. The person’s spouse died in 2006. They left their estate which consisted only of cash (value £100,000) to the person. The person’s estate consists of their main residence (valued at £250,000 with a mortgage of £30,000), cash (£300,000) and investments in quoted companies (£600,000). Debts and funeral expenses are £10,000. The person has made no lifetime transfers which are chargeable to inheritance tax and leaves their entire estate to their child. Which of the following statements correctly states the amount of the person’s estate which is chargeable to inheritance tax at 40%?",
   "correct": "£240,000",
   "why": "Net estate £1,110,000 (house £250k − £30k mortgage + £300k cash + £600k shares − £10k debts). The spouse's estate passed wholly to the person (spouse-exempt), so 100% of the spouse's NRB transfers: NRB £650,000. The spouse died before 6 April 2017, so their RNRB is treated as 100% unused and transfers too: up to £350,000 — but RNRB is capped at the net value of the home passing to a direct descendant, £220,000. Chargeable: £1,110,000 − £650,000 − £220,000 = £240,000. Your £285,000 used a single £175,000 RNRB and missed the transferred one."
+ },
+ {
+  "deck": "CRMP",
+  "stem": "A 16 year old girl has been charged with assault occasioning actual bodily harm. She is jointly charged with a 20 year old man, who was charged at the same time as the girl. The man is separately represented. Both the girl and the man have indicated that they will plead not guilty to this charge. In which court will the girl and the man make their first appearance in these proceedings?",
+  "correct": "The girl and the man will make their first appearance together in the adult Magistrates’ Court.",
+  "why": "A youth JOINTLY CHARGED with an adult must make her first appearance WITH the adult in the ADULT magistrates' court (CYPA 1933 s.46). ABH is either way, so the adult goes through plea before venue and allocation there. If the adult's case is sent to the Crown Court, the youth goes with him only if that is in the interests of justice. Otherwise she is remitted to the youth court. The trap is assuming a youth always starts in the youth court: joint charge with an adult overrides that."
  }
 ]

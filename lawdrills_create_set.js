@@ -64,8 +64,14 @@
   if (f('name') !== P.name) return 'STOP: name not taken';
   if (f('count') !== '20' || f('perQMins') !== '1.8' || f('questionType') !== 'multichoice')
     return 'STOP: settings ' + [f('count'), f('perQMins'), f('questionType')].join('/');
-  if (JSON.parse(f('subtopicIds') || '[]').length !== P.topics.length || ticked.some(t => !P.topics.includes(t)))
+  // A section heading ticks itself when all its topics are ticked (20 Dec 2026).
+  // The form's subtopicIds holds only the topics, so if it has exactly the
+  // requested count and every requested topic is ticked, any other ticked box
+  // is such a heading and adds no questions.
+  const ids = JSON.parse(f('subtopicIds') || '[]');
+  if (ids.length !== P.topics.length || P.topics.some(t => !ticked.includes(t)))
     return 'STOP: topics ticked ' + ticked.join(' | ');
+  if (P.dry) return 'DRY OK: ' + ticked.join(' | ');
   const cb = [...main().querySelectorAll('button')].find(b => b.innerText.trim() === 'Create set');
   if (!cb || cb.disabled) return 'STOP: Create set unavailable';
   cb.click();
