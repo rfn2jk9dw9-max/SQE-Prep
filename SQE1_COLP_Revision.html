@@ -86,7 +86,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-seri
 
 <div class="header">
   <h1>COLP Revision <em>Programme</em></h1>
-  <p>New chapters done by 27 Dec · one revisit, flashcards and a Law Drills set a day · SRA papers 17 Dec, unseen Revise papers 21 &amp; 24 Dec · No Saturdays · No COLP days · Ends 13 Jan 2027</p>
+  <p>New chapters done by 27 Dec · one revisit, flashcards and a Law Drills set a day · SRA papers 17 Dec, unseen Revise papers 22 &amp; 24 Dec (reviewed same day) · No Saturdays · No COLP days · Ends 13 Jan 2027</p>
 </div>
 
 <div class="stats" id="stats"></div>
@@ -203,24 +203,23 @@ const SCHED_END = '2027-01-13';   // day before FLK1 (official date 14 Jan 2027)
 // today. Revisits, flashcards and drills still run to SCHED_END / the exams.
 const FIRST_PASS_END = '2026-12-27';
 // Unseen papers, sat once all chapters are covered and after the COLP mock
-// (15 Dec). Revise first (two 90-question sessions = a full-day rehearsal, then
-// a day to review the explanations), SRA last as the final calibration a week
-// before FLK1, with five days left to patch what it shows. These days are not
-// free days: no chapter, revisit, flashcards or drill on them.
+// (15 Dec). Each paper is reviewed the SAME day it is sat (Ghita, 21 Dec 2026):
+// never schedule a separate review day, and never drop a Law Drills set for a
+// review. Paper days are not free days: no chapter, revisit, flashcards or
+// drill on them. Every other free day keeps its drill.
 const MOCK_TOOL = 'https://rfn2jk9dw9-max.github.io/SQE-Prep/SQE1_MockExam_Standalone.html';
 const UNSEEN_PAPERS = {
   // Moved 17 Dec 2026: both SRA papers sat on 17 Dec (FLK1 in the morning,
   // 77%), the Revise papers brought forward to the week of 21 Dec, no Wednesday.
+  // Moved 21 Dec 2026: Revise FLK1 could not be sat on Mon 21 Dec, so she did
+  // the chapters planned for Tue 22 Dec that day and the paper takes the 22nd.
   '2026-12-17': { flk:'FLK1+2', src:'SRA sample questions FLK1 and FLK2', qs:220,
     how:'Mock tool, "SRA Official Samples": FLK1 in the morning (done, 77%), FLK2 in the afternoon (all 110 FLK2 questions, the timer sets itself to 3h18).' },
-  '2026-12-21': { flk:'FLK1', src:'Revise SQE FLK1 practice assessment', qs:180,
+  '2026-12-22': { flk:'FLK1', src:'Revise SQE FLK1 practice assessment', qs:180,
     how:'Mock tool, paper FLK1: "Revise SQE Sample, Session 1" (90 q, Full session timer), break, then "Session 2" (90 q). No checking answers in between.' },
   '2026-12-24': { flk:'FLK2', src:'Revise SQE FLK2 practice assessment', qs:180,
     how:'Mock tool, paper FLK2: "Revise SQE Sample, Session 1" (90 q, Full session timer), break, then "Session 2" (90 q).' },
 };
-// The day after each Revise paper is a free day, but its drill slot is given
-// over to reviewing that paper's explanations (the drill would compete with it).
-const REVIEW_DAYS = { '2026-12-22': '2026-12-21', '2026-12-25': '2026-12-24' };
 // Modules taught after this date can't get a slot before Dec 14
 const DEFAULT_DONE = ['CONT1.1','CONT1.2','CONT1.3'];
 
@@ -1482,7 +1481,7 @@ function drillSetId(s, k) {
 
 function buildDrillDays() {
   const T = todayYMD(), dayMs = 864e5;
-  const days = freeDaysBetween(T, FLK1_EXAM).filter(d => !REVIEW_DAYS[d]);
+  const days = freeDaysBetween(T, FLK1_EXAM);
   const w = subjectWeakness();
   const avg = Object.values(w).reduce((a, b) => a + b, 0) / Math.max(Object.keys(w).length, 1) || 0.2;
   // A set's weight is the mean weak-spot score of the chapters it covers
@@ -1723,17 +1722,12 @@ function render() {
       });
     }
 
-    // Unseen SRA / Revise papers and the review day after each Revise paper.
+    // Unseen SRA / Revise papers (sat and reviewed the same day).
     if (['all','today','upcoming'].includes(activeFilter)) {
       Object.keys(UNSEEN_PAPERS).forEach(date => {
         if (date < TODAY) return;
         if (activeFilter === 'today' && date !== TODAY) return;
         bucketFor(date).unseen = date;
-      });
-      Object.keys(REVIEW_DAYS).forEach(date => {
-        if (date < TODAY) return;
-        if (activeFilter === 'today' && date !== TODAY) return;
-        bucketFor(date).review = REVIEW_DAYS[date];
       });
     }
 
@@ -1787,7 +1781,6 @@ function render() {
       cardsEl.className = 'cards';
       if (bucket.fullPaper) cardsEl.appendChild(makeFullPaperRow(bucket.fullPaper, st));
       if (bucket.unseen) cardsEl.appendChild(makeUnseenRow(bucket.unseen, st));
-      if (bucket.review) cardsEl.appendChild(makeReviewRow(bucket.review, st));
       bucket.modules.forEach(i => cardsEl.appendChild(makeCard(i)));
       (bucket.revisitsDone || []).forEach(c => cardsEl.appendChild(makeRevisitRow(c, 'done', date)));
       bucket.revisits.forEach(c => cardsEl.appendChild(makeRevisitRow(c, st, date)));
@@ -1887,26 +1880,7 @@ function makeUnseenRow(date, status) {
       '<span class="card-check"></span>'+
       '<span class="badge">Exam conditions</span>'+
     '</div>'+
-    '<div class="card-sub"><span style="opacity:.8">'+u.how+' Nothing else today.</span>'+
-      '<a class="card-link" href="'+MOCK_TOOL+'" target="_blank" rel="noopener">↗ Mock tool</a></div>';
-  return el;
-}
-
-function makeReviewRow(paperDate, status) {
-  const u = UNSEEN_PAPERS[paperDate];
-  const el = document.createElement('div');
-  el.className = 'card s-' + status;
-  el.style.cssText = 'border-left:3px solid #ef4444;opacity:.9';
-  el.innerHTML =
-    '<div class="card-head">'+
-      '<span class="card-code" style="color:#f87171">🔍 '+u.flk+'</span>'+
-      '<span class="card-title">Review yesterday\'s '+u.src+'</span>'+
-      '<span class="card-check"></span>'+
-      '<span class="badge">Replaces the drill</span>'+
-    '</div>'+
-    '<div class="card-sub"><span style="opacity:.8">Read every explanation, right or wrong (book numbering). '
-      + 'Note which chapters the errors cluster in. The weak-spot ranking counts the session as soon as it is saved; '
-      + 'the mistakes become flashcards at the next update_site.py run.</span>'+
+    '<div class="card-sub"><span style="opacity:.8">'+u.how+' Review it the same day: read every explanation, right or wrong, and note which chapters the errors cluster in. Nothing else today.</span>'+
       '<a class="card-link" href="'+MOCK_TOOL+'" target="_blank" rel="noopener">↗ Mock tool</a></div>';
   return el;
 }
