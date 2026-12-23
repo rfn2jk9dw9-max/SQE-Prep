@@ -2206,8 +2206,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "Two companies are locked in a contractual dispute over non-performance. Proceedings have been issued and a stay of proceedings has been ordered to enable the pa",
   "subject": "Dispute Resolution",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "DISP8.1",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2256,8 +2256,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "The defendant is being investigated for a health condition causing them to lose consciousness. One evening after a long day at work, the defendant is driving ho",
   "subject": "Tort",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "TORT2.1",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2306,8 +2306,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "The owner of a café places an order for a coffee machine through an online website. The owner receives an email from the seller acknowledging receipt of the ord",
   "subject": "Contract Law",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "CONT1.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2326,8 +2326,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A solicitor is representing the defendant employer in a personal injury matter arising from an accident in the workplace. The claimant’s case is that he was inj",
   "subject": "Ethics and Professional Conduct",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "COND3.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2356,8 +2356,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A solicitor is driving their car when they are stopped by the police. The solicitor is breathalysed and is found to be over the drink—drive limit. The solicitor",
   "subject": "Ethics and Professional Conduct",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "COND3.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2386,8 +2386,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A company enters into a contract with a manufacturer. The manufacturer is to create and supply 100 tee-shirts to the company by 20 May. The contract price is £2",
   "subject": "Contract Law",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "CONT1.4",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2396,8 +2396,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "In a complex claim arising in nuisance, the parties are unable to agree on the principal issues and have reached an impasse. As a result, although disclosure ha",
   "subject": "Dispute Resolution",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "DISP8.1",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2456,8 +2456,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A solicitor is consulted by a client regarding a personal injury matter. A Belgian resident, driving their own car, negligently crashed into the client in the U",
   "subject": "Dispute Resolution",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "DISP8.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2466,8 +2466,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "The UK Government has recently enacted legislation that reforms various aspects of youth justice policy.\nWhich of the following statements most accurately descr",
   "subject": "Legal System",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "SYS11.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2496,8 +2496,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A woman visits an art gallery salesroom. She sees a painting on the wall and believes it to be the work of a famous artist. She asks the owner of the gallery fo",
   "subject": "Contract Law",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "CONT1.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2526,8 +2526,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "The clients wish to set up a new business together but do not know whether they would like to trade as a partnership, limited liability partnership (LLP) or com",
   "subject": "Business Law and Practice",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "BUS7.1",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2576,8 +2576,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A client is a partner in a partnership. Due to the economic downturn, the latest projections indicate that there is a risk that the business may become insolven",
   "subject": "Business Law and Practice",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "BUS7.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2606,8 +2606,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "The UK government is debating whether to amend a piece of domestic legislation, which was formerly EU legislation that was directly applicable in the UK.\nWhich ",
   "subject": "Legal System",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "SYS11.8",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2656,8 +2656,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "Improvement works are taking place on a busy motorway. A contractor working on the improvement works drives their lorry into the barriers separating the traffic",
   "subject": "Tort",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "TORT2.4",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2676,8 +2676,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A woman bought a new car from a professional car dealer. The next day the car would not start. This was due to a serious defect within the engine. The woman ret",
   "subject": "Contract Law",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "CONT1.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2716,8 +2716,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A solicitor becomes aware of a serious breach of the Solicitors Regulation Authority (SRA) Code of Conduct by their firm. Which of the following best reflects t",
   "subject": "Ethics and Professional Conduct",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "COND3.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2726,8 +2726,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "The claimant suffers an accident at work whilst lifting heavy boxes onto pallets in the warehouse. The claimant brings a claim against their employer on the bas",
   "subject": "Tort",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "TORT2.1",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2796,8 +2796,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A number of national newspapers have reported that a high-profile and wealthy businessman has been involved in a widespread sexual harassment scandal. The repor",
   "subject": "Legal System",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "SYS11.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2846,8 +2846,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A newly qualified solicitor is retained by a client in a business dispute between the client and a competitor. The solicitor has a personal relationship with an",
   "subject": "Ethics and Professional Conduct",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "COND3.1",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2856,8 +2856,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A client has a taxable income of £70,000 which includes dividend income of £20,000. Which of the following statements best describes the tax treatment of the cl",
   "subject": "Business Law and Practice",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "BUS7.16",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2876,8 +2876,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A defendant is served with a claim form and particulars of claim. The defendant wishes to defend the claim. Five years ago, the defendant loaned the claimant a ",
   "subject": "Dispute Resolution",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "DISP8.6",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2886,8 +2886,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A lender entered into a loan agreement with a business. The loan was for £120,000 and was to be repaid in 12 equal instalments of £10,000. The business paid the",
   "subject": "Contract Law",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "CONT1.1",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2906,8 +2906,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "The claimant is employed at a manufacturing plant as a fitter. The manufacturing plant sub-contracts work to an electrical company. The defendant works for the ",
   "subject": "Tort",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "TORT2.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2926,8 +2926,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A man is a director and shareholder in a client company. Since its incorporation, the company has operated from a property owned by the man. The company is to b",
   "subject": "Business Law and Practice",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "BUS7.7",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2936,8 +2936,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A solicitor is approached by a client regarding a complex tax issue. The solicitor is unsure of how to handle the case and seeks the assistance of another colle",
   "subject": "Ethics and Professional Conduct",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "COND3.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2956,8 +2956,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A sole trader has sought advice from a solicitor to assist them in assessing their liability to income tax. Which of the following can the sole trader exclude f",
   "subject": "Business Law and Practice",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "BUS7.16",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2966,8 +2966,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A solicitor is preparing a legal contract for their client who is engaging in the sale of goods with a company. The contract includes a dispute resolution claus",
   "subject": "Ethics and Professional Conduct",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "COND3.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -2976,8 +2976,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A defendant is served with a claim form and particulars of claim. There are some inconsistencies between the nature of the allegations made and facts put forwar",
   "subject": "Dispute Resolution",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "DISP8.7",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3016,8 +3016,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "The claimant suffers personal injury when a necessary medical procedure is performed negligently. The defendant has conceded liability and admitted negligence. ",
   "subject": "Tort",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "TORT2.1",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3026,8 +3026,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A Bill has been passed by Senedd Cymru. The Bill is controversial, and some members of the UK Parliament have raised concerns about whether it is within Senedd ",
   "subject": "Legal System",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "SYS11.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3046,8 +3046,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "The claimant is a passenger in the defendant’s vehicle. One evening the claimant meets the defendant in a local public house and drinks alcohol with the defenda",
   "subject": "Tort",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "TORT2.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3076,8 +3076,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A claimant makes an application for summary judgment against the defendant on the basis that the defence has no real prospect of success. At the hearing, the de",
   "subject": "Dispute Resolution",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "DISP8.8",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3086,8 +3086,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 1",
   "stem": "A business entered into a contract with a manufacturer. Under the contract, the manufacturer was to supply an electricity generator to the business. The contrac",
   "subject": "Contract Law",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "CONT1.5",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3106,8 +3106,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A claimant commences proceedings against a defendant for the sum of £21,000, inclusive of £3,500 in interest. In the defendant’s defence, they admit to owing th",
   "subject": "Dispute Resolution",
-  "chapter": "DISP8.10",
-  "how": "auto"
+  "chapter": "DISP8.9",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3126,8 +3126,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A shareholder is planning to transfer their shares in a company to a third party. This third party wishes to ensure that the necessary formalities to transfer t",
   "subject": "Business Law and Practice",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "BUS7.9",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3156,8 +3156,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A man purchased a second-hand motorcycle from a woman. The woman stated that the motorcycle was a 2015 model. Shortly after the purchase, the man discovered tha",
   "subject": "Contract Law",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "CONT1.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3176,8 +3176,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "An Act of Parliament (‘the Act’) has recently been enacted, receiving Royal Assent on 21 January 2023. Following the short title of the Act, the following words",
   "subject": "Legal System",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "SYS11.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3196,8 +3196,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A supplier of food packaging had a contract to supply packaging to a retail business. The retail business was the supplier’s most valuable customer, accounting ",
   "subject": "Contract Law",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "CONT1.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3206,8 +3206,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "The claimant works for a cleaning company that contracts their services to different organisations. One of the organisations is a ferry company that owns a numb",
   "subject": "Tort",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "TORT2.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3216,8 +3216,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A solicitor is instructed by a client in the sale of their business. During the course of the transaction, the solicitor recommends a financial advisor to the c",
   "subject": "Ethics and Professional Conduct",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "COND3.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3246,8 +3246,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "The Secretary of State for Health wishes to implement new regulations to help to combat the spread of a contagious virus. Neither House of Parliament objects to",
   "subject": "Legal System",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "SYS11.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3316,8 +3316,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "Two companies are involved in a dispute over the quality of materials used in a marketing campaign. The value of the claim is £750. The claimant indicates to th",
   "subject": "Dispute Resolution",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "DISP8.9",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3326,8 +3326,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A Bill has been introduced in the Senedd by the First Minister. The primary purpose of the Bill is to change the name of the Senedd.\nWhich of the following stat",
   "subject": "Legal System",
-  "chapter": "SYS11.2",
-  "how": "auto"
+  "chapter": "SYS11.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3346,8 +3346,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A man is employed as a travelling salesperson. His employer is a specialist supplier of machinery to the agriculture industry. The man’s contract with his emplo",
   "subject": "Contract Law",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "CONT1.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3356,8 +3356,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A newly qualified solicitor has been assigned to a new client for the first time. The solicitor has arranged a meeting with the client. A partner in the firm te",
   "subject": "Ethics and Professional Conduct",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "COND3.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3366,8 +3366,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A client owns 4% of the shares in a private limited company. The company has unamended model articles as its articles of association. On checking the recent acc",
   "subject": "Business Law and Practice",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "BUS7.5",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3376,8 +3376,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A solicitor is acting for a client in a claim. As part of the directions, the court has ordered that witness statements need to be exchanged no later than 4pm o",
   "subject": "Dispute Resolution",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "DISP8.9",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3386,8 +3386,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A solicitor is approached by a colleague in the law firm where they work. The colleague explains that they have witnessed sexual harassment on behalf of the sen",
   "subject": "Ethics and Professional Conduct",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "COND3.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3416,8 +3416,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A solicitor issues proceedings on behalf of their client against a company for breach of contract. The solicitor drafts the client’s witness statement and write",
   "subject": "Dispute Resolution",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "DISP8.10",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3436,8 +3436,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "The owners of a ship charted the vessel to a shipping company. The period of the charter was three years and a term of the contract required that the owners pro",
   "subject": "Contract Law",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "CONT1.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3446,8 +3446,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "The claimant is injured when they switch a light on in the changing room of a retail outlet that they are visiting. The owners of the retail outlet have employe",
   "subject": "Tort",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "TORT2.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3456,8 +3456,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "The claimant is driving two of his colleagues to work in his new motor car. Unbeknown to the claimant, the car has been manufactured with a fault that causes th",
   "subject": "Tort",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "TORT2.4",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3486,8 +3486,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A client is a private company limited by shares with unamended model articles of association and has the following shareholders:\n- Shareholder A - owns 50% of t",
   "subject": "Business Law and Practice",
-  "chapter": "BUS7.9",
-  "how": "auto"
+  "chapter": "BUS7.5",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3496,8 +3496,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A defendant has a contract with a hotel to landscape the hotel’s gardens ready for the official opening on 14 May. The defendant orders 2,000 plants and shrubs ",
   "subject": "Dispute Resolution",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "DISP8.8",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3506,8 +3506,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A claimant is successful in a breach of contract multi-track claim valued at £475,000 against a defendant. The parties both filed their costs budgets on time be",
   "subject": "Dispute Resolution",
-  "chapter": "DISP8.16",
-  "how": "auto"
+  "chapter": "DISP8.9",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3516,8 +3516,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A client seeks advice on a particular business type. The client describes the business as one where the owners of the business are often called members and can ",
   "subject": "Business Law and Practice",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "BUS7.1",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3556,8 +3556,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A liquidator of a company is appointed. The company has total assets amounting to £420,850,000 once the liquidator has collected in all available assets. The li",
   "subject": "Business Law and Practice",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "BUS7.14",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3586,8 +3586,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A judge is considering a criminal law case concerning possession of a weapon in a public place. The legislation prescribing the offence provides that ‘It is an ",
   "subject": "Legal System",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "SYS11.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3606,8 +3606,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A solicitor is acting on behalf of a client who believes that the law governing the pension rights afforded to cohabitees violates their human rights. The clien",
   "subject": "Legal System",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "SYS11.7",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3616,8 +3616,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A man entered into a 12-month lease of a property. The terms of the lease required the man to provide a guarantor in the event that the man failed to pay the re",
   "subject": "Contract Law",
-  "chapter": "CONT1.1",
-  "how": "auto"
+  "chapter": "CONT1.5",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3626,8 +3626,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "The claimant issues proceedings against the defendant for breach of contract arising from the installation of a heating system in their flower shop. The claiman",
   "subject": "Dispute Resolution",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "DISP8.9",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3636,8 +3636,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "The defendant is involved in a personal injury claim against them. It is alleged that the defendant negligently drove their car into the claimant, another road ",
   "subject": "Dispute Resolution",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "DISP8.10",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3666,8 +3666,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "The court is asked to assess the validity of a contract with a man who claims to have suffered from mental incapacity at the time the contract was formed. When ",
   "subject": "Contract Law",
-  "chapter": "CONT1.3",
-  "how": "auto"
+  "chapter": "CONT1.1",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3706,8 +3706,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A man writes a letter to a woman offering to sell her his gold watch for £5,000. The man promises to keep his offer open for five days. The woman receives the l",
   "subject": "Contract Law",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "CONT1.1",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3716,8 +3716,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "The claimant is a teacher at a local school that is undergoing renovation works. The contractors are working on the school during the summer holidays when there",
   "subject": "Tort",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "TORT2.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3746,8 +3746,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A solicitor represents the claimant in a personal injury dispute. The solicitor’s firm receives documentation intended for the defence by mistake. The solicitor",
   "subject": "Ethics and Professional Conduct",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "COND3.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3776,8 +3776,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "Company A and Company B are haulage companies, and both own a number of commercial vehicles.\nWhich of the following statements represents a transaction that wou",
   "subject": "Business Law and Practice",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "BUS7.7",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3786,8 +3786,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A man purchased a brand-new television from a retailer. The television was found to be defective and the man sought a refund from the retailer. The retailer ref",
   "subject": "Contract Law",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "CONT1.1",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3796,8 +3796,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "The claimant is a burglar who forced entry to the defendant’s house and was attacked by the defendant’s dog. There is a sign on the exterior of the defendant’s ",
   "subject": "Tort",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "TORT2.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3806,8 +3806,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "The claimant is an ice-skating coach and is injured in an accident at work which leaves them with loss of feeling and sensation in their right leg. The claimant",
   "subject": "Tort",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "TORT2.1",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3816,8 +3816,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A firm has recently employed a new trainee solicitor. The trainee solicitor is a Muslim woman who wears a hijab as part of her religious beliefs. The trainee so",
   "subject": "Ethics and Professional Conduct",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "COND3.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3826,8 +3826,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "The local museum hosts a fashion show. The museum ropes off the top floor, which houses a collection of contemporary toys. The fashion show takes place on the f",
   "subject": "Tort",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "TORT2.3",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3846,8 +3846,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "The Court of Appeal (Civil Division) is considering a complex contract law appeal. During the course of the appeal, various questions have arisen as to the prec",
   "subject": "Legal System",
-  "chapter": "SYS11.1",
-  "how": "auto"
+  "chapter": "SYS11.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3856,8 +3856,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A company approaches a solicitor for advice on the appointment of a new director. The solicitor advises that there are a number of ways in which this can be ach",
   "subject": "Business Law and Practice",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "BUS7.6",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3876,8 +3876,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "An entrepreneur with a number of sources of income has a taxable income of £100,000. They are thinking of setting up a new business with another person where th",
   "subject": "Business Law and Practice",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "BUS7.1",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3906,8 +3906,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A defendant is defending proceedings brought against them for recovery of money which the claimant alleges they paid towards the restoration of the claimant’s c",
   "subject": "Dispute Resolution",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "DISP8.11",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3936,8 +3936,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A claimant is in the final stages of a claim against a defendant over an alleged breach of contract, with damages claimed valued at £84,000. The defendant write",
   "subject": "Dispute Resolution",
-  "chapter": "DISP8.15",
-  "how": "auto"
+  "chapter": "DISP8.14",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3956,8 +3956,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A client is a private company limited by shares that is operating successfully. The board of directors is considering declaring a dividend.\nWhich of the followi",
   "subject": "Business Law and Practice",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "BUS7.11",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3976,8 +3976,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "Parliament has recently passed legislation that criminalises the sale and distribution of a new and dangerous drug. Which of the following statements most accur",
   "subject": "Legal System",
-  "chapter": null,
-  "how": "auto"
+  "chapter": "SYS11.2",
+  "how": "hand"
  },
  {
   "set": "revise",
@@ -3986,8 +3986,8 @@
   "source": "Revise SQE FLK1 Practice Assessment 2025/26 — Session 2",
   "stem": "A client company wishes to expand its business and has the opportunity of acquiring a competitor company. The client company needs to raise finance in order to ",
   "subject": "Business Law and Practice",
-  "chapter": "BUS7.9",
-  "how": "auto"
+  "chapter": "BUS7.10",
+  "how": "hand"
  },
  {
   "set": "revise",

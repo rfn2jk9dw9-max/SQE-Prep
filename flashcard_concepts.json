@@ -7815,6 +7815,96 @@
    ],
    "trap": "You required an offence first. \"Reasonable and necessary\" is not the test either.",
    "nuance": "Advance notice from the organisers (6 clear days, s 11) is for processions, not static assemblies."
+  },
+  {
+   "id": "DISP-summary-judgment-oral-evidence",
+   "deck": "DISP",
+   "front": "Summary judgment: does a factual dispute needing oral evidence defeat the application?",
+   "rule": "Usually yes. The applicant must show BOTH: no real prospect of success AND no other compelling reason for a trial (CPR 24.3). A dispute that turns on what witnesses say about an oral agreement should go to trial.",
+   "why": "",
+   "members": [
+    "A defendant has a contract with a hotel to landscape the hotel’s gardens ready for the official opening on 14 May. The defendant orders 2,000 plants and shrubs to complete the landscaping for the hotel from a third-party supplier, the claimant, for £18,500 to be delivered by 7 May. However, the goods do not arrive until 20 May. The defendant refuses to pay the invoice to the claimant. The claimant"
+   ],
+   "example": "Supplier sues for the price; buyer says the parties agreed orally that time was of the essence.",
+   "rule_lines": [
+    "Usually yes.",
+    "The applicant must show BOTH: no real prospect of success AND no other compelling reason for a trial (CPR 24.3).",
+    "A dispute that turns on what witnesses say about an oral agreement should go to trial."
+   ],
+   "trap": "You relied only on a real prospect of success. The book's answer was the need to hear oral evidence as a compelling reason for trial.",
+   "nuance": "In practice the two overlap: a genuine factual dispute usually shows a real prospect too."
+  },
+  {
+   "id": "SYS-jr-standing",
+   "deck": "SYS",
+   "front": "Judicial review: what standing does the claimant need?",
+   "rule": "SUFFICIENT INTEREST in the matter (Senior Courts Act 1981, s 31(3)). A person directly affected by the decision has it. The defendant must be exercising a PUBLIC FUNCTION.",
+   "why": "",
+   "members": [
+    "A man wishes to make a claim for judicial review of a decision by his local authority. The man owns and runs a taxi company, and is concerned by the fact that the local authority has taken the decision to substantially change the requirements to be granted a taxi driving licence. The man claims that the changes would adversely impact his business and other taxi businesses in the area. Which of the"
+   ],
+   "example": "A taxi company owner challenges the council's new licensing rules.",
+   "rule_lines": [
+    "SUFFICIENT INTEREST in the matter (Senior Courts Act 1981, s 31(3)).",
+    "A person directly affected by the decision has it.",
+    "The defendant must be exercising a PUBLIC FUNCTION."
+   ],
+   "trap": "The two best options were nearly identical; the book preferred the wording 'his rights have been directly impacted'.",
+   "nuance": "No need to show that much of the public is affected. For a Human Rights Act claim the test is narrower: the claimant must be a VICTIM."
+  },
+  {
+   "id": "BUS-unsecured-dividend-calculation",
+   "deck": "BUS7",
+   "front": "Liquidation: how do you calculate the pence in the £ for ordinary unsecured creditors?",
+   "rule": "Assets, less: fixed charge, liquidation expenses, ordinary then secondary preferential debts, floating charge. Divide what is LEFT by the total ordinary unsecured debts. Corporation tax and employer NICs are UNSECURED. VAT, PAYE, employee NICs and CIS deductions are secondary preferential.",
+   "why": "",
+   "members": [
+    "A liquidator of a company is appointed. The company has total assets amounting to £420,850,000 once the liquidator has collected in all available assets. The liquidator has been notified of debts as follows: +a secured loan of £250,000,000 which is secured by a fixed charge\n- preferential debts owed to employees of £3,160,000 «a secured loan which, after ring fencing, secures £130,000,000 by way o"
+   ],
+   "example": "£37.69m left, £71.44m owed to unsecured creditors: 52.8%.",
+   "rule_lines": [
+    "Assets, less: fixed charge, liquidation expenses, ordinary then secondary preferential debts, floating charge.",
+    "Divide what is LEFT by the total ordinary unsecured debts.",
+    "Corporation tax and employer NICs are UNSECURED. VAT, PAYE, employee NICs and CIS deductions are secondary preferential."
+   ],
+   "trap": "You treated corporation tax as preferential and deducted the ring-fenced amount.",
+   "nuance": "The prescribed part goes TO unsecured creditors. Its cap is £800,000 in total (£600,000 if the floating charge pre-dates 6 April 2020). It only changes the result if the floating charge holder is not paid in full."
+  },
+  {
+   "id": "CONT-guarantee-v-indemnity",
+   "deck": "CONT",
+   "front": "Guarantee or indemnity: which is primary, and when is the guarantor liable?",
+   "rule": "GUARANTEE = SECONDARY obligation: liable only if the principal defaults, and it falls if the principal debt is unenforceable. INDEMNITY = PRIMARY obligation, independent of the principal debt. A guarantee must be evidenced in writing and signed (Statute of Frauds 1677, s 4).",
+   "why": "",
+   "members": [
+    "A man entered into a 12-month lease of a property. The terms of the lease required the man to provide a guarantor in the event that the man failed to pay the rent. Eight months into the lease, the landlord is now bringing a claim against the guarantor as the man has failed to pay the rent for the last six months. Which of the following statements best explains the legal position and whether the la"
+   ],
+   "example": "A tenant stops paying rent and the landlord turns to the guarantor.",
+   "rule_lines": [
+    "GUARANTEE = SECONDARY obligation: liable only if the principal defaults, and it falls if the principal debt is unenforceable.",
+    "INDEMNITY = PRIMARY obligation, independent of the principal debt.",
+    "A guarantee must be evidenced in writing and signed (Statute of Frauds 1677, s 4)."
+   ],
+   "trap": "You called the guarantor's obligation primary. That describes an indemnity.",
+   "nuance": "The Revise book says the creditor must first claim against the principal. In law default is enough, unless the guarantee says otherwise."
+  },
+  {
+   "id": "SERV-cfa-success-fee",
+   "deck": "SERV",
+   "front": "Conditional fee agreement: what is the success fee a percentage of?",
+   "rule": "The solicitor's BASE COSTS, not the damages. Success fee = base costs × uplift. Total bill = base costs + success fee. Maximum uplift: 100% of base costs.",
+   "why": "",
+   "members": [
+    "A solicitor agrees to act for a client on a ‘no win, no fee’ conditional fee agreement. The success fee is set at 25%. The solicitor’s usual charging rate is £190 per hour. The work undertaken amounts to 20 hours of work. The client’s claim is successful, and the client is awarded £4,000 in damages.\nWhat success fee will the client be liable to pay?"
+   ],
+   "example": "20 hours at £190 = £3,800. Uplift 25% = £950 success fee, £4,750 total.",
+   "rule_lines": [
+    "The solicitor's BASE COSTS, not the damages.",
+    "Success fee = base costs × uplift. Total bill = base costs + success fee.",
+    "Maximum uplift: 100% of base costs."
+   ],
+   "trap": "You took 25% of the damages. A percentage of damages is a damages-based agreement (DBA).",
+   "nuance": "In personal injury the success fee is also capped at 25% of damages, excluding future loss. The Revise book gives £4,750 as the 'success fee', but that is the total bill."
   }
  ],
  "reviewed": [
