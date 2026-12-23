@@ -481,7 +481,8 @@
     "A solicitor acts for a client in relation to the acquisition of a private limited company. Two days before the transaction is due to complete, the solicitor suspects that the client will be using the transaction to launder money. The solicitor reports this to the nominated officer who makes a suspicious activity report to the relevant authority. What action should the solicitor now take?",
     "A solicitor recently acted for an existing client in the purchase of property. The client had previously deposited two significant cheques into the firm’s client bank account on an alleged purchase of a new development site to cover the deposit and legal fees for the transaction. On both occasions, after 2 weeks, the client instructed that the development has fallen through, and so will not procee",
     "A solicitor is instructed on the purchase of company shares. The solicitor discovers that a colleague in the firm has been instructed by the same client in respect of an investigation by the Italian tax authorities into certain of the client’s business activities in Italy, which are alleged to amount to tax fraud. The solicitor makes an authorised disclosure to the firm’s nominated officer. The no",
-    "A solicitor acts for a client on the purchase of a £2 million office block. The client paid the firm enough to complete the purchase and to pay the firm’s fees. The transaction has fallen through, and the client asks the solicitor to return the money, less any fees due to date. This is the third time this has happened in the last 6 months. What should the solicitor do?"
+    "A solicitor acts for a client on the purchase of a £2 million office block. The client paid the firm enough to complete the purchase and to pay the firm’s fees. The transaction has fallen through, and the client asks the solicitor to return the money, less any fees due to date. This is the third time this has happened in the last 6 months. What should the solicitor do?",
+    "A solicitor has recently completed a high-value property transaction on behalf of a new client. It has now come to light that the transaction was used for money laundering purposes. The solicitor was reluctant to proceed with the transaction because they were concerned it may be used for money laundering purposes. The solicitor promptly informed the firm’s nominated officer of their concerns. The "
    ],
    "legacy": {
     "q": "Money laundering suspicion: what must the solicitor do, and when can they proceed?",
@@ -495,7 +496,7 @@
     "Arranging (POCA s 328) needs actual knowledge or suspicion: a subjective test.",
     "The lack-of-training defence applies only to the s 330 failure to disclose offence, and only to an employee who did not actually know or suspect."
    ],
-   "trap": "You have proceeded after '3 days': the notice period is 7 working days. 'No actual knowledge' is no defence to s 328, because suspicion is enough. Do not stretch the training defence beyond s 330."
+   "trap": "You have proceeded after '3 days': the notice period is 7 working days. 'No actual knowledge' is no defence to s 328, because suspicion is enough. Do not stretch the training defence beyond s 330. An internal report to the nominated officer is not a SAR. It discharges the solicitor's own duty; the SAR is the nominated officer's job."
   },
   {
    "id": "SERV-financial-services",
@@ -534,7 +535,8 @@
    "members": [
     "A couple is going through divorce proceedings, and they have a 12-year- old child of the marriage. One day, the mother takes the child from school with the intention to take the child to another country. The father wants to apply for prohibited steps order. Is legal aid available in this case?",
     "A veterinarian has been charged with fraud and the trial will take place in the Crown Court. The veterinarian is currently unemployed but is married to a teacher who is in full time employment. Will the veterinarian’s partner’s income be considered when calculating eligibility for legal aid?",
-    "A man is arrested and detained at a police station on suspicion of common assault which is a summary only offence. The man is homeless and has no income. The man is not legally represented during his interview under caution, in which he denies the offence. After the interview the man is told that he will be charged with the offence. The man states that he now wants legal advice as he does not want"
+    "A man is arrested and detained at a police station on suspicion of common assault which is a summary only offence. The man is homeless and has no income. The man is not legally represented during his interview under caution, in which he denies the offence. After the interview the man is told that he will be charged with the offence. The man states that he now wants legal advice as he does not want",
+    "A solicitor defends a woman in a personal injury dispute. The woman’s gross income is £2,000 per month, her disposable income is £800 per month, and her disposable capital is £6,000. The woman seeks legal aid in the form of legal representation. The solicitor is satisfied that the woman passes the merits test, but is unsure as to whether the woman passes the means test. Which of the following best"
    ],
    "legacy": {
     "q": "Legal aid: is the matter in scope, and how is means assessed?",
@@ -583,7 +585,8 @@
    "why": "Fixing the problem does not remove the duty to report a serious breach.",
    "members": [
     "An in-house solicitor, with the help of external solicitors, is advising their client on a settlement agreement with a counterparty. The settlement negotiations are proceeding well and a figure has been agreed. The counterparty agrees to place the settlement money into the external law firm’s client account pending signing of the settlement agreement. Before the settlement agreement is actually si",
-    "A staff member in a large firm of solicitors steals money from a client account. The firm makes good the loss, dismisses the staff member, informs the police and puts in place procedures to ensure that the situation does not arise again. Should the matter still be reported to the SRA?"
+    "A staff member in a large firm of solicitors steals money from a client account. The firm makes good the loss, dismisses the staff member, informs the police and puts in place procedures to ensure that the situation does not arise again. Should the matter still be reported to the SRA?",
+    "A solicitor becomes aware that a paralegal within the firm has been the subject of harassment by a senior partner. The senior partner continually telephones her on her mobile phone and at home, and sends her inappropriate messages, texts and e-mails. The paralegal has not reported the matter to anyone else. The solicitor is concerned about the effect this behaviour is having on the paralegal and t"
    ],
    "legacy": {
     "q": "Must this breach be reported to the SRA?",
@@ -594,9 +597,10 @@
     "Report promptly any facts you reasonably believe are capable of amounting to a serious breach (Code for Solicitors 7.7; Code for Firms 3.9).",
     "Theft of client money is serious and must be reported, even after repayment and new procedures.",
     "A minor error, promptly corrected, with no loss to the client need not be reported, but the COLP keeps a record of it.",
-    "The duty covers serious breaches by anyone the SRA regulates, including another firm."
+    "The duty covers serious breaches by anyone the SRA regulates, including another firm.",
+    "Telling your COLP or COFA satisfies the duty, on the understanding that they will report to the SRA (Code for Solicitors 7.12)."
    ],
-   "trap": "Fixing the problem does not remove the duty to report a serious breach. 'Not a material breach, but must be reported' contradicts itself."
+   "trap": "Fixing the problem does not remove the duty to report a serious breach. 'Not a material breach, but must be reported' contradicts itself. Harassment by a senior partner is serious enough to report. The duty is owed to the SRA; the COLP is a route to it."
   },
   {
    "id": "COND-complaints-leo",
@@ -1516,7 +1520,8 @@
    "why": "Two questions: did the partner have actual authority? If not, does apparent authority bind the firm anyway?",
    "members": [
     "Four individuals work together in partnership as builders. They have a written agreement that permits spending by each partner, without prior consent, of up to £20,000 annually on building supplies such as timber, bricks and cement. Capital items such as vehicles and other items of machinery/plant are expressly excluded. These limits are familiar to the firm’s regular supplier. One of the partners",
-    "All the partners in a trading partnership unanimously vote that, until they all agree otherwise, they will not make any new purchases with a value over £10,000 due to cash-flow difficulties. A month later one of the partners is offered a “bargain” item of equipment for £15,000 by one of the partnership’s regular suppliers. That partner bought it immediately, claiming there was no time to consult t"
+    "All the partners in a trading partnership unanimously vote that, until they all agree otherwise, they will not make any new purchases with a value over £10,000 due to cash-flow difficulties. A month later one of the partners is offered a “bargain” item of equipment for £15,000 by one of the partnership’s regular suppliers. That partner bought it immediately, claiming there was no time to consult t",
+    "A married couple formed a partnership with a friend to start a new business. However, soon afterwards, the friend entered into a contract on behalf of the partnership for business equipment that was superfluous to requirements. Which of the following statements best represents the likely position of the partnership?"
    ],
    "legacy": {
     "q": "Is the firm bound by a partner's purchase? Actual and apparent authority.",
@@ -1528,7 +1533,7 @@
     "Apparent authority (PA 1890 s 5) still binds the firm if the purchase is the kind of thing a partner in that business usually does and the supplier did not know of the limit.",
     "If the firm is bound, the partners are jointly liable."
    ],
-   "trap": "Apparent authority does not depend on the supplier checking for consent. Implied authority cannot exist where the partners expressly limited it."
+   "trap": "Apparent authority does not depend on the supplier checking for consent. Implied authority cannot exist where the partners expressly limited it. Superfluous equipment bought without consent: no actual authority, so the answer turns on apparent (ostensible) authority."
   },
   {
    "id": "BUS-retiring-partner-liability",
@@ -1583,7 +1588,8 @@
    "why": "",
    "members": [
     "Two businesspeople are forming a private limited company. They have decided it will adopt the Model Articles for private limited companies in their entirety and without amendment. Which of the following must be supplied to the Registrar of Companies (at Companies House) to complete the registration process?",
-    "A group of entrepreneurs have acquired a shelf company so that they can immediately start trading. At the first board meeting, there is approval of the following:"
+    "A group of entrepreneurs have acquired a shelf company so that they can immediately start trading. At the first board meeting, there is approval of the following:",
+    "Three friends are setting up a new company and have sought advice regarding the formalities necessary to set up the new company.\nWhich of the following must be filed at Companies House when forming a new company?"
    ],
    "legacy": {
     "q": "Incorporation and the first board meeting: what goes to Companies House?",
@@ -1595,7 +1601,7 @@
     "After the first board meeting: forms such as AA01 (change of accounting reference date) and AP01 (new director).",
     "Not filed: board minutes, SH01 for the subscriber shares, stock transfer forms."
    ],
-   "trap": "Board minutes are never filed. Model Articles adopted unamended are not sent in."
+   "trap": "Board minutes are never filed. Model Articles adopted unamended are not sent in. The memorandum is filed, but never alone: IN01 is the application, so it is the best single answer."
   },
   {
    "id": "BUS-ard",
@@ -1865,7 +1871,8 @@
     "A claimant is pursuing a personal injury claim against their local council. They validly served a claim form on solicitors acting for the council by fax. The fax was transmitted at 4.45pm on Thursday. What is the deemed date of service of the claim form?",
     "A company has been served with a claim form. The particulars of claim was served separately, a week later, by first class post. The covering letter enclosing the particulars of claim was dated Friday and received on Saturday. The company needs to calculate when the defence is due by reference to the deemed date of service of the particulars of claim. What is the deemed date of service of the parti",
     "A small business owner is in dispute with a key supplier based in North Wales. For commercial reasons, they have been reluctant to issue proceedings and have been engaged in ongoing pre-action correspondence and negotiations to try to resolve the dispute. The limitation period is approaching, and the business owner has been advised to issue their claim as soon as possible. They intend to serve the",
-    "A person has issued a claim against a bank in Switzerland for funds due under the terms of a loan agreement. Switzerland is a signatory to the Hague Convention of 15 November 1965 on the Service Abroad of Judicial and Extrajudicial Documents in Civil or Commercial Matters. The claimant intends to serve the claim form and particulars of claim on the defendant using the central authority designated "
+    "A person has issued a claim against a bank in Switzerland for funds due under the terms of a loan agreement. Switzerland is a signatory to the Hague Convention of 15 November 1965 on the Service Abroad of Judicial and Extrajudicial Documents in Civil or Commercial Matters. The claimant intends to serve the claim form and particulars of claim on the defendant using the central authority designated ",
+    "A claim form is issued by the court on Monday 14 September and sent to the claimant to effect service personally. The claimant posts the claim form through the letterbox of the correct address of the defendant at 3.35pm on Friday 18 September. Which of the following best reflects the correct date of deemed service?"
    ],
    "legacy": {
     "q": "Service: by when, and when is a document deemed served?",
@@ -1879,7 +1886,7 @@
     "Other documents by hand or email before 4.30 pm on a business day: that day; otherwise the next business day.",
     "Particulars served separately: within 14 days of the claim form, and no later than its deadline."
    ],
-   "trap": "Count business days. The 4.30 pm cut-off is for documents other than the claim form."
+   "trap": "Count business days. The 4.30 pm cut-off is for documents other than the claim form. Claim form left at the address on a Friday: Monday is day one, so deemed served on Tuesday."
   },
   {
    "id": "DISP-parties",
@@ -2103,7 +2110,8 @@
    "why": "",
    "members": [
     "A claimant company has issued and served their claim (including particulars of claim) on the defendant company at their registered office, but no response has been received. After 14 days of the claim being served, the claimant wants to apply for judgment in default against the defendant. What additional documentation (if any) does the claimant require and (if required) by when must they file them",
-    "A high net worth Spanish businessperson, resident in London, hired a PR firm on a 1 year renewable contract. However, after 2 months, they stopped paying the monthly fee and stopped all communications with the firm. The PR firm issued and served a claim form and particulars of claim by post at the businessperson’s London residence. The claim is for fees due for work undertaken and damages for lost"
+    "A high net worth Spanish businessperson, resident in London, hired a PR firm on a 1 year renewable contract. However, after 2 months, they stopped paying the monthly fee and stopped all communications with the firm. The PR firm issued and served a claim form and particulars of claim by post at the businessperson’s London residence. The claim is for fees due for work undertaken and damages for lost",
+    "A claimant has brought a claim in the County Court against their neighbour for recovery of a sum of money loaned by them to the neighbour. The neighbour has neither acknowledged service nor filed a defence. The claim form and particulars of the claim were deemed served 17 days ago. Which of the following best describes the advice the claimant’s solicitor should give their client about obtaining ju"
    ],
    "legacy": {
     "q": "Default judgment: what is needed, and what judgment is given?",
@@ -2111,10 +2119,11 @@
    },
    "example": "The defendant files nothing after the particulars are served.",
    "rule_lines": [
+    "When: once the time to respond has passed with nothing filed. That is 14 days after service of the particulars (CPR 12.3).",
     "Where the claimant served the claim, it must file a certificate of service within 21 days of service of the particulars before default judgment can be entered.",
     "Default judgment by request: for a specified sum, judgment for that sum; for an unspecified sum, judgment on liability with directions to decide the amount (CPR 12.4)."
    ],
-   "trap": "21 days, not 28. A request, not an application, in the ordinary case."
+   "trap": "21 days, not 28. A request, not an application, in the ordinary case. 28 days is the defence deadline only if an acknowledgment of service was filed."
   },
   {
    "id": "DISP-adr-overriding-objective",
@@ -7561,6 +7570,251 @@
     "Master of the High Court: 'Master'."
    ],
    "trap": "'Your Honour' is for a Circuit Judge, not a District Judge."
+  },
+  {
+   "id": "DISP-and-or-tests",
+   "deck": "DISP",
+   "front": "Setting aside default judgment and summary judgment: are the two limbs joined by AND or OR?",
+   "rule": "Set aside default judgment, discretionary ground (CPR 13.3): real prospect of defending OR some other good reason. One is enough. Summary judgment (CPR 24): no real prospect AND no other compelling reason for a trial. The applicant needs both. Setting aside: the court also looks at whether the application was made promptly.",
+   "why": "",
+   "members": [
+    "A company is served with proceedings. The date of service coincides with a high volume of mail and, as a result, the envelope enclosing the proceedings is accidently shredded before it is opened. A further letter from the court is received by the company enclosing an order awarding judgment in default in favour of the claimant on the basis of the company’s failure to acknowledge service of the ori",
+    "A claimant commences proceedings against a defendant for breach of contract. The defendant defends the proceedings but fails to deny any of the claim’s legal bases or facts advanced in the particulars of claim. Which of the following best represents how the claimant should proceed?"
+   ],
+   "example": "A defendant missed the deadline because the claim form was shredded by accident. A different defendant filed a defence that denies nothing.",
+   "rule_lines": [
+    "Set aside default judgment, discretionary ground (CPR 13.3): real prospect of defending OR some other good reason. One is enough.",
+    "Summary judgment (CPR 24): no real prospect AND no other compelling reason for a trial. The applicant needs both.",
+    "Setting aside: the court also looks at whether the application was made promptly."
+   ],
+   "trap": "You swapped them. Memory hook: the defendant trying to get back in needs ONE; the applicant trying to end the case early needs BOTH.",
+   "nuance": "If a defence has been filed, default judgment is no longer possible: think summary judgment."
+  },
+  {
+   "id": "DISP-choosing-adr",
+   "deck": "DISP",
+   "front": "Arbitration, mediation or litigation: which suits the facts?",
+   "rule": "Mediation: when the parties can still talk and want to keep the relationship. No guaranteed result. Arbitration: when the parties are entrenched and need a binding decision. Private. Litigation: public, usually slower and more expensive.",
+   "why": "",
+   "members": [
+    "A client, a building firm, is engaged in a dispute worth £290,000 with a subcontractor. Whilst the dispute is ongoing, the client is unable to continue the work needed to complete the project, which is having a substantial adverse impact on the client’s financial position. The parties are entrenched in their respective positions with early negotiations showing no sign of potential agreement.\nWhich"
+   ],
+   "example": "A builder is losing money while a dispute drags on, and early talks have gone nowhere.",
+   "rule_lines": [
+    "Mediation: when the parties can still talk and want to keep the relationship. No guaranteed result.",
+    "Arbitration: when the parties are entrenched and need a binding decision. Private.",
+    "Litigation: public, usually slower and more expensive."
+   ],
+   "trap": "\"Entrenched positions\" and an urgent need for an outcome point away from mediation, even though mediation is quick and confidential."
+  },
+  {
+   "id": "SERV-who-regulates",
+   "deck": "SERV",
+   "front": "Who regulates a costs lawyer working for an SRA-regulated firm?",
+   "rule": "Costs lawyers: Costs Lawyer Standards Board (CLSB) only. Each profession has its own regulator: solicitors SRA, barristers BSB, legal executives CILEx Regulation, licensed conveyancers CLC, notaries Master of the Faculties. The Legal Services Board oversees the regulators, not individual lawyers.",
+   "why": "",
+   "members": [
+    "A high street law firm instructs a costs lawyer to advise on litigation costs in an ongoing case.\nWhich of the following statements best describes the regulatory regime applicable to the costs lawyer?"
+   ],
+   "example": "A high street firm instructs a costs lawyer on a live case.",
+   "rule_lines": [
+    "Costs lawyers: Costs Lawyer Standards Board (CLSB) only.",
+    "Each profession has its own regulator: solicitors SRA, barristers BSB, legal executives CILEx Regulation, licensed conveyancers CLC, notaries Master of the Faculties.",
+    "The Legal Services Board oversees the regulators, not individual lawyers."
+   ],
+   "trap": "Being instructed by a solicitors' firm does not add the SRA as a second regulator."
+  },
+  {
+   "id": "SERV-unregulated-pii",
+   "deck": "SERV",
+   "front": "A business offers only will-writing. Does the SRA require indemnity insurance?",
+   "rule": "Will-writing is NOT a reserved legal activity. A business that is not SRA-authorised and does no reserved work is outside the SRA insurance rules: no PII required. The six reserved activities: rights of audience, conduct of litigation, reserved instruments, probate, notarial work, oaths.",
+   "why": "",
+   "members": [
+    "A group of former solicitors are setting up a will-writing business. The business will only offer will-drafting services and will not engage in any reserved legal activities. The business intends to charge clients for their services. Which of the following statements most accurately describes the level of professional indemnity insurance (PII) cover the business will need, as required by the Solic"
+   ],
+   "example": "Former solicitors set up a will-writing business that does no reserved work.",
+   "rule_lines": [
+    "Will-writing is NOT a reserved legal activity.",
+    "A business that is not SRA-authorised and does no reserved work is outside the SRA insurance rules: no PII required.",
+    "The six reserved activities: rights of audience, conduct of litigation, reserved instruments, probate, notarial work, oaths."
+   ],
+   "trap": "\"Adequate and appropriate\" cover is a test for businesses the SRA regulates. Ask first whether the activity is reserved.",
+   "nuance": "Probate activities are reserved; drafting the will is not."
+  },
+  {
+   "id": "COND-misleading-court",
+   "deck": "COND",
+   "front": "Your own expert exaggerates in the witness box. What must you do?",
+   "rule": "Do not mislead the court, by your own act or omission or by being complicit in someone else's (Code for Solicitors 1.4). Staying silent leaves the court misled, so tell the court. Asking the expert for a corrected assessment comes on top of that; it does not replace it.",
+   "why": "",
+   "members": [
+    "A solicitor is acting for a claimant in a personal injury dispute. At trial, the claimant’s medical expert witness gives evidence that exaggerates the extent of the claimant’s injuries.\nWhich of the following best describes the course of conduct that the solicitor should take?"
+   ],
+   "example": "At trial, the claimant's medical expert overstates the injuries.",
+   "rule_lines": [
+    "Do not mislead the court, by your own act or omission or by being complicit in someone else's (Code for Solicitors 1.4).",
+    "Staying silent leaves the court misled, so tell the court.",
+    "Asking the expert for a corrected assessment comes on top of that; it does not replace it."
+   ],
+   "trap": "\"It is not the solicitor's job to control the witness\" is true but no answer. Knowing and saying nothing is the breach.",
+   "nuance": "If the CLIENT refuses to let you disclose a document that must be disclosed, you withdraw from the case."
+  },
+  {
+   "id": "BUS-blocking-percentages",
+   "deck": "BUS7",
+   "front": "What shareholding blocks a special resolution, blocks short notice, or forces a poll?",
+   "rule": "Special resolution needs at least 75%, so it takes MORE than 25% to block. Exactly 25% fails. Short notice in a private company needs holders of at least 90%, so MORE than 10% blocks. An 11% holder can stop it. Poll: any holder of at least 10% can demand one (CA 2006 s 321). A shareholder with a personal interest can normally still vote as a shareholder.",
+   "why": "",
+   "members": [
+    "A company has four shareholders who hold shares in the following proportions:\n- Shareholder A owns 25%\n- Shareholder B owns 33%\n- Shareholder C owns 11%\n- Shareholder D owns 31%. Shareholder B is one of the two directors of the company. The other director does not hold any shares in the company. Shareholder C acts as chairperson of the general meetings. The company has unamended model articles as "
+   ],
+   "example": "Four shareholders hold 25%, 33%, 11% and 31%.",
+   "rule_lines": [
+    "Special resolution needs at least 75%, so it takes MORE than 25% to block. Exactly 25% fails.",
+    "Short notice in a private company needs holders of at least 90%, so MORE than 10% blocks. An 11% holder can stop it.",
+    "Poll: any holder of at least 10% can demand one (CA 2006 s 321).",
+    "A shareholder with a personal interest can normally still vote as a shareholder."
+   ],
+   "trap": "You let a 25% holder block. If they vote against, 75% is still left, and 75% is enough."
+  },
+  {
+   "id": "BUS-preference-pressure",
+   "deck": "BUS7",
+   "front": "The company pays one creditor weeks before administration. When is that NOT a preference?",
+   "rule": "A preference needs a DESIRE to put that creditor in a better position (IA 1986 s 239). Paying under real pressure, such as a statutory demand, shows no desire to prefer. The desire is presumed only if the creditor is a connected person.",
+   "why": "",
+   "members": [
+    "A company is struggling to pay all of its debts as they fall due. One of the company’s major creditors issues a statutory demand requiring the company to pay the money that it owes within 21 days. The company pays this major creditor but insolvency proceedings are brought and an administrator is appointed six weeks later. Which of the following best describes the likely position of the administrat"
+   ],
+   "example": "A creditor serves a statutory demand; the company pays; an administrator is appointed six weeks later.",
+   "rule_lines": [
+    "A preference needs a DESIRE to put that creditor in a better position (IA 1986 s 239).",
+    "Paying under real pressure, such as a statutory demand, shows no desire to prefer.",
+    "The desire is presumed only if the creditor is a connected person."
+   ],
+   "trap": "Good faith and ordinary course of business are not the test. Look for desire, and for pressure that rules it out."
+  },
+  {
+   "id": "BUS-ct-what-counts",
+   "deck": "BUS7",
+   "front": "Corporation tax: what goes into the calculation and what comes off?",
+   "rule": "In: trading PROFITS and chargeable gains, such as profit on selling a building. Off: salaries and other revenue expenses, capital allowances, qualifying charity donations. Dividends are paid out of profits after tax, so they are not deducted.",
+   "why": "",
+   "members": [
+    "The board of directors of a company is trying to gauge the companies’ liability to corporation tax. Which of the following will the board of directors include in its calculation?"
+   ],
+   "example": "A company sells a factory at a profit, pays its directors and gives to charity.",
+   "rule_lines": [
+    "In: trading PROFITS and chargeable gains, such as profit on selling a building.",
+    "Off: salaries and other revenue expenses, capital allowances, qualifying charity donations.",
+    "Dividends are paid out of profits after tax, so they are not deducted."
+   ],
+   "trap": "Charity donations reduce the taxable total; they are not taxed. Turnover (trading income) is not the same as trading profit."
+  },
+  {
+   "id": "TORT-mesothelioma",
+   "deck": "TORT",
+   "front": "Mesothelioma with several negligent employers: who can be sued, and for how much?",
+   "rule": "Mesothelioma is the exception to \"but for\": materially increasing the RISK is enough (Fairchild). Each negligent party is JOINTLY AND SEVERALLY liable for the whole loss (Compensation Act 2006 s 3). So the claimant can sue just one and recover in full.",
+   "why": "",
+   "members": [
+    "The claimant’s father worked for many years in factories where asbestos was processed. Each day, the father would return home still in his overalls and give the claimant a hug. Many years later, the claimant developed mesothelioma and brings a claim against one of the factories her father worked in during his 30-year career. The claimant’s father worked in three factories and could potentially hav"
+   ],
+   "example": "A daughter develops mesothelioma from her father's work clothes; he worked in three factories.",
+   "rule_lines": [
+    "Mesothelioma is the exception to \"but for\": materially increasing the RISK is enough (Fairchild).",
+    "Each negligent party is JOINTLY AND SEVERALLY liable for the whole loss (Compensation Act 2006 s 3).",
+    "So the claimant can sue just one and recover in full."
+   ],
+   "trap": "This is a factual causation point, not remoteness. No splitting by years worked: that applies to other diseases."
+  },
+  {
+   "id": "CONT-reliance-measure",
+   "deck": "CONT",
+   "front": "When does the court award reliance damages instead of expectation?",
+   "rule": "Default: EXPECTATION, as if the contract had been performed. RELIANCE where the lost profit is too speculative to prove: wasted expenditure. Reliance can cover spending before AND after the contract was made.",
+   "why": "",
+   "members": [
+    "An actor enters into a contract to play the lead role in a film. The production company went to the expense of hiring camera equipment, a director and assistant directors. The actor then withdraws from the production, repudiating the agreement. The production company accepts that this is a breach of contract and brings a claim for damages against the actor. Which of the following best describes th"
+   ],
+   "example": "The lead actor pulls out; nobody can say what the film would have earned.",
+   "rule_lines": [
+    "Default: EXPECTATION, as if the contract had been performed.",
+    "RELIANCE where the lost profit is too speculative to prove: wasted expenditure.",
+    "Reliance can cover spending before AND after the contract was made."
+   ],
+   "trap": "A film, concert or show that never happened signals unknowable profit, so choose reliance (Anglia TV v Reed)."
+  },
+  {
+   "id": "CONT-mistaken-identity",
+   "deck": "CONT",
+   "front": "A rogue uses a false name and resells the goods. Does the innocent buyer keep them?",
+   "rule": "Dealing FACE TO FACE, identity settled orally: the seller is presumed to intend to deal with the person present. VOIDABLE, so a buyer who buys before rescission keeps the goods. WRITTEN contract naming someone else: the deal is with the named person only. VOID, no title passes, the seller recovers (Shogun Finance v Hudson).",
+   "why": "",
+   "members": [
+    "A man enters a car dealership and negotiates for the purchase of a new car. The man completes and signs a sales agreement in the name of ‘Mr Smith’. The man is not Mr Smith and is purchasing the car fraudulently. The man drives the car away the same day. The man then sells the car to a woman. One week later, the dealership discovers that the man is not Mr Smith, and they bring a claim against the "
+   ],
+   "example": "A man signs a sales agreement as \"Mr Smith\", takes the car and sells it on.",
+   "rule_lines": [
+    "Dealing FACE TO FACE, identity settled orally: the seller is presumed to intend to deal with the person present. VOIDABLE, so a buyer who buys before rescission keeps the goods.",
+    "WRITTEN contract naming someone else: the deal is with the named person only. VOID, no title passes, the seller recovers (Shogun Finance v Hudson)."
+   ],
+   "trap": "The signed agreement was the trigger. Void means the third party gets nothing, however innocent.",
+   "nuance": "The question mixed both situations. When the facts stress a signed document in another name, go with void."
+  },
+  {
+   "id": "CONT-existing-duty",
+   "deck": "CONT",
+   "front": "A promise to pay MORE for work already owed: is it binding?",
+   "rule": "General rule: doing what you already owe the promisor is no consideration (Stilk v Myrick). Exception: the promisor gets a PRACTICAL BENEFIT, such as avoiding a penalty, and there is no duress (Williams v Roffey). Going beyond the existing duty is also good consideration.",
+   "why": "",
+   "members": [
+    "A housing association is the owner of a block of flats. The housing association entered into a contract with a company to refurbish the flats. The company sub-contracts the work to a set of builders. Before the work was completed, the company realised that the builders were not going to complete the work on time. To avoid the operation of a penalty clause in their contract with the housing associa"
+   ],
+   "example": "A company offers builders an extra £10,000 to finish on time, to escape a penalty clause.",
+   "rule_lines": [
+    "General rule: doing what you already owe the promisor is no consideration (Stilk v Myrick).",
+    "Exception: the promisor gets a PRACTICAL BENEFIT, such as avoiding a penalty, and there is no duress (Williams v Roffey).",
+    "Going beyond the existing duty is also good consideration."
+   ],
+   "trap": "You stopped at the general rule. A penalty clause in the facts is the signal for practical benefit.",
+   "nuance": "Roffey is about paying MORE. Accepting LESS of a debt is still not binding without fresh consideration (Foakes v Beer)."
+  },
+  {
+   "id": "SYS-external-aids",
+   "deck": "SYS",
+   "front": "When may a judge look at Hansard or academic writing to interpret an Act?",
+   "rule": "Only where the provision is AMBIGUOUS, unclear or leads to absurdity. Hansard needs more: a CLEAR statement by the minister or promoter of the Bill on that provision (Pepper v Hart). Judges MAY use these aids; they never must.",
+   "why": "",
+   "members": [
+    "A judge is considering a high-profile appeal case concerning a breach of privacy claim. The claim failed at first instance. The appellant claims that the judge at first instance misinterpreted the meaning of a statutory provision. The case has attracted significant media attention and has been the subject of numerous academic articles. There have also been widespread calls for the law to be reform"
+   ],
+   "example": "MPs have recently debated privacy law while a judge is construing an older provision.",
+   "rule_lines": [
+    "Only where the provision is AMBIGUOUS, unclear or leads to absurdity.",
+    "Hansard needs more: a CLEAR statement by the minister or promoter of the Bill on that provision (Pepper v Hart).",
+    "Judges MAY use these aids; they never must."
+   ],
+   "trap": "A recent debate about reforming the law is not a statement about the Act being interpreted. Reject options saying \"only\" or \"must\"."
+  },
+  {
+   "id": "SYS-public-assembly",
+   "deck": "SYS",
+   "front": "Can the police move a static demonstration before any offence is committed?",
+   "rule": "Yes. A senior officer may impose conditions (place, duration, numbers) under POA 1986 s 14. Trigger: a REASONABLE BELIEF that it may result in serious public disorder, serious damage to property or serious disruption to the life of the community. No offence and no advance notice to the protesters needed.",
+   "why": "",
+   "members": [
+    "A large group of animal rights protestors are taking part in a demonstration outside a fashion store that sells real animal furs. The store is located on a very narrow street in a city centre. The demonstration quickly becomes chaotic. The police are concerned that the demonstration may be out of control and may lead to serious disorder. As such, the police wish to instruct the protestors to move "
+   ],
+   "example": "A protest in a narrow street outside a fur shop is turning chaotic.",
+   "rule_lines": [
+    "Yes. A senior officer may impose conditions (place, duration, numbers) under POA 1986 s 14.",
+    "Trigger: a REASONABLE BELIEF that it may result in serious public disorder, serious damage to property or serious disruption to the life of the community.",
+    "No offence and no advance notice to the protesters needed."
+   ],
+   "trap": "You required an offence first. \"Reasonable and necessary\" is not the test either.",
+   "nuance": "Advance notice from the organisers (6 clear days, s 11) is for processions, not static assemblies."
   }
  ],
  "reviewed": [
@@ -7816,6 +8070,9 @@
   "A man died in December 2025. He made three lifetime gifts only, which were all to his son, to help with the cost of repairs to the son’s house. The gifts were as follows: May 2019 £3,000 July 2020 £4,000 August 2022 £7,000 What is the man’s cumulative total for Inheritance Tax purposes at the date of his death?",
   "A man died in June 2024. In December 2024 his personal representatives (PRs) sold a holding of quoted shares. The gain for Capital Gains Tax (CGT) purposes on this sale was £2,300. The PRs did not make any other disposals for CGT purposes in the 2024/25 tax year. The PRs sold a further holding of quoted shares (‘the Second Sale’) in November 2025. The man had purchased these shares for £35,000. At",
   "A firm of solicitors is acting on behalf of a client who is selling his property and purchasing a new property. On exchange of contracts for the sale, the firm receives a deposit of £25,000 which is to be held as stakeholder. Which pair of double entries best shows how the receipt of the deposit should be recorded in the firm’s accounting records?",
-  "A firm of solicitors is acting on behalf of the purchaser of a property. The firm is holding £1,500 for the client on account of costs in its general client bank account. The firm receives an invoice of £400 plus £80 VAT in respect of a surveyor’s fee which is addressed to the firm. The client asks the firm to pay the invoice. Which of the following best explains how the firm should pay the invoic"
+  "A firm of solicitors is acting on behalf of the purchaser of a property. The firm is holding £1,500 for the client on account of costs in its general client bank account. The firm receives an invoice of £400 plus £80 VAT in respect of a surveyor’s fee which is addressed to the firm. The client asks the firm to pay the invoice. Which of the following best explains how the firm should pay the invoic",
+  "An individual is UK‑resident in England. For 2026/27: personal allowance £12,570; basic rate band to £50,270 total income; higher rate to £125,140; dividend allowance £500; dividend tax rates 10.75% (basic rate band) and 35.75% (higher rate band); PSA £1,000/£500/£0 (basic/higher/additional). Employment income is £60,000. Bank interest is £800. Dividends are £1,200. No other reliefs apply. For 202",
+  "A UK employer informed an employee in early March that a discretionary bonus would be awarded for the completed financial year. The employer did not pay any cash salary for the bonus in March. Instead, an employee benefit trust (EBT) to which the employer contributes was used. On 15 March, the EBT’s trustee resolved to advance a loan of £120,000 to the employee on commercial terms at 1% interest, ",
+  "An individual domiciled in England and Wales died. The estate includes the following business interests. There is a holding of 35% ordinary shares in an an unquoted company that operates a chain of cafés. The company also owns two residential letting properties which account for about 15% of its income and 10% of its asset value. The shareholding has been owned for three years. There is a holding "
  ]
 }
