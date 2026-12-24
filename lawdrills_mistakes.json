@@ -741,6 +741,39 @@
     }
    ],
    "captured": "2026-12-21"
+  },
+  "5c1393e4-91ad-456c-96e3-42a01e880dac": {
+   "title": "WEAK 2 · Crim Liability · theft, fraud, parties · draw 4",
+   "score": "90% 18/20",
+   "by_subject": {
+    "CRIMINAL LIABILITY": [
+     20,
+     2
+    ]
+   },
+   "mistakes": [
+    {
+     "q": 8,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A person climbed through a ground‑floor window of a dwelling at night while the occupants slept. Before leaving home, he texted an associate, “I’ll go in and grab the laptop.” He had no permission to enter. On entry he went to the lounge, took a laptop and a camera, and exited through the same window. He carried a small torch and a screwdriver used to prise the window frame. He did not threaten or injure anyone and left unnoticed. Police stopped him nearby and recovered the laptop and camera in his backpack. Which of the following best states whether the facts satisfy burglary under s.9(1)(a) and/or s.9(1)(b) of the Theft Act 1968?",
+     "picked": "The facts amount to burglary under s.9(1)(a) only on these facts.",
+     "correct": "The facts amount to burglary under both s.9(1)(a) and s.9(1)(b).",
+     "why": "This is the best option. He entered as a trespasser intending to steal and then did steal after entry, satisfying both limbs.",
+     "picked_feedback": "No. Limb (a) fits, but he also stole after entry, so limb (b) is also satisfied."
+    },
+    {
+     "q": 10,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A payroll manager’s employment contract and finance manual require disclosure of any overpayment affecting staff pay, including the manager’s own. After a spreadsheet error increased his bonus by £3,000, he approved the normal monthly payroll run without flagging the discrepancy. The company’s policy requires managers to report such errors before authorisation. The money was credited to his account on the next payday. He said he planned to mention it later. Which of the following best describes the fraud liability on these facts?",
+     "picked": "The conduct constitutes fraud by failing to disclose under section 3 because contractual and policy terms created a legal duty to disclose the payroll error, and he intended a gain.",
+     "correct": "The conduct constitutes fraud by abuse of position under section 4 because, as payroll manager, he abused a position expected to safeguard the employer’s financial interests to make a gain.",
+     "why": "This is the best option. As payroll manager he was expected to safeguard the employer’s financial interests; approving a known overpayment to himself was a dishonest abuse of that position with intent to gain (s.4), and abuse may be by omission.",
+     "picked_feedback": "No. This is legally viable—contract and policy create a legal duty, and he failed to disclose intending a gain—but section 4 better captures the core abuse of a position of trust enabling the payment."
+    }
+   ],
+   "captured": "2026-12-24"
   }
  }
 }

@@ -937,7 +937,20 @@ def map_wrong_answers_to_flashcards(wrong_answers: list[dict], why_file: list = 
                 card["nowhy"] = True
             card.update({"_stem": stem, "_answers": answers, "_labels": labels, "_n": len(cl)})
             cards.append(card)
-        by_key[fkey] = _apply_concepts(fkey, cards)
+        by_key[fkey] = cards
+
+    # A concept can pull cards from other decks (from_decks): move them first.
+    for fkey in list(by_key):
+        stay = []
+        for card in by_key[fkey]:
+            c = _concept_for(fkey, card["_stem"])
+            if c and c["deck"] != fkey:
+                by_key.setdefault(c["deck"], []).append(card)
+            else:
+                stay.append(card)
+        by_key[fkey] = stay
+    for fkey in list(by_key):
+        by_key[fkey] = _apply_concepts(fkey, by_key[fkey])
 
     return by_key
 
@@ -980,7 +993,7 @@ def _concept_for(deck: str, stem: str):
     B = _bigrams(stem[:400])
     best = (0.0, None)
     for c in _load_concepts():
-        if c.get("deck") != deck:
+        if c.get("deck") != deck and deck not in c.get("from_decks", ()):
             continue
         for M in c["_b"]:
             if B and M:
@@ -1002,6 +1015,8 @@ def _apply_concepts(deck: str, cards: list) -> list:
     out, merged_in = [], 0
     for k in order:
         c, members = groups[k]
+        if c is not None and c.get("off_syllabus"):
+            continue            # outside the SRA specification
         if c is None:
             card = members[0]
         else:
