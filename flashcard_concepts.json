@@ -1220,12 +1220,13 @@
    "id": "CRML-fraud",
    "deck": "CRML",
    "front": "Fraud Act 2006: s 2, s 3 or s 4, and is it made out?",
-   "rule": "s 2 FALSE REPRESENTATION: untrue or misleading, judged on the OVERALL impression. s 3 FAILING TO DISCLOSE: only where there is a LEGAL duty to disclose. s 4 ABUSE OF POSITION. All need dishonesty and an intention to make a GAIN or cause a LOSS; no loss need actually occur.",
+   "rule": "s 2 false representation: a representation that is untrue or misleading, judged on the overall impression. It can be implied by conduct. s 3 failing to disclose: only where D is under a legal duty to disclose (statute, contract, custom, or a relationship of trust). s 4 abuse of position: a position in which D is expected to safeguard another's financial interests. All three need dishonesty and an intention to make a gain or cause a loss. No gain or loss need actually happen. Two offences fit: choose the one that captures the CORE wrong. An employee entrusted with the employer's money who lets a false payment through: s 4, which can be committed by OMISSION.",
    "why": "Leaving a form box blank is not s 3 fraud without a legal duty to fill it in.",
    "members": [
     "Because of a company’s environmental policy, the defendant has given inaccurate information to the company to discourage it from investing in a particular project to which the defendant is opposed. The company instead invests elsewhere, where the chances of making a profit are, it turns out, higher. Can the defendant be convicted of fraud in such circumstances?",
     "The defendant is being prosecuted for fraud, having sold the victim a chandelier. The prosecution evidence is that the chandelier was listed in a catalogue as ‘Arguably a Louis XIV’ and that the victim who bought the chandelier asked the defendant whether he had the authenticity of the chandelier checked to which the defendant said that she had. The defendant had been told by an expert that it was",
-    "A person is being prosecuted for fraud. They allegedly managed to secure funding for housing improvements by failing to disclose their age. The government had initiated an initiative called the “Pensioners Solar Heating Fund”. The person was not old enough to be a pensioner but applied. There was no question on the form that asked the age or pension status of the applicant but there was a free tex"
+    "A person is being prosecuted for fraud. They allegedly managed to secure funding for housing improvements by failing to disclose their age. The government had initiated an initiative called the “Pensioners Solar Heating Fund”. The person was not old enough to be a pensioner but applied. There was no question on the form that asked the age or pension status of the applicant but there was a free tex",
+    "A payroll manager’s employment contract and finance manual require disclosure of any overpayment affecting staff pay, including the manager’s own. After a spreadsheet error increased his bonus by £3,000, he approved the normal monthly payroll run without flagging the discrepancy. The company’s policy requires managers to report such errors before authorisation. The money was credited to his accoun"
    ],
    "legacy": {
     "q": "Fraud Act 2006: which route, and is the actus reus made out?",
@@ -1236,7 +1237,8 @@
     "s 2 false representation: a representation that is untrue or misleading, judged on the overall impression. It can be implied by conduct.",
     "s 3 failing to disclose: only where D is under a legal duty to disclose (statute, contract, custom, or a relationship of trust).",
     "s 4 abuse of position: a position in which D is expected to safeguard another's financial interests.",
-    "All three need dishonesty and an intention to make a gain or cause a loss. No gain or loss need actually happen."
+    "All three need dishonesty and an intention to make a gain or cause a loss. No gain or loss need actually happen.",
+    "Two offences fit: choose the one that captures the CORE wrong. An employee entrusted with the employer's money who lets a false payment through: s 4, which can be committed by OMISSION."
    ],
    "trap": "Leaving a form box blank is not s 3 fraud without a legal duty to fill it in. Statements that are literally true can still be misleading under s 2. Where a contract creates the duty to disclose, s 3 is the most precise offence; no fiduciary relationship is needed."
   },
@@ -1826,23 +1828,21 @@
   {
    "id": "TRUS-s6",
    "deck": "TRUS",
-   "kind": "single",
-   "front": "",
-   "rule": "The residue is held on automatic resulting trust for the testator’s estate.",
+   "front": "Resulting trust: when does the property go back, and to whom?",
+   "rule": "AUTOMATIC: an express trust fails, or does not use up the whole beneficial interest. Back to the SETTLOR, or the testator's estate. PRESUMED: a voluntary transfer, or paying for property in someone else's name. Rebuttable. CONTINGENT interest: if the condition is not met, it fails, so automatic resulting trust. VESTED interest: if the beneficiary dies first, it passes to THEIR estate.",
    "why": "This is not a presumed resulting trust-type situation. See 6.3.3.2.",
    "members": [
-    "A testator’s will contains the following clause: “My residuary estate to be held on trust for my only son”. The son predeceased the testator. The testator did not alter their will before they died. Which of the following best describes what happens to the residue?"
+    "A testator’s will contains the following clause: “My residuary estate to be held on trust for my only son”. The son predeceased the testator. The testator did not alter their will before they died. Which of the following best describes what happens to the residue?",
+    "A man intends to create a trust to benefit his daughter during her lifetime but ultimately he wants the trust fund to pass to his grandson. The man transfers the trust fund to trustees to hold on trust for his daughter for life remainder to his grandson provided the grandson qualifies as a solicitor in England and Wales. After the trust is created, the daughter and grandson are involved in a car a"
    ],
-   "legacy": {
-    "q": "A testator’s will contains the following clause: “My residuary estate to be held on trust for my only son”. The son predeceased the testator. The testator did not alter their will before they died. Which of the following best describes what happens to the residue?",
-    "c": " The residue is held on automatic resulting trust for the testator’s estate."
-   },
-   "answer": "An automatic resulting trust for the testator's estate.",
    "rule_lines": [
-    "Automatic resulting trust: an express trust fails or does not use up the whole beneficial interest.",
-    "Presumed resulting trust: a voluntary transfer, or a purchase in someone else's name."
+    "AUTOMATIC: an express trust fails, or does not use up the whole beneficial interest. Back to the SETTLOR, or the testator's estate.",
+    "PRESUMED: a voluntary transfer, or paying for property in someone else's name. Rebuttable.",
+    "CONTINGENT interest: if the condition is not met, it fails, so automatic resulting trust.",
+    "VESTED interest: if the beneficiary dies first, it passes to THEIR estate."
    ],
-   "trap": "A failed trust gives an automatic, not a presumed, resulting trust."
+   "trap": "Ask vested or contingent. 'Provided he qualifies as a solicitor' is a condition; he died before meeting it, so nothing reached his estate. And a failed trust is automatic, not presumed.",
+   "example": "To my daughter for life, remainder to my grandson if he qualifies as a solicitor. He dies as a student: back to the settlor."
   },
   {
    "id": "TRUS-s17",
@@ -4308,7 +4308,8 @@
     "After closing, a person enters a café through the rear door knowing he has no permission. He carries a screwdriver used earlier to lever a window and keeps it in his pocket. On entry, he intends only to sleep in the storeroom. Inside, before changing his mind and taking cash from the till, he lifts a metal cosh from a shelf and tucks it into his belt, intending to use it to disable anyone who migh",
     "A person enters a retail shop during opening hours and browses among customers. A door behind the service counter is marked “Staff only”. The person opens that door, goes into the stockroom and lifts a sealed parcel from a shelf. A member of staff challenges the person inside the stockroom. The person drops the parcel and then shoves the staff member with both hands. The staff member falls against",
     "At 11 p.m., a person climbed through a ground‑floor kitchen window of an occupied house as a trespasser. They took a wallet from a hallway table and moved towards the back door. The occupier stepped into the hallway. The trespasser pulled a screwdriver from a belt pouch, held it chest‑high, and said, “Get back or I’ll stab you,” before leaving through the back door with the wallet. The screwdriver",
-    "A woman is preparing to commit burglary of an elderly person’s dwelling. The woman takes a bladed article with her in the event that she needs to defend herself. The woman arrives at the dwelling, gains entry as a trespasser and steals some valuable items of jewellery. The elderly person is not at the dwelling, but a neighbour sees the woman enter the dwelling and calls the police. The woman is ar"
+    "A woman is preparing to commit burglary of an elderly person’s dwelling. The woman takes a bladed article with her in the event that she needs to defend herself. The woman arrives at the dwelling, gains entry as a trespasser and steals some valuable items of jewellery. The elderly person is not at the dwelling, but a neighbour sees the woman enter the dwelling and calls the police. The woman is ar",
+    "A person climbed through a ground‑floor window of a dwelling at night while the occupants slept. Before leaving home, he texted an associate, “I’ll go in and grab the laptop.” He had no permission to enter. On entry he went to the lounge, took a laptop and a camera, and exited through the same window. He carried a small torch and a screwdriver used to prise the window frame. He did not threaten or"
    ],
    "rule_lines": [
     "Entry to a building or part as a TRESPASSER.",
@@ -4316,7 +4317,7 @@
     "s 9(1)(b): once inside, steals or inflicts GBH, or attempts either.",
     "AGGRAVATED (s 10): HAS WITH THEM a firearm, imitation, weapon or explosive. At entry for (a), at the theft or GBH for (b). No need to use it or intend to use it in the burglary."
    ],
-   "trap": "You added an intent to use the weapon during the burglary. Having it is enough.",
+   "trap": "Both limbs can be met: entering to steal is (a), then actually stealing is (b). You also added an intent to use the weapon; having it with you is enough.",
    "nuance": "An everyday article is a weapon of offence only if D means to use it to injure if needed."
   },
   {
@@ -5084,21 +5085,41 @@
    "trap": "Use this year's £3,000 first, then last year's. Drop gifts over 7 years old."
   },
   {
-   "id": "WILL-x-iht-admin",
+   "id": "WILL-x-excepted-estate",
    "deck": "WILL",
-   "front": "IHT before the grant: excepted estate, and how is the tax funded?",
-   "rule": "EXCEPTED: within the nil rate band; or GROSS up to £3m with NET chargeable, after spouse or charity exemption, within the band. No full account. Tax on non-instalment property is due before the grant. Land: 10 annual instalments. FUNDING: Direct Payment Scheme (voluntary for banks), loan, insurance, assets needing no grant.",
+   "front": "Applying for probate: when can the PRs skip the full inheritance tax account?",
+   "rule": "An EXCEPTED ESTATE is one where no inheritance tax is due, so no full IHT account (form IHT400) goes to HMRC. ROUTE 1, small estate: the whole estate is within the nil rate band, £325,000 (up to £650,000 with a dead spouse's unused band). ROUTE 2, mostly exempt estate, BOTH tests: (1) the GROSS estate, before any deduction, is £3 million or less; AND (2) what is LEFT after the gift to spouse or charity is within the nil rate band. Otherwise: full account first, then the grant.",
    "why": "",
    "members": [
-    "A testator, who was domiciled in the UK, died in October 2023, leaving an estate comprising:",
+    "A testator, who was domiciled in the UK, died in October 2023, leaving an estate comprising:"
+   ],
+   "example": "Estate of £1,295,000, 75% left to the spouse. Is a full IHT account needed?",
+   "rule_lines": [
+    "An EXCEPTED ESTATE is one where no inheritance tax is due, so no full IHT account (form IHT400) goes to HMRC.",
+    "ROUTE 1, small estate: the whole estate is within the nil rate band, £325,000 (up to £650,000 with a dead spouse's unused band).",
+    "ROUTE 2, mostly exempt estate, BOTH tests: (1) the GROSS estate, before any deduction, is £3 million or less; AND (2) what is LEFT after the gift to spouse or charity is within the nil rate band.",
+    "Otherwise: full account first, then the grant."
+   ],
+   "trap": "Two tests, two different figures. £3 million: look at the WHOLE estate. £325,000: look only at the part that is not exempt. In the example, £1,295,000 is under £3 million, and the 25% left is £323,750, under £325,000: excepted.",
+   "nuance": "Lifetime gifts in the last 7 years count towards both figures."
+  },
+  {
+   "id": "WILL-x-iht-funding",
+   "deck": "WILL",
+   "front": "Inheritance tax must be paid before the grant, but the money is frozen until the grant. How do the PRs pay?",
+   "rule": "DIRECT PAYMENT SCHEME: the deceased's bank pays HMRC directly. Voluntary: the bank can refuse. Other sources: a bank LOAN, life insurance paid to the PRs or family, assets that need no grant, or a beneficiary's own money. LAND and some shares: the tax can be paid in 10 ANNUAL INSTALMENTS, so only the first may be needed early. Everything else: paid in full when the IHT account is sent in, before the grant.",
+   "why": "",
+   "members": [
     "A deceased person’s estate consists of a family home worth £300,000, two cars worth £20,000 each, shares in a private company valued at £50,000 and a bank account with £75,000 of cash. The estate has been left to the testator’s children and the personal representatives are seeking advice as to how to pay the inheritance tax which is due on the estate. Which of the following best describes how inheritance tax may be funded?"
    ],
+   "example": "The bank will not release the deceased's money without a grant, and no grant comes without paying the tax.",
    "rule_lines": [
-    "EXCEPTED: within the nil rate band; or GROSS up to £3m with NET chargeable, after spouse or charity exemption, within the band. No full account.",
-    "Tax on non-instalment property is due before the grant. Land: 10 annual instalments.",
-    "FUNDING: Direct Payment Scheme (voluntary for banks), loan, insurance, assets needing no grant."
+    "DIRECT PAYMENT SCHEME: the deceased's bank pays HMRC directly. Voluntary: the bank can refuse.",
+    "Other sources: a bank LOAN, life insurance paid to the PRs or family, assets that need no grant, or a beneficiary's own money.",
+    "LAND and some shares: the tax can be paid in 10 ANNUAL INSTALMENTS, so only the first may be needed early.",
+    "Everything else: paid in full when the IHT account is sent in, before the grant."
    ],
-   "trap": "£3m tests the gross estate; the nil rate band tests the chargeable estate."
+   "trap": "Banks are not obliged to release money for the tax. A loan or another source may be needed."
   },
   {
    "id": "SLAC-x-double-entries",
@@ -5284,7 +5305,8 @@
    "why": "",
    "members": [
     "A solicitor is reviewing the accounting records for the firm’s probate department. The firm has used digital accounting software for at least seven years but there is a storage cupboard at the firm’s offices that contains lots of paper-based probate accounting records from the preceding 20 years, including client ledgers. The senior probate partner wants to know whether the cupboard can be cleared",
-    "A probate solicitor acts as the firm’s Compliance Officer for Finance and Administration. The solicitor is reviewing the types of bank accounts in which client money may be held.\nWhich of the following statements accurately describes the types of accounts in which client money can be held?"
+    "A probate solicitor acts as the firm’s Compliance Officer for Finance and Administration. The solicitor is reviewing the types of bank accounts in which client money may be held.\nWhich of the following statements accurately describes the types of accounts in which client money can be held?",
+    "A newly appointed Compliance Officer for Finance and Administration (COFA) conducts a review of the work carried out by the firm’s cashier. The COFA notes that the cashier has conducted a client account reconciliation of the bank and building society statements at appropriate intervals and notices that the firm’s senior partner has signed off the reconciliations. The COFA believes that the cashier"
    ],
    "rule_lines": [
     "CLIENT MONEY: general client account, separate designated account, or in some cases a JOINT account (for example with an outside executor) or the client's own account.",
@@ -5292,7 +5314,7 @@
     "RECORDS: at least 6 YEARS (Rule 13). Destroy as confidential waste.",
     "RECONCILIATION: at least every 5 WEEKS, signed off by the COFA or a manager."
    ],
-   "trap": "6 years, not 10. And a third-party managed account never holds client money.",
+   "trap": "6 years, not 10. A third-party managed account never holds client money. Sign-off is by the COFA OR a manager, so a senior partner's signature is fine.",
    "nuance": "The Revise book says such an account cannot be combined with a client account. SRA guidance says it can."
   },
   {
@@ -5349,18 +5371,21 @@
    "id": "WILL-x-intestacy",
    "deck": "WILL",
    "front": "Intestacy: who takes what?",
-   "rule": "SPOUSE and CHILDREN: spouse takes the personal chattels, £322,000 and HALF the rest. Children share the other half on the statutory trusts (at 18 or earlier marriage). SPOUSE, no descendants: spouse takes everything. The spouse must survive by 28 DAYS. NO spouse: children, parents, whole siblings, half siblings, grandparents, whole then half uncles and aunts, Crown. COHABITANTS and stepchildren take nothing.",
+   "rule": "SPOUSE and CHILDREN: spouse takes the chattels, £322,000 and HALF the rest. Children share the other half. Spouse, no descendants: spouse takes everything. The SPOUSE must survive by 28 DAYS (AEA 1925 s 46(2A)). Otherwise treated as having died first. CHILDREN: NO 28-day rule. Alive at the death and 18 (or married earlier) = vested. If the child then dies, the share goes to the child's ESTATE. NO spouse: children, parents, whole siblings, half siblings, grandparents, uncles and aunts, Crown. COHABITANTS and stepchildren take nothing, but may claim under the Inheritance Act 1975. SEPARATED spouses still inherit until divorce.",
    "why": "",
    "members": [
-    "A man died without leaving a will. The man was survived by his wife and their two children. The estate is valued at £400,000, excluding personal chattels owned by the man at the time of his death. Which of the following best describes the entitlement of the wife and the two children under the intestacy rules?"
+    "A man died without leaving a will. The man was survived by his wife and their two children. The estate is valued at £400,000, excluding personal chattels owned by the man at the time of his death. Which of the following best describes the entitlement of the wife and the two children under the intestacy rules?",
+    "A man separated from his wife several years ago. They remained friends and did not divorce. The man began to cohabit with his partner three years ago. Six weeks ago, the man, his wife and their daughter (aged 21) were in a car crash whilst on their way to attend the daughter’s graduation ceremony. The man was killed instantly. The wife and daughter died the following day. The cohabitee is still al"
    ],
    "rule_lines": [
-    "SPOUSE and CHILDREN: spouse takes the personal chattels, £322,000 and HALF the rest. Children share the other half on the statutory trusts (at 18 or earlier marriage).",
-    "SPOUSE, no descendants: spouse takes everything. The spouse must survive by 28 DAYS.",
-    "NO spouse: children, parents, whole siblings, half siblings, grandparents, whole then half uncles and aunts, Crown.",
-    "COHABITANTS and stepchildren take nothing."
+    "SPOUSE and CHILDREN: spouse takes the chattels, £322,000 and HALF the rest. Children share the other half. Spouse, no descendants: spouse takes everything.",
+    "The SPOUSE must survive by 28 DAYS (AEA 1925 s 46(2A)). Otherwise treated as having died first.",
+    "CHILDREN: NO 28-day rule. Alive at the death and 18 (or married earlier) = vested. If the child then dies, the share goes to the child's ESTATE.",
+    "NO spouse: children, parents, whole siblings, half siblings, grandparents, uncles and aunts, Crown.",
+    "COHABITANTS and stepchildren take nothing, but may claim under the Inheritance Act 1975. SEPARATED spouses still inherit until divorce."
    ],
-   "trap": "You used £325,000, which is the inheritance tax nil rate band, and forgot the half share. £400,000: spouse £361,000, children £39,000."
+   "trap": "Two misses. £325,000 is the inheritance tax band, not the statutory legacy. And test each survivor separately: spouse 28 days, child only alive.",
+   "example": "Man killed, wife and adult daughter die the next day: all to the daughter's estate. Estate of £400,000 with wife and two children: wife £361,000, children £39,000."
   },
   {
    "id": "WILL-x-small-estates",
@@ -5377,6 +5402,130 @@
     "No grant needed: joint property, cash, personal chattels, policies written in trust, nominated pension benefits."
    ],
    "trap": "You applied £5,000 to the whole estate and treated it as a right. It is per asset and discretionary."
+  },
+  {
+   "id": "WILL-x-pr-cgt",
+   "deck": "WILL",
+   "front": "PRs sell estate assets: how is the CGT calculated?",
+   "rule": "GAIN = sale price less PROBATE VALUE (value at death). What the deceased paid is irrelevant. Less ONE annual exemption, £3,000: available for the tax year of DEATH and the NEXT TWO only. Unused exemption never carries forward. PR rate: 24%. TRANSFER to a beneficiary: no CGT. The beneficiary takes over the probate value.",
+   "why": "",
+   "members": [
+    "A man died in June 2024. In December 2024 his personal representatives (PRs) sold a holding of quoted shares. The gain for Capital Gains Tax (CGT) purposes on this sale was £2,300. The PRs did not make any other disposals for CGT purposes in the 2024/25 tax year. The PRs sold a further holding of quoted shares (‘the Second Sale’) in November 2025. The man had purchased these shares for £35,000. At"
+   ],
+   "rule_lines": [
+    "GAIN = sale price less PROBATE VALUE (value at death). What the deceased paid is irrelevant.",
+    "Less ONE annual exemption, £3,000: available for the tax year of DEATH and the NEXT TWO only. Unused exemption never carries forward.",
+    "PR rate: 24%.",
+    "TRANSFER to a beneficiary: no CGT. The beneficiary takes over the probate value."
+   ],
+   "trap": "Ignore the original purchase price and last year's unused exemption.",
+   "example": "Bought at £35,000, worth £50,000 at death, sold for £65,000. Gain £15,000 - £3,000 = £12,000. At 24%: £2,880.",
+   "nuance": "Losses do carry forward within the administration, but do not pass to the beneficiaries."
+  },
+  {
+   "id": "LAND-x-headlease-ends",
+   "deck": "LAND",
+   "front": "The headlease ends: what happens to the sublease?",
+   "rule": "SURRENDER of the headlease: the sublease SURVIVES. The subtenant becomes the landlord's direct tenant on the sublease's terms (LPA 1925 s 139). MERGER: same result. FORFEITURE of the headlease: the sublease FALLS with it. The subtenant can apply for relief (s 146(4)). EXPIRY, or the tenant's own notice to quit: the sublease ends too.",
+   "why": "",
+   "members": [
+    "A freeholder (‘the Landlord’) granted a ten year headlease to a tenant. After a year, the tenant, with the Landlord’s consent, granted a sublease for a term of five years to a subtenant. Two years later, the tenant surrendered its headlease to the Landlord. Which of the following statements best describes the position of the subtenant?"
+   ],
+   "rule_lines": [
+    "SURRENDER of the headlease: the sublease SURVIVES. The subtenant becomes the landlord's direct tenant on the sublease's terms (LPA 1925 s 139).",
+    "MERGER: same result.",
+    "FORFEITURE of the headlease: the sublease FALLS with it. The subtenant can apply for relief (s 146(4)).",
+    "EXPIRY, or the tenant's own notice to quit: the sublease ends too."
+   ],
+   "trap": "Surrender is a deal between landlord and tenant, so it cannot harm the subtenant."
+  },
+  {
+   "id": "PROP-x-title-guarantee",
+   "deck": "PROP",
+   "front": "Selling a lease in poor repair: what must the contract and transfer say?",
+   "rule": "FULL or LIMITED title guarantee implies covenants by the seller (LP(MP)A 1994). For a LEASE, both imply that there is NO subsisting breach of the tenant's covenants, repair included (s 4). If the property is in disrepair, the seller would be in breach. So MODIFY the implied covenant, in the CONTRACT and in the TRANSFER. PRs usually give LIMITED guarantee: they do not know the full history.",
+   "why": "",
+   "members": [
+    "A lease of a flat was granted in 1985 for 125 years. Its current tenant has recently died. A solicitor is acting for the personal representatives who are selling the lease of the flat with limited title guarantee. The flat is in a poor state of repair due to the current tenant’s failure to comply with the repair covenant in the lease. The personal representatives are keen to emphasise that the fla"
+   ],
+   "rule_lines": [
+    "FULL or LIMITED title guarantee implies covenants by the seller (LP(MP)A 1994).",
+    "For a LEASE, both imply that there is NO subsisting breach of the tenant's covenants, repair included (s 4).",
+    "If the property is in disrepair, the seller would be in breach. So MODIFY the implied covenant, in the CONTRACT and in the TRANSFER.",
+    "PRs usually give LIMITED guarantee: they do not know the full history."
+   ],
+   "trap": "'Sold as seen' and limited guarantee are not enough on their own."
+  },
+  {
+   "id": "DISP-x-appeals",
+   "deck": "DISP",
+   "front": "Civil appeals: to which judge, with what permission, and by when?",
+   "rule": "DISTRICT or Deputy District Judge, County Court: to a CIRCUIT JUDGE. CIRCUIT JUDGE: to a HIGH COURT JUDGE. MASTER, High Court: to a High Court Judge. HIGH COURT JUDGE: to the COURT OF APPEAL. PERMISSION: real prospect of success OR some other compelling reason (CPR 52.6). TIME: 21 DAYS unless the lower court says otherwise. GROUNDS: wrong, or unjust through serious irregularity.",
+   "why": "",
+   "members": [
+    "A contractor has lodged an appeal after a County Court decision. The contractor's claim for breach of contract against a supplier, concerning non-delivery of essential materials, resulted in a final judgment by a Deputy District Judge awarding only partial damages. The damages were reduced because the judge found that the contractor had partially failed to perform his contractual obligations. The "
+   ],
+   "rule_lines": [
+    "DISTRICT or Deputy District Judge, County Court: to a CIRCUIT JUDGE.",
+    "CIRCUIT JUDGE: to a HIGH COURT JUDGE. MASTER, High Court: to a High Court Judge. HIGH COURT JUDGE: to the COURT OF APPEAL.",
+    "PERMISSION: real prospect of success OR some other compelling reason (CPR 52.6).",
+    "TIME: 21 DAYS unless the lower court says otherwise. GROUNDS: wrong, or unjust through serious irregularity."
+   ],
+   "trap": "Go up one level of JUDGE, not of court. You jumped to the Court of Appeal.",
+   "nuance": "A SECOND appeal goes to the Court of Appeal and needs an important point of principle or practice, or another compelling reason."
+  },
+  {
+   "id": "CRMP-x-advising-plea",
+   "deck": "CRMP",
+   "front": "Advising a client on plea, especially a vulnerable one: what is the solicitor’s duty?",
+   "rule": "Explain the evidence, the options and the consequences, including credit for an early guilty plea. The DECISION is the client's: informed, VOLUNTARY and understood. Adapt communication and allow time. Client denies the offence: do not advise pleading guilty just to end the stress. An appropriate adult helps with communication, but never decides or replaces legal advice.",
+   "why": "",
+   "members": [
+    "A woman with moderate learning difficulties is charged with theft. She is due to appear for her first hearing at the magistrates’ court. Before the hearing, the woman meets with her solicitor. She expresses confusion about the process and asks whether she should plead guilty or not guilty. The prosecution has disclosed CCTV footage showing a person resembling the woman near the scene but not actua"
+   ],
+   "rule_lines": [
+    "Explain the evidence, the options and the consequences, including credit for an early guilty plea.",
+    "The DECISION is the client's: informed, VOLUNTARY and understood. Adapt communication and allow time.",
+    "Client denies the offence: do not advise pleading guilty just to end the stress.",
+    "An appropriate adult helps with communication, but never decides or replaces legal advice."
+   ],
+   "trap": "You chose 'make sure she understands'. The fuller answer adds that the plea must be voluntary and on her own instructions."
+  },
+  {
+   "id": "CRML-x-causation",
+   "deck": "CRML",
+   "front": "Causation: did D cause the result, and what breaks the chain?",
+   "rule": "FACTUAL: but for D's act, would it have happened (R v White)? LEGAL: a more than minimal, OPERATING AND SUBSTANTIAL cause (R v Smith). It need not be the only one. BREAKS the chain: a free, voluntary and informed act of V or a third party (Kennedy); V's wholly unforeseeable reaction (Roberts); extraordinarily bad treatment (Jordan, compare Cheshire). DOES NOT: V's existing weakness or beliefs (Blaue), the surroundings, reasonable attempts to help.",
+   "why": "",
+   "members": [
+    "A host held a dinner party at her home, where a guest consumed a large amount of alcohol and became aggressive. During a fight with another guest, the aggressive guest punched the other guest, causing him to fall onto a glass coffee table. The impact shattered the glass, resulting in deep cuts and a blow to the other guest's head. The host intervened to separate them and called an ambulance. Befor"
+   ],
+   "rule_lines": [
+    "FACTUAL: but for D's act, would it have happened (R v White)?",
+    "LEGAL: a more than minimal, OPERATING AND SUBSTANTIAL cause (R v Smith). It need not be the only one.",
+    "BREAKS the chain: a free, voluntary and informed act of V or a third party (Kennedy); V's wholly unforeseeable reaction (Roberts); extraordinarily bad treatment (Jordan, compare Cheshire).",
+    "DOES NOT: V's existing weakness or beliefs (Blaue), the surroundings, reasonable attempts to help."
+   ],
+   "trap": "The glass table was part of the scene, not a new event. Always check for an intervening act before you answer."
+  },
+  {
+   "id": "CRML-x-diminished-responsibility",
+   "deck": "CRML",
+   "front": "Diminished responsibility: what must D prove, and what if D was drunk?",
+   "rule": "ABNORMALITY of mental functioning from a RECOGNISED MEDICAL CONDITION (Homicide Act 1957 s 2). It SUBSTANTIALLY impaired the ability to understand, to form a rational judgment, or to exercise self-control. It EXPLAINS the killing: a significant contributory factor, not the only one. D proves it on the balance of probabilities. Murder only; result, voluntary manslaughter. DRINK alone: never enough (Dowds). Drink PLUS a condition: ignore the drink and ask whether the condition was enough (Dietschmann).",
+   "why": "",
+   "members": [
+    "A man diagnosed with recurrent depressive disorder stopped his prescribed medication two weeks earlier. On an evening at home he drank a large quantity of spirits over four hours. Neighbours heard shouting from the kitchen. Shortly afterwards, the emergency services found his partner with multiple stab wounds and a broken bottle on the floor. The man had superficial cuts to his hands and admitted "
+   ],
+   "rule_lines": [
+    "ABNORMALITY of mental functioning from a RECOGNISED MEDICAL CONDITION (Homicide Act 1957 s 2).",
+    "It SUBSTANTIALLY impaired the ability to understand, to form a rational judgment, or to exercise self-control.",
+    "It EXPLAINS the killing: a significant contributory factor, not the only one.",
+    "D proves it on the balance of probabilities. Murder only; result, voluntary manslaughter.",
+    "DRINK alone: never enough (Dowds). Drink PLUS a condition: ignore the drink and ask whether the condition was enough (Dietschmann)."
+   ],
+   "trap": "You gave the general test. With alcohol in the facts, the right option must deal with the alcohol.",
+   "nuance": "Alcohol DEPENDENCE can itself be a recognised medical condition."
   }
  ],
  "reviewed": [
@@ -5591,26 +5740,19 @@
   "A company based in England sues a corporation incorporated in Delaware with its principal place of business in New York. The contract for bespoke software contains a clause stating that the courts of England and Wales shall have jurisdiction over disputes arising from the agreement. The English company intends to issue a Part 7 claim in England and to serve the claim form and particulars on the de",
   "A construction company sues a façade supplier for alleged design and manufacture defects in composite panels fitted to a commercial building. The claim pleads breach of contract and negligence regarding panel delamination and thermal bowing. The claimant issues an application for summary judgment on liability two weeks after the defendant files an acknowledgment of service. The claimant relies on ",
   "An action involving negligence approaches trial in the High Court. Both parties have received a pre-trial checklist from the court, requesting information on compliance with case management directions. The claim involves substantial disclosure and expert evidence. The parties are asked to confirm exchange of all witness statements, agreement of trial bundles, and compliance with directions regardi",
-  "A contractor has lodged an appeal after a County Court decision. The contractor's claim for breach of contract against a supplier, concerning non-delivery of essential materials, resulted in a final judgment by a Deputy District Judge awarding only partial damages. The damages were reduced because the judge found that the contractor had partially failed to perform his contractual obligations. The ",
   "A professional negligence claim proceeded on the multi‑track, and the court made a costs management order (CMO) approving both parties’ Precedent H budgets. The claimant made a compliant Part 36 offer which the defendant did not accept. The relevant period expired. At trial, the claimant obtained a money judgment at least as advantageous as its own Part 36 offer. The claimant’s actual post‑expiry ",
   "A small business bought a machine from a supplier. After installation, it complained by email and demanded a full refund within five days. Seven days later it issued a County Court claim for £165,000 without sending a formal letter of claim or providing technical reports. The email exchange shows the supplier proposed mediation before issue. The claimant did not respond to that suggestion. The def",
-  "A newly appointed Compliance Officer for Finance and Administration (COFA) conducts a review of the work carried out by the firm’s cashier. The COFA notes that the cashier has conducted a client account reconciliation of the bank and building society statements at appropriate intervals and notices that the firm’s senior partner has signed off the reconciliations. The COFA believes that the cashier",
   "A solicitor has been appointed the sole attorney to deal with the affairs of a client who has lost mental capacity. The solicitor has lodged a certified copy of the Lasting Power of Attorney (property and financial affairs) with the client’s bank and is now a signatory on the client’s bank account. The solicitor has received a bill from the care home where the client now resides and sees that £5,0",
-  "A host held a dinner party at her home, where a guest consumed a large amount of alcohol and became aggressive. During a fight with another guest, the aggressive guest punched the other guest, causing him to fall onto a glass coffee table. The impact shattered the glass, resulting in deep cuts and a blow to the other guest's head. The host intervened to separate them and called an ambulance. Befor",
-  "A man diagnosed with recurrent depressive disorder stopped his prescribed medication two weeks earlier. On an evening at home he drank a large quantity of spirits over four hours. Neighbours heard shouting from the kitchen. Shortly afterwards, the emergency services found his partner with multiple stab wounds and a broken bottle on the floor. The man had superficial cuts to his hands and admitted ",
   "An adult defendant is convicted by a jury in the Crown Court of robbery. They wish to appeal to appeal the conviction to the Court of Appeal. The grounds of appeal are ready to be lodged. Who is most likely to grant leave to appeal in the first instance based upon those grounds and by when should the grounds be lodged?",
-  "A woman with moderate learning difficulties is charged with theft. She is due to appear for her first hearing at the magistrates’ court. Before the hearing, the woman meets with her solicitor. She expresses confusion about the process and asks whether she should plead guilty or not guilty. The prosecution has disclosed CCTV footage showing a person resembling the woman near the scene but not actua",
   "A street robbery occurred at dusk. A single eye‑witness saw the assailant’s face briefly from across the road for a few seconds under weak street lighting. The eye‑witness had not previously known the suspect. There is no forensic or other supporting evidence. The prosecution case relies on the eye‑witness’s visual identification. The suspect contests being the assailant. Which of the following be",
   "A man is being prosecuted in the Crown Court for assault occasioning actual bodily harm following an incident at his family home. His wife was present during the alleged incident and has told the police she witnessed the events. The prosecution wishes to call the wife as a witness against her husband. The wife does not wish to give evidence, and she confirms she has not been threatened or coerced.",
   "A commercial landlord is faced with several tenants in a shopping precinct which the landlord owns defaulting on rent due to an economic downturn. The landlord has carried out investigations into the background of the tenants and does not want to incur the cost of bringing a debt action against the tenants because they do not have sufficient funds to make it worth pursuing them. However, the landl",
   "The day after executing their will, a testator decides to increase a legacy to their child from £20,000 to £25,000. The testator writes over the existing amount in pen, changing the zero to a five. The original number is still visible under the amended number. The testator initialled and dated the change to the amount and phoned their two witnesses to confirm what they had done. Following the test",
   "A person died in tax year 2023/2024 when the NRB was £325,000 and the residence NRB was £175,000. The person’s spouse died in 2003 leaving their entire estate (cash and investments of £100,000) to the person. The person’s assets, net of liabilities, are valued at death at £2.7 million. The estate included a main residence worth £1 million and a business worth £900,000 that qualified for 100% busin",
   "A solicitor has just completed a conveyancing transaction on behalf of a client. The estate agent who marketed the property and found the buyer has emailed an invoice which is payable by the client to the firm requesting settlement. The estate agent’s bank account details appear on the bottom of the invoice. The client has contacted the solicitor to confirm that the estate agent’s invoice can be p",
-  "A freeholder (‘the Landlord’) granted a ten year headlease to a tenant. After a year, the tenant, with the Landlord’s consent, granted a sublease for a term of five years to a subtenant. Two years later, the tenant surrendered its headlease to the Landlord. Which of the following statements best describes the position of the subtenant?",
   "Three friends own a registered, freehold property together as beneficial tenants in common in equal shares. The property is subject to restrictive covenants. One of the friends has died. The executors of his estate have recently obtained a grant of probate. The property is being sold to a buyer. She will hold the property on trust for herself and her adult son. The contract for the sale has been e",
   "Ten years ago, a brother and sister bought a house to live in together after leaving university. The purchase price of the house was £200,000. The sister contributed £80,000 toward the purchase price and the brother contributed £20,000. The remainder of the purchase price was funded by a joint mortgage. The transfer deed to the brother and sister contained a declaration that they owned the house t",
   "Two years ago, a man agreed to let a barn to his neighbour for six years for a monthly rent. They both signed a written lease incorporating all the agreed terms. Their signatures were not witnessed. The neighbour immediately occupied the barn pursuant to the lease and both the man and the neighbour have subsequently carefully observed its terms. What type of lease is created between the man and th",
-  "A man intends to create a trust to benefit his daughter during her lifetime but ultimately he wants the trust fund to pass to his grandson. The man transfers the trust fund to trustees to hold on trust for his daughter for life remainder to his grandson provided the grandson qualifies as a solicitor in England and Wales. After the trust is created, the daughter and grandson are involved in a car a",
   "A man is the trustee of a fund of £500,000. In breach of trust, he transfers £200,000 of trust money to his girlfriend to enable her to buy a house. The man does this because he wants to impress her. The man’s girlfriend knows that the man is not wealthy enough to be able to afford to transfer £200,000 to her. She knows that he owes several creditors amounts totalling over £200,000. The man had sa",
   "Two women are the only beneficiaries of a trust fund. A man is the sole trustee of the trust fund. The man has a personal current bank account which is overdrawn by £3,000. In breach of trust, the man transfers £15,000 from the trust fund to his current bank account which, after clearing the overdraft, leaves a balance of £12,000 on the current bank account. The man then decides to purchase a hous",
   "A woman places £100,000 cash in trust for her children and grandchildren. The woman appoints two of her friends, who are both teachers, to be the trustees. The trustees have no prior experience in administering trusts and do not receive any remuneration for their time in administering the trust. The trust instrument includes a clause which excludes trustees’ liability for any breach of duty: “hows",
@@ -5624,13 +5766,10 @@
   "A business lease dated 15 July 1989 was granted to a company (‘the Tenant’). It commenced on 24 June 1989 for a term of 50 years. The Tenant is in the process of assigning the residue of the term of the lease to another company (‘the Assignee’). The lease provides that assignment of the lease can only occur with the landlord’s consent (not to be unreasonably delayed). The Tenant has applied to the",
   "Three years ago, a woman bought the freehold of a building which is subject to a lease of the whole building protected by the Landlord and Tenant Act 1954 (Part II) (LTA). The tenant runs a recruitment business from the building. The term of the lease is for 12 years and there are ten months of this term remaining. At the contractual expiry of the lease, the woman intends to reconstruct the buildi",
   "A solicitor is acting for a man in the purchase of a woman’s house. Contracts have not yet been exchanged and the solicitor is about to make searches and enquiries. The man has heard that the woman recently cut down a tree in her garden, which was over 100 years old. The man saw a tree stump in the garden when he inspected the property. The man has also heard that the woman argued repeatedly with ",
-  "A lease of a flat was granted in 1985 for 125 years. Its current tenant has recently died. A solicitor is acting for the personal representatives who are selling the lease of the flat with limited title guarantee. The flat is in a poor state of repair due to the current tenant’s failure to comply with the repair covenant in the lease. The personal representatives are keen to emphasise that the fla",
   "By his will, a testator appointed his spouse, his friend and his adult son to be his executors. The testator and his wife divorced after the will was executed. The testator has now died. The son predeceased the testator and a grant of probate to the son’s estate was obtained by his nephew. The testator left all of his estate to his niece who is 20 years of age. Who has the best right to apply for ",
   "A man died on 4 May 2025. He left his entire estate to his nephew. He was a bachelor and did not make any lifetime gifts. His estate comprised a house free of mortgage worth £175,000 which he had lived in for over 20 years and bank and building society accounts with balances totalling £550,000. He also owned a house worth £170,000 free of mortgage which he inherited from his aunt and which has bee",
   "A woman died six months ago leaving an estate of £60,000 to be divided equally between her three children at the age of 21. Her son is 24 and her two daughters are 19 and 14. Her son is about to receive his share of the estate. The trustees have received a request to advance capital to help set up the elder daughter’s new catering business. The woman’s will does not extend the trustees’ powers of ",
-  "A man separated from his wife several years ago. They remained friends and did not divorce. The man began to cohabit with his partner three years ago. Six weeks ago, the man, his wife and their daughter (aged 21) were in a car crash whilst on their way to attend the daughter’s graduation ceremony. The man was killed instantly. The wife and daughter died the following day. The cohabitee is still al",
   "A man died in December 2025. He made three lifetime gifts only, which were all to his son, to help with the cost of repairs to the son’s house. The gifts were as follows: May 2019 £3,000 July 2020 £4,000 August 2022 £7,000 What is the man’s cumulative total for Inheritance Tax purposes at the date of his death?",
-  "A man died in June 2024. In December 2024 his personal representatives (PRs) sold a holding of quoted shares. The gain for Capital Gains Tax (CGT) purposes on this sale was £2,300. The PRs did not make any other disposals for CGT purposes in the 2024/25 tax year. The PRs sold a further holding of quoted shares (‘the Second Sale’) in November 2025. The man had purchased these shares for £35,000. At",
   "A firm of solicitors is acting on behalf of a client who is selling his property and purchasing a new property. On exchange of contracts for the sale, the firm receives a deposit of £25,000 which is to be held as stakeholder. Which pair of double entries best shows how the receipt of the deposit should be recorded in the firm’s accounting records?",
   "A firm of solicitors is acting on behalf of the purchaser of a property. The firm is holding £1,500 for the client on account of costs in its general client bank account. The firm receives an invoice of £400 plus £80 VAT in respect of a surveyor’s fee which is addressed to the firm. The client asks the firm to pay the invoice. Which of the following best explains how the firm should pay the invoic",
   "An individual is UK‑resident in England. For 2026/27: personal allowance £12,570; basic rate band to £50,270 total income; higher rate to £125,140; dividend allowance £500; dividend tax rates 10.75% (basic rate band) and 35.75% (higher rate band); PSA £1,000/£500/£0 (basic/higher/additional). Employment income is £60,000. Bank interest is £800. Dividends are £1,200. No other reliefs apply. For 202",
