@@ -774,6 +774,69 @@
     }
    ],
    "captured": "2026-12-24"
+  },
+  "f02a9037-a917-44fe-a813-e0bfa7267ea1": {
+   "title": "Criminal law & practice · draw 4",
+   "score": "80% 20/25",
+   "by_subject": {
+    "CRIMINAL LAW AND PRACTICE": [
+     25,
+     5
+    ]
+   },
+   "mistakes": [
+    {
+     "q": 25,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "stem": "Mr Hughes was arrested on suspicion of burglary and interviewed at the police station with a duty solicitor present. He provided a prepared statement and gave no reply to further questions. After 18 hours in custody, he was charged and released on police bail to attend the magistrates' court the next morning. At court, his solicitor received only a summary of the evidence and the charge sheet. The prosecution confirmed that a CCTV recording and several witness statements would be served at a later date. Mr Hughes has not seen these materials. Upon arrival in court, the magistrates asked Mr Hughes to indicate his plea. What is the best advice the solicitor should give Mr Hughes about entering a plea at this stage?",
+     "picked": "Suggest Mr Hughes delay entering any plea pending completion of prosecution disclosure, but warn this may affect credit for a guilty plea",
+     "correct": "Explain the option to plead not guilty now with the possibility to change plea later after disclosure",
+     "why": "This is the best option. It explains a permissible course, subject to Mr Hughes's instructions and assessment of whether sufficient information exists to advise on factual and legal guilt. Full disclosure is not a prerequisite to a guilty plea, and changing plea later may reduce sentencing credit.",
+     "picked_feedback": "No. The advice wrongly treats completion of prosecution disclosure as the basis for postponing plea decisions. Giving no plea indication leads to allocation under Criminal Procedure Rules 9.10, rather than securing postponement until disclosure is complete."
+    },
+    {
+     "q": 13,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "stem": "A 28-year-old was arrested on suspicion of burglary at 22:15 and taken to a police station. He was cautioned in the standard form before interview. He declined legal advice after being told of the right to consult a solicitor. The interview began at 00:40, was recorded, and lasted 35 minutes. Throughout, he answered “no comment” to all questions about his movements and clothing. Two months later, he pleaded not guilty in the Crown Court. In his defence case statement he asserted that he was at his sister’s home at the time and wearing different clothes. No mention of this alibi or clothing was made in the interview record. Which of the following best states whether an adverse inference may be drawn from the interview under s.34 CJPOA 1994?",
+     "picked": "An adverse inference may be drawn because, after a proper caution and opportunity, he failed to mention at interview facts later relied upon in his defence.",
+     "correct": "An adverse inference may be drawn because he failed to mention a fact later relied on, but it cannot be the sole or main basis for conviction.",
+     "why": "This is the best option. He was cautioned, had an opportunity to mention the alibi and clothing, and later relied on them. Section 38(3) limits the use of any inference so it cannot be the sole or main basis for conviction.",
+     "picked_feedback": "No. While the gateway conditions for drawing an adverse inference are met, this option omits the crucial legal limit under s.38(3) that an inference cannot be the sole or main basis for conviction."
+    },
+    {
+     "q": 21,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "stem": "A defendant is charged with theft from a shop. Identification is partly disputed. During cross‑examination at a case management hearing, defence counsel indicated an intention to suggest that the store detective is dishonest and has fabricated the allegation. The defendant intends to give evidence denying theft. The prosecution applies to adduce the defendant’s two previous convictions for theft: one from 18 months ago and one from four years ago. The defence opposes the application. No application has been made regarding any convictions of the store detective. The court listed the application to be determined prior to trial. Which of the following statements best states whether the prosecution can adduce the previous convictions?",
+     "picked": "A ruling under gateway (g) should await the defendant’s live evidence, because counsel’s proposed cross-examination does not engage that gateway.",
+     "correct": "The prosecution may adduce the convictions under s.101(1)(g) because the defence proposes an attack on the witness’s character, subject to the court’s duty under s.101(3).",
+     "why": "This is the best option, understood as permitting a conditional pre‑trial ruling. The proposed allegation would amount to an attack within s.106 CJA 2003 if pursued in cross‑examination, and admission would remain subject to the mandatory fairness test in s.101(3) on the defendant’s application.",
+     "picked_feedback": "No. The defendant’s live evidence is not required. Although a proposed attack does not itself engage gateway (g), counsel’s qualifying cross-examination can constitute an attack under s.106 CJA 2003, and the court may make a pre-trial ruling conditional upon that attack being pursued."
+    },
+    {
+     "q": 17,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "stem": "A Crown Court sitting in Wales lists a two-day trial. A defendant indicates that he will give evidence in Welsh, and a defence witness speaks only Welsh. The court’s listing office has booked simultaneous interpretation for the hearing. Two days before the trial, the defence served notice that Welsh will be used and asked for a Welsh‑speaking judge and a bilingual jury. The prosecution has served an indictment in English only. The defence proposes to file a skeleton argument written wholly in Welsh and asks whether any translation is required. No juror vetting has been undertaken in relation to language, and the parties have not been told whether prospective jurors speak Welsh. Which of the following best describes the legal position on language and documents for this trial?",
+     "picked": "The court will accept the English indictment, allow Welsh document filing; a bilingual jury cannot be required, and interpreter provision is a court responsibility.",
+     "correct": "The court will provide interpretation for Welsh speakers and accept documents filed in Welsh; there is no right to a bilingual jury or Welsh‑speaking judge, although prior notice may be required.",
+     "why": "This is the best option. The court arranges interpretation and accepts Welsh documents; there is no entitlement to a bilingual jury or Welsh‑speaking judge, and parties must give notice so arrangements can be made (Welsh Language Act 1993; CPD 14.1.1, 14.1.5, 14.1.8).",
+     "picked_feedback": "No. Although accurate on the indictment, Welsh filings, interpreter provision, and the jury point, it omits the absence of any right to a Welsh‑speaking judge and the requirement for prior notice, making it less complete."
+    },
+    {
+     "q": 11,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "stem": "A 16‑year‑old pleads guilty in the Youth Court to two shop thefts from the same retailer, committed about twenty minutes apart on the same afternoon. Both offences are imprisonable. The youth has no previous convictions or bind‑overs. The offences are treated as connected and are dealt with together. The court is considering making referral orders on both counts. The youth offending team confirms a local panel is available. No other disposals have been proposed. What is the maximum total compliance period the court can specify across the associated referral orders?",
+     "picked": "The maximum total compliance period is 18 months for two connected offences.",
+     "correct": "The maximum total compliance period is 12 months for the associated orders.",
+     "why": "This is the best option. Under the Sentencing Act 2020, a referral order’s compliance period must not exceed 12 months, and for associated orders made on the same occasion the total compliance period is capped at 12 months (s.86(1)(b), s.88(4)). The youth’s two connected offences dealt with together are associated orders, so the maximum total is 12 months.",
+     "picked_feedback": "No. There is no statutory basis for 18 months. The Sentencing Act 2020 caps the compliance period of referral orders at 12 months, and associated orders made together cannot exceed a total of 12 months (s.86(1)(b), s.88(4))."
+    }
+   ],
+   "captured": "2026-12-26"
   }
  }
 }
