@@ -837,6 +837,49 @@
     }
    ],
    "captured": "2026-12-26"
+  },
+  "4a8370f9-1e8f-45a5-acba-204e6459e78d": {
+   "title": "WEAK 1 · Crim Liability · homicide, OAPs, defences · draw 4",
+   "score": "85% 17/20",
+   "by_subject": {
+    "CRIMINAL LIABILITY": [
+     20,
+     3
+    ]
+   },
+   "mistakes": [
+    {
+     "q": 1,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A woman purchased heroin and brought it to a flat where her younger half-sister was staying. Knowing her sister had previously overdosed, she told her to inject only a small amount. She watched as her sister self-injected. Shortly afterwards, the sister appeared drowsy, shallow-breathing and pale. The woman placed her on a sofa and left the room to smoke. Messages on the woman’s phone from earlier that day referenced a “strong batch” and her concern about it. Over the next hour she checked twice, noticed the sister was barely responsive, but did not call emergency services because she feared police involvement. She left the flat for the night. The sister was found dead the next morning. A pathologist recorded death from heroin toxicity. Which of the following statements best describes the woman’s liability for gross negligence manslaughter?",
+     "picked": "She is not liable for gross negligence manslaughter because the victim's voluntary injection breaks the chain of causation.",
+     "correct": "She is liable for gross negligence manslaughter because she created a dangerous situation and omitted to seek help.",
+     "why": "This is the best option. By creating a dangerous situation, she owed a duty to take reasonable steps. Ignoring clear signs of overdose and failing to summon help breached that duty. Conviction also requires proof of grossness and that the omission caused or significantly contributed to death.",
+     "picked_feedback": "No. The sister’s act does not sever causation where the woman’s duty to act arose from creating the danger and her omission contributed to the fatal outcome."
+    },
+    {
+     "q": 14,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A person sold a wrap of heroin to an adult who was sober and coherent. The buyer took the drugs to a flat where the seller and two others were present. The buyer prepared the drug and self‑injected. Within minutes the buyer became drowsy, breathing slowed and lips turned blue. The seller recognised these as overdose signs and said not to call an ambulance because police would arrive. The group stayed in the room for approximately thirty minutes, during which the buyer was intermittently unresponsive. The seller then left the flat. The others did not call emergency services until the next morning. The buyer was found dead at the scene. A post‑mortem recorded heroin toxicity as the cause of death. No one administered the injection to the buyer and no further drugs were given after the initial injection. Which of the following best explains the seller’s potential liability for homicide?",
+     "picked": "On these facts, no homicide liability can arise because an adult’s voluntary self‑injection always breaks causation for any offence.",
+     "correct": "On these facts, unlawful act manslaughter fails because voluntary self-injection breaks causation, but gross negligence manslaughter may arise from creating life-threatening state and discouraging help.",
+     "why": "This is the best option. It correctly excludes unlawful act manslaughter under Kennedy and recognises potential gross negligence manslaughter via a duty arising from creating a dangerous situation and discouraging help (Evans; Adomako; Broughton).",
+     "picked_feedback": "No. Voluntary self‑injection breaks causation for unlawful act manslaughter (R v Kennedy (No 2) [2007] UKHL 38), but liability for gross negligence manslaughter may arise from a later omission (R v Evans)."
+    },
+    {
+     "q": 19,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A man in a cohabiting relationship attended a work event with his partner. Late in the evening he saw the partner kissing a colleague. He left the venue for ten minutes, sent a message to a friend saying \"I'll teach her a lesson tonight\", and returned home ahead of the partner. About thirty minutes later, the partner arrived. An argument followed in the kitchen. The partner said she had been unfaithful and mocked him. She swept a glass off the counter, picked up a heavy bottle, and moved towards him from two metres away. He walked to the drawer, took a chef’s knife, stepped back into the doorway and stabbed her once in the chest. He had consumed two beers earlier that evening. He immediately called emergency services. There is no evidence of any prior physical violence between them. CCTV shows the ten‑minute absence from the venue and the later return home. The phone message was sent during the absence. The bottle was not used to strike him. Which statement best describes whether the partial defence of loss of control is available on these facts?",
+     "picked": "The partial defence is available because he reasonably feared serious violence when the partner advanced with a bottle; suddenness is no longer required and sexual infidelity is irrelevant.",
+     "correct": "The partial defence is not available because the stabbing followed a considered desire for revenge shown by the message and interval; sexual infidelity cannot found the trigger.",
+     "why": "This is the best option. The message and time gap indicate a considered desire for revenge, which bars the defence. Sexual infidelity cannot be a standalone qualifying trigger, though it may provide context.",
+     "picked_feedback": "No. Fear can be a qualifying trigger and suddenness is not required, but acting from a considered desire for revenge excludes the defence on these facts."
+    }
+   ],
+   "captured": "2026-12-28"
   }
  }
 }
