@@ -5529,6 +5529,83 @@
    ],
    "trap": "You gave the general test. With alcohol in the facts, the right option must deal with the alcohol.",
    "nuance": "Alcohol DEPENDENCE can itself be a recognised medical condition."
+  },
+  {
+   "id": "TRUS-x-resulting-or-constructive",
+   "deck": "TRUS",
+   "front": "She paid towards a property in his name. Resulting trust or constructive trust?",
+   "rule": "Ask what the property is FOR, not whether the parties are related. HOME they share: common intention constructive trust (Stack v Dowden; Jones v Kernott). INVESTMENT: presumed resulting trust, even between relatives (Laskar v Laskar: mother and daughter, property let out). Paid part of the price, no home, no gift, no agreement on shares: resulting trust, in proportion to the payment.",
+   "why": "",
+   "members": [
+    "A buyer paid £100,000 to a man as the purchase price for a house. The property was registered solely in the man's name. There was no declaration of trust or written documentation specifying beneficial ownership. The buyer and the man are not related, and there is no evidence that the buyer intended to gift the money. The buyer continued to pay for maintenance and insurance premiums. The man paid t"
+   ],
+   "rule_lines": [
+    "Ask what the property is FOR, not whether the parties are related.",
+    "HOME they share: common intention constructive trust (Stack v Dowden; Jones v Kernott).",
+    "INVESTMENT: presumed resulting trust, even between relatives (Laskar v Laskar: mother and daughter, property let out).",
+    "Paid part of the price, no home, no gift, no agreement on shares: resulting trust, in proportion to the payment."
+   ],
+   "trap": "You chose unjust enrichment. Money paid towards the price of land points to a trust first.",
+   "example": "Two siblings buy a flat to let, in one name. Related, but an investment: resulting trust.",
+   "nuance": "The resulting trust is only a presumption. Evidence of a gift, a loan or an agreed split displaces it."
+  },
+  {
+   "id": "TRUS-x-investment-shares",
+   "deck": "TRUS",
+   "front": "Investment property, resulting trust: how do you work out the shares?",
+   "rule": "Fix the shares at COMPLETION: who funded the price that day? MORTGAGE: it counts for whoever is LIABLE to the lender. Sole borrower: 100% of the loan. Joint borrowers: half each (Curley v Parkes; Laskar v Laskar). A parent's gift to a buyer counts as that buyer's money. LATER rent, repayments and improvements do not move the shares. They go to equitable accounting.",
+   "why": "",
+   "members": [
+    "Two siblings purchased a buy‑to‑let property as an investment. Legal title was registered in the name of one sibling. The price was £300,000, funded by a £60,000 cash deposit and a £240,000 mortgage. The cash deposit was £40,000 from the legal owner and £20,000 from the other sibling. The mortgage was taken in both their names, and both became jointly and severally liable. They immediately let the",
+    "Person A and Person B agreed to buy a leasehold flat as a rental investment. Title was registered in Person B’s sole name for mortgage purposes. The price was £400,000. On completion, Person A paid £200,000 from personal savings to the seller’s solicitor. Person B’s parent transferred £80,000 to Person B a week before completion, saying it was \"to help you get started\". The lender advanced £120,00"
+   ],
+   "rule_lines": [
+    "Fix the shares at COMPLETION: who funded the price that day?",
+    "MORTGAGE: it counts for whoever is LIABLE to the lender. Sole borrower: 100% of the loan. Joint borrowers: half each (Curley v Parkes; Laskar v Laskar).",
+    "A parent's gift to a buyer counts as that buyer's money.",
+    "LATER rent, repayments and improvements do not move the shares. They go to equitable accounting."
+   ],
+   "trap": "You left the mortgage out twice. Rent paying the loan does not change who borrowed it.",
+   "example": "Price £400,000. A pays £200,000. B has an £80,000 gift and a £120,000 mortgage in B's name only. Shares: 50/50.",
+   "nuance": "The rent belongs to both owners, so A may claim credit for A's share of it. That is a money claim, not a bigger share."
+  },
+  {
+   "id": "TRUS-x-exclusively-charitable",
+   "deck": "TRUS",
+   "front": "The gift mixes charitable and non-charitable purposes. Does it survive?",
+   "rule": "EXCLUSIVELY charitable, or it fails as a charity. Test the WORDING, not what the trustees do with the money. FATAL: 'charitable OR benevolent', 'charitable or otherwise' (Chichester Diocesan Fund v Simpson); a separate aim of changing the law, which is political. SEVERABLE only if the fund must be DIVIDED between the purposes: the charitable part is saved (Salusbury v Denton). If the trustees could spend it ALL on the non-charitable purpose, no severance. INCIDENTAL: campaigning that only furthers a charitable purpose is allowed. Fails: resulting trust. NO cy-pres, which needs an exclusively charitable gift.",
+   "why": "",
+   "members": [
+    "A testator’s 2022 will leaves the residue on trust with a clause permitting the trustees to apply “the whole or any part” either (i) to the advancement of education of children in a specified town or (ii) to “such community projects (charitable or otherwise) as the trustees think fit.” The clause gives the trustees full discretion over how to apportion between the two limbs. The trustees have not ",
+    "A person executed a deed declaring a trust of £500,000 over an investment portfolio. The stated purposes were: (1) to advance amateur boxing within a specified town by funding coaching and facility hire for residents aged 12 and over; (2) to relieve poverty among retired boxers across England and Wales by meeting rent arrears and essential household bills; and (3) to campaign for changes to local ",
+    "An unincorporated community group organised an online fundraising appeal describing two aims: providing grants to local homeless shelters and campaigning for changes to housing legislation at national and local levels. The appeal page stated that donations would be used \"for charitable relief of homelessness and for advocacy to change housing legislation\". Donors did not indicate any allocation be"
+   ],
+   "rule_lines": [
+    "EXCLUSIVELY charitable, or it fails as a charity. Test the WORDING, not what the trustees do with the money.",
+    "FATAL: 'charitable OR benevolent', 'charitable or otherwise' (Chichester Diocesan Fund v Simpson); a separate aim of changing the law, which is political.",
+    "SEVERABLE only if the fund must be DIVIDED between the purposes: the charitable part is saved (Salusbury v Denton). If the trustees could spend it ALL on the non-charitable purpose, no severance.",
+    "INCIDENTAL: campaigning that only furthers a charitable purpose is allowed.",
+    "Fails: resulting trust. NO cy-pres, which needs an exclusively charitable gift."
+   ],
+   "trap": "Three misses in one paper. Good conduct by the trustees does not cure the wording. Check every clause, including what happens to the surplus. Cy-pres does not rescue a mixed gift.",
+   "example": "'The whole or any part' for education, or for community projects 'charitable or otherwise'. Fails, and cannot be severed."
+  },
+  {
+   "id": "TRUS-x-pet-trust",
+   "deck": "TRUS",
+   "front": "Money left for the care of the testator's dog: valid, and who gets what is left?",
+   "rule": "VALID as an exception to the beneficiary principle: a specific animal (Pettingall v Pettingall). Not charitable. Maximum 21 YEARS, with a trustee WILLING to carry it out. Nobody can enforce it. Left over: resulting trust back to the estate, so to the residuary beneficiary.",
+   "why": "",
+   "members": [
+    "A will leaves £30,000 “to be applied for the care and maintenance of my dog” and appoints a friend as caretaker of the animal. The will identifies the dog by name and microchip number. The residue of the estate passes to a nephew. No charitable gift is included for animal welfare generally. The clause does not name any human beneficiary to receive the £30,000 outright. The period stated in the cla"
+   ],
+   "rule_lines": [
+    "VALID as an exception to the beneficiary principle: a specific animal (Pettingall v Pettingall). Not charitable.",
+    "Maximum 21 YEARS, with a trustee WILLING to carry it out. Nobody can enforce it.",
+    "Left over: resulting trust back to the estate, so to the residuary beneficiary."
+   ],
+   "trap": "'To be applied for' ties the money to the dog. The caretaker does not own it.",
+   "example": "£30,000 'to be applied for the care of my dog' for 15 years, a friend as caretaker."
   }
  ],
  "reviewed": [

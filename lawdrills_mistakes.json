@@ -880,6 +880,89 @@
     }
    ],
    "captured": "2026-12-28"
+  },
+  "b547ff84-676b-492a-b34e-31fdb8f9d899": {
+   "title": "WEAK 16 · Trusts · purpose, resulting, family home",
+   "score": "65% 13/20",
+   "by_subject": {
+    "TRUSTS LAW": [
+     20,
+     7
+    ]
+   },
+   "mistakes": [
+    {
+     "q": 7,
+     "status": "wrong",
+     "subject": "TRUSTS LAW",
+     "stem": "Two siblings purchased a buy‑to‑let property as an investment. Legal title was registered in the name of one sibling. The price was £300,000, funded by a £60,000 cash deposit and a £240,000 mortgage. The cash deposit was £40,000 from the legal owner and £20,000 from the other sibling. The mortgage was taken in both their names, and both became jointly and severally liable. They immediately let the property and used the rent to service the mortgage. Eighteen months later, the non‑owner sibling paid £15,000 for a new kitchen from personal savings. There was no express declaration of trust and no discussion about shares. Which of the following best describes the beneficial interests and the treatment of the later £15,000 expenditure?",
+     "picked": "The beneficial interests follow only cash deposits (two‑thirds and one‑third). The £15,000 later expenditure increases the payer’s beneficial share accordingly.",
+     "correct": "The beneficial interests are held on a resulting trust in shares of 8/15 to the legal owner and 7/15 to the other, with any credit for the £15,000 determined on equitable accounting.",
+     "why": "This is the best option. For an investment property in one name, shares follow purchase money (including equal assumed mortgage liability), producing 8/15 and 7/15, and any allowance for the later £15,000 improvement is determined through equitable accounting without changing these percentages.",
+     "picked_feedback": "No. A resulting trust includes the mortgage funds as part of the purchase price, not just the cash deposit, and later improvements do not increase the beneficial percentage. They are addressed by equitable accounting."
+    },
+    {
+     "q": 8,
+     "status": "wrong",
+     "subject": "TRUSTS LAW",
+     "stem": "A testator’s 2022 will leaves the residue on trust with a clause permitting the trustees to apply “the whole or any part” either (i) to the advancement of education of children in a specified town or (ii) to “such community projects (charitable or otherwise) as the trustees think fit.” The clause gives the trustees full discretion over how to apportion between the two limbs. The trustees have not distributed any funds. Which of the following statements best describes the legal position regarding validity and the availability of a cy‑près scheme?",
+     "picked": "On these facts, the trust is valid provided the trustees in practice confine spending to charitable projects, since the charitable limb is stated expressly and can guide their discretion.",
+     "correct": "On these facts, the trust fails for want of exclusivity and a cy‑près scheme is unavailable because the trustees may apply the whole fund to non‑charitable community projects.",
+     "why": "This is the best option. The express permission to fund community projects “charitable or otherwise” allows the trustees to devote the entire residue to non‑charitable purposes, defeating exclusivity. Cy‑près cannot convert this mixed gift into an exclusively charitable one (Chichester Diocesan Fund v Simpson; Charities Act 2011, s.62).",
+     "picked_feedback": "No. Validity turns on the terms at the outset, not on how trustees later choose to act. Because the trustees may apply the whole to non‑charitable projects, the trust lacks the exclusivity required for a charitable trust."
+    },
+    {
+     "q": 9,
+     "status": "wrong",
+     "subject": "TRUSTS LAW",
+     "stem": "Person A and Person B agreed to buy a leasehold flat as a rental investment. Title was registered in Person B’s sole name for mortgage purposes. The price was £400,000. On completion, Person A paid £200,000 from personal savings to the seller’s solicitor. Person B’s parent transferred £80,000 to Person B a week before completion, saying it was \"to help you get started\". The lender advanced £120,000 under a mortgage for which only Person B is liable. No express declaration of trust was made. After completion, Person A paid £20,000 for non‑structural refurbishment. The rent was collected by an agent and used to service the mortgage. Person A made no mortgage payments. Which of the following statements best describes the beneficial interests in the flat?",
+     "picked": "The beneficial interests are A 62.5% and B 37.5%, because the mortgage advance is not counted as B’s contribution when fixing purchase‑money shares.",
+     "correct": "The beneficial interests are A 50% and B 50%, fixed by purchase-money contributions at completion, reflecting an advancement to B and counting the mortgage as B’s contribution.",
+     "why": "This is the best option. For an investment purchase, shares follow acquisition contributions (Laskar v Laskar). B is credited with the £80,000 parental gift (presumption of advancement) and the £120,000 mortgage for which B alone is liable, matching A’s £200,000; hence a 50/50 split.",
+     "picked_feedback": "No. Mortgage funds used to complete are attributed to the borrower as a purchase contribution; excluding them is wrong. B’s sole liability means the £120,000 counts for B, defeating the suggested 62.5/37.5 split (Curley v Parkes; Laskar v Laskar)."
+    },
+    {
+     "q": 13,
+     "status": "wrong",
+     "subject": "TRUSTS LAW",
+     "stem": "A buyer paid £100,000 to a man as the purchase price for a house. The property was registered solely in the man's name. There was no declaration of trust or written documentation specifying beneficial ownership. The buyer and the man are not related, and there is no evidence that the buyer intended to gift the money. The buyer continued to pay for maintenance and insurance premiums. The man paid the mortgage from his own account. After three years, their relationship deteriorated. Which of the following statements best describes the buyer's potential equitable interest in the property?",
+     "picked": "The buyer may have a claim in unjust enrichment against the man",
+     "correct": "The buyer has a resulting trust share proportionate to their purchase-money contribution",
+     "why": "Where a person provides purchase money but title is taken in another’s name, and there is no evidence of a gift or presumption of advancement, equity presumes a purchase‑money resulting trust. The contributor takes a beneficial share proportionate to that purchase‑money contribution; later payments for upkeep or insurance do not alter that share.",
+     "picked_feedback": "No. While unjust enrichment can sometimes be relevant, disputes over contributions to land are ordinarily resolved by resulting or constructive trust principles rather than by an unjust enrichment claim as the primary remedy."
+    },
+    {
+     "q": 14,
+     "status": "wrong",
+     "subject": "TRUSTS LAW",
+     "stem": "A person executed a deed declaring a trust of £500,000 over an investment portfolio. The stated purposes were: (1) to advance amateur boxing within a specified town by funding coaching and facility hire for residents aged 12 and over; (2) to relieve poverty among retired boxers across England and Wales by meeting rent arrears and essential household bills; and (3) to campaign for changes to local licensing rules to permit later opening hours for boxing gyms. The deed also directed that any surplus remaining after ten years could be applied “for such charitable or benevolent purposes in the county as the trustees think fit.” Two private individuals were appointed as trustees, and the funds were transferred to a segregated bank account in the trust name. Which of the following best states whether the trust is exclusively charitable and the effect of the drafting?",
+     "picked": "The trust is not exclusively charitable as drafted, but removing the campaigning limb would permit registration because the surplus direction takes effect after the first ten years.",
+     "correct": "The trust is not exclusively charitable because campaigning is a distinct political object and the ‘charitable or benevolent’ surplus direction is invalid and cannot be saved.",
+     "why": "This is the best answer. The independent purpose of securing changes to licensing rules is political and non-charitable. The surplus direction also permits non-charitable purposes and is void for uncertainty, and the historical statutory validation provision does not save this deed.",
+     "picked_feedback": "No. Removing the campaigning limb would leave the independently defective surplus direction in place. Postponing its operation for ten years does not restrict “benevolent” purposes to charitable purposes, so removing the political object would not make this deed exclusively charitable."
+    },
+    {
+     "q": 16,
+     "status": "wrong",
+     "subject": "TRUSTS LAW",
+     "stem": "An unincorporated community group organised an online fundraising appeal describing two aims: providing grants to local homeless shelters and campaigning for changes to housing legislation at national and local levels. The appeal page stated that donations would be used \"for charitable relief of homelessness and for advocacy to change housing legislation\". Donors did not indicate any allocation between these aims. The group collected £80,000 into a single account in its name. It made small grants to a registered charity operating a night shelter and paid for campaign materials and social media advertising. Six months later, the group stopped fundraising. After paying outstanding invoices, £50,000 remained in the account. The group has no written constitution beyond the appeal text, is not registered as a charity or CIO, and has no charity trustees. The organisers asked a solicitor to advise how the remaining balance should be dealt with. No donor requested a refund and no individual donor was identified by the group’s records beyond payment platform references. Which of the following best describes the legal position regarding the remaining funds?",
+     "picked": "The remaining funds will pass cy-près to homelessness charities because the grants already made to the night shelter establish a general charitable intention that takes priority over the campaigning aim.",
+     "correct": "The remaining funds will be held on resulting trust for the donors because the appeal mixed charitable and political purposes, so a cy-près scheme is not available.",
+     "why": "This is the best option. Mixed charitable and political purposes defeat an exclusively charitable trust. Without an exclusively charitable intention, cy‑près is unavailable and the balance falls on resulting trust.",
+     "picked_feedback": "No. Spending some donations charitably does not cure the mixed purposes. The independent purpose of changing housing legislation prevents this appeal from being exclusively charitable, although campaigning undertaken to further an exclusively charitable purpose is permissible."
+    },
+    {
+     "q": 17,
+     "status": "wrong",
+     "subject": "TRUSTS LAW",
+     "stem": "A will leaves £30,000 “to be applied for the care and maintenance of my dog” and appoints a friend as caretaker of the animal. The will identifies the dog by name and microchip number. The residue of the estate passes to a nephew. No charitable gift is included for animal welfare generally. The clause does not name any human beneficiary to receive the £30,000 outright. The period stated in the clause is 15 years from the testator’s death. The dog is currently five years old and in good health. The nephew has queried the validity and duration of the arrangement and the destination of any unspent balance. Which of the following statements best describes the legal position of the provision for the dog?",
+     "picked": "Appointment as caretaker gives the friend beneficial ownership of the £30,000, with the reference to maintaining the dog expressing the testator’s wishes rather than imposing a restriction on the use of the money.",
+     "correct": "The provision creates a valid non-charitable purpose trust for the dog’s maintenance within the perpetuity limit, with any unspent balance returning to the estate when the arrangement ends.",
+     "why": "This is the best answer. Maintenance of a specific animal is a recognised anomalous exception to the beneficiary principle. The 15-year term is within the applicable duration limit, and any unspent balance returns to the estate on resulting trust.",
+     "picked_feedback": "No. The direction that the money is “to be applied” for the dog’s care restricts its use to that purpose. Appointing the friend as caretaker does not make the friend an outright beneficial recipient."
+    }
+   ],
+   "captured": "2026-12-28"
   }
  }
 }
