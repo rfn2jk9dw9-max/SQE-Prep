@@ -963,6 +963,147 @@
     }
    ],
    "captured": "2026-12-28"
+  },
+  "13cd824c-082d-421d-8f30-01e01b6ffaa2": {
+   "title": "MINI MOCK FLK1 · 1 of 5",
+   "score": "60% 15/25",
+   "by_subject": {
+    "BUSINESS LAW AND PRACTICE": [
+     4,
+     2
+    ],
+    "DISPUTE RESOLUTION": [
+     3,
+     0
+    ],
+    "CONTRACT LAW": [
+     3,
+     1
+    ],
+    "TORT LAW": [
+     4,
+     3
+    ],
+    "LEGAL SYSTEM OF ENGLAND AND WALES": [
+     3,
+     3
+    ],
+    "CONSTITUTIONAL AND ADMINISTRATIVE LAW AND EU LAW": [
+     3,
+     0
+    ],
+    "LEGAL SERVICES": [
+     2,
+     0
+    ],
+    "ETHICS AND PROFESSIONAL CONDUCT": [
+     3,
+     1
+    ]
+   },
+   "mistakes": [
+    {
+     "q": 4,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "A private company limited by shares has 1,000 issued ordinary shares. Three shareholders hold: one holds 600, another holds 250, a third holds 150. The board proposes a cash issue of 400 new ordinary shares at market price. The articles contain no provisions disapplying or modifying rights of existing holders in relation to cash issues. No special resolution has been passed regarding the proposed allotment. The board has resolved to offer the new shares to existing holders in proportion to their current holdings. The offer document states that any new shares not taken up may, after the offer period, be allotted to an external investor introduced by the board. The holder of 600 shares intends to take as many new shares as are necessary to maintain the same voting percentage. The holder of 250 shares will take half of any entitlement. The holder of 150 shares will not participate. Which of the following best describes the 600‑share holder’s entitlement and resulting position on the proposed cash issue?",
+     "picked": "The shareholder holding 600 shares will be entitled to 240 new shares, but any unaccepted shares must first be re‑offered to existing holders before an allotment can be made to the investor.",
+     "correct": "The shareholder holding 600 shares will be entitled to 240 new shares and, by taking them in full, will retain a 60% holding, with any balance available for allotment to the investor.",
+     "why": "Statutory pre-emption gives the shareholder a pro rata entitlement to 240 shares (600/1,000 × 400). Taking that entitlement gives a holding of 840 out of 1,400 shares, preserving 60% when the issue is fully allotted. After the offer period, unsubscribed shares may be allotted to the investor on terms no more favourable than those offered to existing holders.",
+     "picked_feedback": "No. Once the statutory offer has been made pro rata and the acceptance period ends, the company may allot the balance as stated in the offer terms to the investor."
+    },
+    {
+     "q": 24,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "A company granted a debenture to Bank F on 10 January 2024 charging all present and future book debts and their proceeds. The company paid collections into its general trading account and drew freely on that account. The debenture was registered at Companies House within the 21‑day period. On 15 March 2024 the company granted a further floating charge over all assets to Lender E, which was not registered within 21 days and no extension was obtained. On 15 December 2025 the company entered administration. The administrator collected £300,000 from outstanding trade receivables. VAT arrears were £120,000 and PAYE/NIC arrears were £80,000. No account‑blocking arrangements were in place and no trust over proceeds was operated. Which of the following best describes the order of priority for the £300,000 book‑debt proceeds?",
+     "picked": "The book‑debt proceeds will be applied, after expenses, with the prescribed part carved out first, then HMRC’s secondary preferential claims, then preferential creditors, and finally the bank’s registered floating charge.",
+     "correct": "The book‑debt proceeds will be applied, after expenses, to preferential creditors and then HMRC’s secondary preferential VAT and PAYE, then the prescribed part is set aside, with the balance to the bank’s registered floating charge; the unregistered charge is unsecured.",
+     "why": "This is the best option. Under Spectrum Plus, the book‑debt charge is floating. After administration expenses, primary preferential creditors and then HMRC’s secondary preferential VAT/PAYE/NIC are paid. The prescribed part under IA 1986 s.176A is then set aside, with the balance to the registered floating charge; Lender E’s unregistered charge is void (CA 2006 s.859H).",
+     "picked_feedback": "No. The prescribed part is calculated only after paying preferential debts (including HMRC secondary preferential amounts) from floating charge assets; carving out the prescribed part first misstates IA 1986 s.176A’s definition of net property and the statutory order."
+    },
+    {
+     "q": 9,
+     "status": "wrong",
+     "subject": "CONTRACT LAW",
+     "stem": "A machinery supplier agreed on its written standard terms to sell and install a packaging machine to a small food producer for £40,000. The terms exclude all consequential loss and limit liability for negligence (including installation) to £10,000. The supplier refused to negotiate the limitation and offered no option to contract without it. The buyer had no practicable alternative supplier within the timeframe and could not obtain insurance for the installation risk. The machine’s negligent installation caused £200,000 damage to the buyer’s premises. Which of the following best describes the effectiveness of the limitation clause under the Unfair Contract Terms Act 1977?",
+     "picked": "The limitation clause is effective in a business‑to‑business contract because it was incorporated and clearly drafted.",
+     "correct": "The limitation clause is ineffective for negligence causing property damage because it fails the UCTA reasonableness test on these facts.",
+     "why": "This is the best option. UCTA s.2(2) permits limits for property damage only if reasonable; with non‑negotiable standard terms, no practicable alternative, and no insurance available, the £10,000 cap is unreasonable and ineffective.",
+     "picked_feedback": "No. Under UCTA 1977 s.2(2) and s.11, clear drafting and incorporation do not suffice; a negligence limitation must be reasonable, which these facts strongly negate."
+    },
+    {
+     "q": 3,
+     "status": "wrong",
+     "subject": "TORT LAW",
+     "stem": "An indoor climbing centre hired a specialist contractor to install new ceiling anchor points. Before awarding the job, the centre obtained references, a copy of the contractor’s insurance, and method statements. The contractor is a long‑standing industry member that supplies climbing facilities nationwide. The works were completed two months earlier. A visitor using an auto‑belay lane fell when an anchor eye failed due to a hidden weld defect. Prominent signs at the entrance state: “Climbing is dangerous. Users must check harnesses and clips.” Staff deliver a standard safety briefing at busy times. The centre did not carry out its own technical testing of the installed anchors. Under the Occupiers’ Liability Act 1957, which statement best describes the centre’s liability to the visitor?",
+     "picked": "Under the 1957 Act, the centre is not liable because it entrusted work to a competent contractor and took steps to check competence.",
+     "correct": "Under the 1957 Act, the centre is not liable provided it was reasonable not to supervise the contractor’s specialist welds or re‑test hidden fixings.",
+     "why": "This is the best option. Section 2(4)(b) excuses an occupier where it was reasonable to entrust specialist work and to take only such further steps (if any) as were reasonable; for latent, technical weld defects, not supervising or re‑testing may be reasonable after competent vetting.",
+     "picked_feedback": "No. Reasonable entrustment is only part of s2(4)(b); the occupier must also take such steps (if any) as reasonably required to satisfy that the work was properly done. This option omits that crucial limb."
+    },
+    {
+     "q": 19,
+     "status": "wrong",
+     "subject": "TORT LAW",
+     "stem": "An occupier of a shopping centre engages a specialist glazing contractor to install a new glass balustrade along a first‑floor balcony above a public walkway. The contract requires the contractor to use solid barriers around the workface and to keep the public walkway free of tools and debris. During trading hours, the contractor places only flimsy warning tape at the edge of the workface and leaves a pile of loose screws and a portable drill on the public walkway for over an hour. The occupier has pre‑qualified the contractor, checked industry accreditation and insurance, and scheduled hourly mall‑walk inspections by its staff. Staff pass the area twice during that hour. A visitor trips on the screws and falls. Which of the following best describes whether the occupier can rely on the independent‑contractor defence for the visitor’s injury?",
+     "picked": "On these facts, the occupier can rely on the defence because the balustrade works were specialist, the contractor was reputable, and pre-qualified and accredited.",
+     "correct": "On these facts, the occupier cannot rely on the independent‑contractor defence because the trip hazard was obvious and readily checkable by existing routine inspections.",
+     "why": "This is the best option. The defence under s 2(4)(b) is unavailable where the risk is simple and inspectable on a public walkway. Reliance on a contractor is unreasonable when routine checks should have removed obvious debris left for over an hour.",
+     "picked_feedback": "No. Specialist competence does not excuse failing to address a simple, obvious housekeeping hazard on a public route; reasonable inspections should have detected and removed the screws."
+    },
+    {
+     "q": 10,
+     "status": "wrong",
+     "subject": "TORT LAW",
+     "stem": "A group of householders live adjacent to a nightclub that recently installed a new sound system. Over the past six months, late-night music has resulted in significant sleep disturbance for several residents, including families with children. The club has valid planning permission and operates within local licensing hours. Residents have complained directly to the club management, who installed secondary glazing in one house as a trial, but no further reductions in noise are evident. Monitoring reports from environmental health confirm sound levels regularly exceed recommended nighttime limits, though they have fluctuated depending on weather and crowd size. Residents include a shift worker, a family with school-age children, and a retiree. Some have altered sleeping arrangements to quieter rooms at additional expense. The club asserts that thousands of guests would be affected if it were required to shut down or restrict evening events, and offers to pay for all residents to install similar soundproofing. The disturbance to residents continues despite these measures. Which of the following best describes the likely approach to remedies available for the residents in this nuisance case?",
+     "picked": "Damages are more likely if the nuisance can be adequately compensated and an injunction would be oppressive",
+     "correct": "Court may enjoin but award damages in lieu if the club serves public benefit and losses are compensable",
+     "why": "This is the best option. Following Coventry v Lawrence, courts have discretion in nuisance: they may grant an injunction but can award damages in lieu where the activity provides a public benefit and the residents’ loss is adequately compensable in money.",
+     "picked_feedback": "No. This is partially correct and reflects the principle that damages may be awarded if an injunction would be oppressive, but it does not explicitly address the courts' full discretion or the balance of public interest required in modern law."
+    },
+    {
+     "q": 22,
+     "status": "wrong",
+     "subject": "LEGAL SYSTEM OF ENGLAND AND WALES",
+     "stem": "A solicitor represents a client in separate civil and criminal matters. In the civil matter, the client receives an unfavourable judgment in a County Court after a trial before a circuit judge. In the criminal matter, the client is convicted by magistrates following a contested trial in a magistrates' court. The client wishes to challenge the outcome in both cases. The period for lodging an appeal remains open in each matter. Relevant issues of law were raised during the original hearings. Which of the following statements best describes the courts with jurisdiction to hear the first appeal in each of the client’s cases?",
+     "picked": "The civil appeal is to a higher judge in the County Court or the High Court; the criminal appeal is to the Crown Court",
+     "correct": "The civil appeal will be heard by the High Court; the criminal appeal by the Crown Court",
+     "why": "This is the best option. An appeal from a County Court circuit judge is to the High Court (CPR 52, County Courts Act 1984 s.77) and the first appeal from a conviction after a contested trial in a magistrates' court is to the Crown Court (Magistrates’ Courts Act 1980, s.108). This answer is both factually precise and legally accurate.",
+     "picked_feedback": "No. Although this outlines possible civil appeal routes in general, it is imprecise for these facts. Since the trial was before a circuit judge, only the High Court is correct for the civil appeal. Including alternatives makes this option less accurate than the best answer."
+    },
+    {
+     "q": 1,
+     "status": "wrong",
+     "subject": "LEGAL SYSTEM OF ENGLAND AND WALES",
+     "stem": "An economic development statute enacted by Senedd Cymru is arranged into five Parts. Part 4 is subdivided into three Chapters headed “Chapter 1: Development zones”, “Chapter 2: Investment approvals” and “Chapter 3: Monitoring and reports”. Part 4 contains sections numbered 40 to 58. Each Chapter contains several sections grouped beneath cross‑headings such as “Designation criteria” and “Conditions for approval”. Elsewhere, Part 2 confers powers on a public body and is not subdivided into Chapters. The Schedules include procedural rules and minor amendments. The final Part is headed “General” and contains sections titled “Interpretation”, “Commencement”, and “Short title”. The drafting team is preparing guidance on how to cite provisions located within Chapter 2 of Part 4 and how Chapters fit within the overall structure of the Act. Which statement best describes the structural role of Chapters within Parts in an Act of Senedd Cymru?",
+     "picked": "In an Act of Senedd Cymru, Chapters reset section numbering so that citations are by Chapter number and then by section number within that specific Chapter.",
+     "correct": "In an Act of Senedd Cymru, Chapters organise sections within a Part without resetting section numbering, and sections remain the operative provisions to cite and apply.",
+     "why": "This is the best option. Chapters are organisational subdivisions within a Part. They do not reset section numbering, and sections carry the operative legal effect.",
+     "picked_feedback": "No. Section numbering continues across the Act. Chapters do not reset numbering for citation."
+    },
+    {
+     "q": 8,
+     "status": "wrong",
+     "subject": "LEGAL SYSTEM OF ENGLAND AND WALES",
+     "stem": "A public authority in Wales prepares to implement provisions of a recently enacted Act of Senedd Cymru concerning letting standards. Part 4 sets licensing conditions for short-term lets. Section 45 states that Welsh Ministers may prescribe minimum safety measures \"as set out in Schedule 3\". Schedule 3 lists requirements including carbon monoxide alarms, window restrictors, and maximum occupancy calculations. The Act contains a commencement provision bringing Parts 1–4 into force on the same day. Published Explanatory Notes state that Schedule 3 provides examples only. The long title refers to standards for the letting of dwellings and associated enforcement. The authority asks a solicitor to advise on the legal status of Schedule 3 when drafting compliance notices. Which of the following best describes the legal status of Schedule 3 in the Act?",
+     "picked": "Schedule 3 is non‑binding guidance that may inform interpretation but does not itself create enforceable obligations or define the content of compliance notices.",
+     "correct": "Schedule 3 forms part of the Act and has the same legal force as the sections. It is read with them when setting binding standards.",
+     "why": "This is the best option. Schedules are integral to an Act and have equal force to sections; Schedule 3 must be read with section 45 to determine binding safety standards for compliance notices.",
+     "picked_feedback": "No. A schedule is part of the Act and therefore binding primary legislation; it is not mere guidance. Treating it as non‑binding misstates its legal status and would undermine enforceability of standards incorporated by section 45."
+    },
+    {
+     "q": 23,
+     "status": "wrong",
+     "subject": "ETHICS AND PROFESSIONAL CONDUCT",
+     "stem": "A solicitor in a law firm’s commercial property department is acting for a client in the sale of several retail units. During the transaction, the client provides a document purporting to confirm the rental yields from the units. While preparing for completion, the solicitor reviews previous communications and notices the figures in the client's document are significantly different from amounts listed in earlier property management statements. When questioned, the client insists that only the latest figures should be passed to the buyer’s solicitors and instructs the solicitor not to disclose the earlier statements. The client refuses to explain the discrepancies. The solicitor also observes that the signatures on the financial document appear inconsistent with previous company documents. The matter is due to complete in 48 hours. Which of the following best describes what the solicitor should do regarding the potentially fraudulent document and the client’s instructions?",
+     "picked": "Advise the client of the concerns and warn that continued dishonesty may result in the firm withdrawing from acting",
+     "correct": "Seek urgent internal advice and notify the firm's COLP to determine appropriate internal and regulatory action",
+     "why": "This is the best option. SRA rules require immediate internal escalation of suspected dishonesty or fraud to the firm's Compliance Officer for Legal Practice (COLP) so the firm can determine appropriate regulatory or statutory reporting and risk-management steps.",
+     "picked_feedback": "No. While warning the client about concerns and possible withdrawal is necessary, this alone is insufficient; the solicitor must also escalate the suspicion internally to the COLP under SRA rules."
+    }
+   ],
+   "captured": "2026-12-29"
   }
  }
 }

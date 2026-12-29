@@ -1092,7 +1092,8 @@
     "A person lived with a partner. One evening an argument escalated when the partner said they had been seeing someone else and made insulting remarks. Earlier in the argument, the partner took a kitchen knife, pointed it at the person, and told the person to get out. No injury occurred. The person left the flat, drove around for about three hours, returned, went into the garage, took a hammer and re",
     "A person discovers a partner’s ongoing affair. Later that evening at home, the partner mocks the person about the affair, makes a humiliating remark, and slaps the person during a heated argument. The partner also says, “If you try to leave, I’ll seriously hurt you.” Within an hour, still at home, the person takes a kitchen knife from a drawer and fatally stabs the partner in the living room. Ther",
     "After a domestic argument, a person is punched in the face by a partner who says, “When you come back I’ll smash your face in,” and threatens to upload private images. The person leaves the flat briefly, returns to collect belongings while the partner continues shouting from the kitchen, and, during a renewed confrontation, stabs the partner once with a kitchen knife. A child is asleep in a bedroo",
-    "A person lived with a partner who had previously struck them during arguments. One evening, during a heated exchange, the partner threatened to harm their child and said the person was worthless. The partner also admitted ongoing sexual infidelity and described explicit encounters. The person left the flat, walked to a nearby friend’s home, and stayed for about an hour. They then returned with a k"
+    "A person lived with a partner who had previously struck them during arguments. One evening, during a heated exchange, the partner threatened to harm their child and said the person was worthless. The partner also admitted ongoing sexual infidelity and described explicit encounters. The person left the flat, walked to a nearby friend’s home, and stayed for about an hour. They then returned with a k",
+    "A man in a cohabiting relationship attended a work event with his partner. Late in the evening he saw the partner kissing a colleague. He left the venue for ten minutes, sent a message to a friend saying \"I'll teach her a lesson tonight\", and returned home ahead of the partner. About thirty minutes later, the partner arrived. An argument followed in the kitchen. The partner said she had been unfai"
    ],
    "legacy": {
     "q": "Loss of control: is the partial defence available?",
@@ -5606,6 +5607,24 @@
    ],
    "trap": "'To be applied for' ties the money to the dog. The caretaker does not own it.",
    "example": "£30,000 'to be applied for the care of my dog' for 15 years, a friend as caretaker."
+  },
+  {
+   "id": "CRML-drug-supply-death",
+   "deck": "CRML",
+   "front": "D supplies drugs, V self-injects and dies: which manslaughter, if any?",
+   "rule": "UNLAWFUL ACT manslaughter FAILS: a free, voluntary and informed self-injection breaks the chain (Kennedy). GROSS NEGLIGENCE manslaughter MAY succeed: D who CREATED or contributed to a life-threatening state, and knows or ought to know it, owes a DUTY to take reasonable steps such as calling for help (Evans). The breach must be GROSS (Adomako) and the failure must have caused or significantly contributed to the death (Broughton).",
+   "why": "The self-injection breaks causation for the supply only. The liability comes from the later failure to get help once the overdose signs are clear.",
+   "members": [
+    "A woman purchased heroin and brought it to a flat where her younger half-sister was staying. Knowing her sister had previously overdosed, she told her to inject only a small amount. She watched as her sister self-injected. Shortly afterwards, the sister appeared drowsy, shallow-breathing and pale. The woman placed her on a sofa and left the room to smoke. Messages on the woman’s phone from earlier",
+    "A person sold a wrap of heroin to an adult who was sober and coherent. The buyer took the drugs to a flat where the seller and two others were present. The buyer prepared the drug and self‑injected. Within minutes the buyer became drowsy, breathing slowed and lips turned blue. The seller recognised these as overdose signs and said not to call an ambulance because police would arrive. The group sta"
+   ],
+   "rule_lines": [
+    "UNLAWFUL ACT manslaughter FAILS: a free, voluntary and informed self-injection breaks the chain (Kennedy).",
+    "GROSS NEGLIGENCE manslaughter MAY succeed: D who CREATED or contributed to a life-threatening state, and knows or ought to know it, owes a DUTY to take reasonable steps such as calling for help (Evans).",
+    "The breach must be GROSS (Adomako) and the failure must have caused or significantly contributed to the death (Broughton)."
+   ],
+   "trap": "The self-injection breaks causation for the supply only. The liability comes from the later failure to get help once the overdose signs are clear.",
+   "example": "D buys heroin for her sister, sees the signs of an overdose and does not call an ambulance."
   }
  ],
  "reviewed": [
