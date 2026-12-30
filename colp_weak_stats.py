@@ -20,7 +20,9 @@ Sources, in order of preference:
   * colp_grades.json — every graded attempt per chapter test, exported from
     the Canvas grades page (covers the 10/10 attempts that were never saved
     as PDFs). Used for every chapter it covers.
-  * chapter-test PDFs — only for chapters Canvas has no record of.
+  * chapter-test PDFs — for chapters Canvas has no record of, and for every
+    attempt saved after the Canvas export date (30 Dec 2026: the export stops
+    at 17 Sep 2026, so later retakes were being ignored).
   * Progress Taster / Test PDFs — Canvas only has their totals, so the
     per-chapter split always comes from the PDF.
 
@@ -80,10 +82,20 @@ def load_canvas_grades(grades_file: Path, valid: set) -> Dict[str, List[list]]:
     return out
 
 
+def canvas_export_date(grades_file: Path) -> str:
+    """Day the Canvas grades were exported ('' if unknown)."""
+    p = Path(grades_file)
+    if not p.exists():
+        return ""
+    return str(json.loads(p.read_text(encoding="utf-8")).get("exported_at") or "")[:10]
+
+
 def build_events(cache_file: Path, tests_dir: Path, valid: set,
                  grades_file: Optional[Path] = None) -> List[list]:
     cache = json.loads(Path(cache_file).read_text(encoding="utf-8"))
-    canvas = load_canvas_grades(grades_file or Path(cache_file).with_name("colp_grades.json"), valid)
+    grades_file = grades_file or Path(cache_file).with_name("colp_grades.json")
+    canvas = load_canvas_grades(grades_file, valid)
+    exported = canvas_export_date(grades_file)
 
     # Canvas mixed papers (Progress Tasters / Tests): wrong answers come from
     # the Canvas loader, keyed by paper and the chapter in the feedback.
@@ -118,15 +130,17 @@ def build_events(cache_file: Path, tests_dir: Path, valid: set,
             continue
 
         code = code_from_filename(fname, valid)
-        if not code or code in canvas:      # Canvas has every attempt already
+        if not code:
             continue
+        if code in canvas and (not exported or date <= exported):
+            continue            # Canvas has every attempt up to its export date
         wrong = [q for q in qs if q.get("user_wrong_index") is not None]
         # The same attempt is often saved twice under two filenames. Same
         # questions AND same wrong answers = one attempt; keep the later date.
         key = (code,
                frozenset(_stem(q.get("question_text")) for q in qs),
                frozenset((_stem(q.get("question_text")), q.get("user_wrong_index")) for q in wrong))
-        row = [code, date, len(qs), len(wrong), 0]
+        row = [code, date, len(qs), len(wrong), 1 if code in canvas else 0]
         if key not in attempts or attempts[key][1] < date:
             attempts[key] = row
 
@@ -135,7 +149,7 @@ def build_events(cache_file: Path, tests_dir: Path, valid: set,
     rows = sorted(attempts.values(), key=lambda r: (r[1], r[0]))
     for r in rows:
         if r[0] in canvas:
-            continue
+            continue            # flagged when the row was made
         if r[0] in seen:
             r[4] = 1
         seen.add(r[0])
