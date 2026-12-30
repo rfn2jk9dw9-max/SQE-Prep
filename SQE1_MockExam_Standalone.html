@@ -1490,6 +1490,18 @@ document.querySelectorAll('input[name="paper"], input[name="duration"], input[na
   .forEach(el => el.addEventListener('change', buildBankSummary));
 buildBankSummary();
 
+// Links from the revision schedule: #gen=FLK2-60 preselects a Generated sitting.
+function applyGenLink() {
+  const g = location.hash.match(/^#gen=(FLK[12])-(30|60|90|153)$/);
+  if (!g) return;
+  [['paper', g[1]], ['qsource', 'gen'], ['duration', g[2]]].forEach(([n, v]) => {
+    document.querySelector(`input[name="${n}"][value="${v}"]`).checked = true;
+  });
+  buildBankSummary();
+}
+document.addEventListener('DOMContentLoaded', applyGenLink);
+window.addEventListener('hashchange', applyGenLink);
+
 document.getElementById('btn-start').addEventListener('click', () => {
   const paper    = document.querySelector('input[name="paper"]:checked').value;
   const durStr   = document.querySelector('input[name="duration"]:checked').value;

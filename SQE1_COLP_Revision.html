@@ -86,7 +86,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-seri
 
 <div class="header">
   <h1>COLP Revision <em>Programme</em></h1>
-  <p>New chapters done by 27 Dec · one revisit, flashcards and a Law Drills set a day · SRA papers 17 Dec, unseen Revise papers 22 &amp; 24 Dec (reviewed same day) · No Saturdays · No COLP days · Ends 13 Jan 2027</p>
+  <p>New chapters done by 27 Dec · one revisit, flashcards and a question set a day · SRA papers 17 Dec, unseen Revise papers 22 &amp; 24 Dec (reviewed same day) · No Saturdays · No COLP days · Ends 13 Jan 2027</p>
 </div>
 
 <div class="stats" id="stats"></div>
@@ -220,11 +220,11 @@ const UNSEEN_PAPERS = {
   '2026-12-24': { flk:'FLK2', src:'Revise SQE FLK2 practice assessment', qs:180,
     how:'Mock tool, paper FLK2: "Revise SQE Sample, Session 1" (90 q, Full session timer), break, then "Session 2" (90 q).' },
   // Added 24 Dec 2026: the COLP practice assessment, 2 sessions of 90 q per FLK.
-  // FLK1 ten days before its exam, FLK2 ten days before its own.
-  '2027-01-04': { flk:'FLK1', src:'COLP practice assessment FLK1', qs:180, url:'https://collegalpractice.instructure.com/courses/1153', link:'COLP',
-    how:'On COLP: Session 1 (90 q, 2h42), break, then Session 2 (90 q, 2h42). No checking answers in between. Save both results as PDF in the Tests folder.' },
-  '2027-01-08': { flk:'FLK2', src:'COLP practice assessment FLK2', qs:180, url:'https://collegalpractice.instructure.com/courses/1153', link:'COLP',
-    how:'On COLP: Session 1 (90 q, 2h42), break, then Session 2 (90 q, 2h42). No checking answers in between. Save both results as PDF in the Tests folder.' },
+  // Moved 30 Dec 2026: Thursday then Monday, the same rhythm as 14 and 18 January.
+  '2026-12-31': { flk:'FLK1', src:'COLP practice assessment FLK1', qs:180, url:'https://collegalpractice.instructure.com/courses/1153', link:'COLP',
+    how:'Exam conditions. On COLP: Session 1 (90 q, 2h42), 60-minute break, then Session 2 (90 q, 2h42). No water or anything else at the desk, no checking answers in between. Save both results as PDF in the Tests folder.' },
+  '2027-01-04': { flk:'FLK2', src:'COLP practice assessment FLK2', qs:180, url:'https://collegalpractice.instructure.com/courses/1153', link:'COLP',
+    how:'Exam conditions. On COLP: Session 1 (90 q, 2h42), 60-minute break, then Session 2 (90 q, 2h42). No water or anything else at the desk, no checking answers in between. Save both results as PDF in the Tests folder.' },
 };
 // Modules taught after this date can't get a slot before Dec 14
 const DEFAULT_DONE = ['CONT1.1','CONT1.2','CONT1.3'];
@@ -1518,6 +1518,77 @@ function drillSetId(s, k) {
   return k < all.length ? all[k] : null;
 }
 
+// ── Generated sittings (30 Dec 2026) ───────────────────────────────────────
+// Ghita, 30 Dec: replace the REPEAT draws of Law Drills sets with sittings of
+// the mock tool's "Generated: weak chapters" questions; sets never sat stay.
+// Each takes the drill slot of its date; an unsat one rolls forward to the next
+// free day. FLK1 ones sit just before FLK1. Ticks are stored as DRILL91.<k>.
+const GEN_SITTINGS = [
+  { k:1, date:'2027-01-03', paper:'FLK2', mins:60, qs:33 },
+  { k:2, date:'2027-01-12', paper:'FLK1', mins:30, qs:17 },
+  { k:3, date:'2027-01-13', paper:'FLK1', mins:30, qs:17 },
+  // Extra sittings, ON TOP of the day's Law Drills set (Ghita, 30 Dec: "I'll do it all, just add them").
+  { k:4, date:'2027-01-01', paper:'FLK2', mins:30, qs:17, extra:true },
+  { k:5, date:'2027-01-05', paper:'FLK2', mins:30, qs:17, extra:true },
+];
+// date -> ['G<k>']: undone extras roll forward to the next free day, one a day;
+// extras ticked today stay on today.
+function buildGenExtraDays() {
+  const T = todayYMD(), out = {}, days = freeDaysBetween(T, FLK1_EXAM);
+  const ex = GEN_SITTINGS.filter(g => g.extra);
+  ex.filter(g => genDone(g.k) === T).forEach(g => (out[T] = out[T] || []).push('G' + g.k));
+  ex.filter(g => !genDone(g.k)).forEach(g => {
+    const d = days.find(x => x >= g.date && !out[x]);
+    if (d) out[d] = ['G' + g.k];
+  });
+  return out;
+}
+const genCode = k => 'DRILL91.' + k;
+const genDone = k => (flashLog[genCode(k)] || [])[0] || null;
+const isGen = n => typeof n === 'string';
+// date -> 'G<k>' over the free days given
+function buildGenDays(days) {
+  const T = todayYMD(), out = {};
+  const slot = GEN_SITTINGS.filter(g => !g.extra);
+  slot.filter(g => genDone(g.k) === T).slice(0, 1).forEach(g => { out[T] = 'G' + g.k; });
+  slot.filter(g => !genDone(g.k)).forEach(g => {
+    const d = days.find(x => x >= g.date && !out[x]);
+    if (d) out[d] = 'G' + g.k;
+  });
+  return out;
+}
+function genDoneToday(drillDays) {
+  const T = todayYMD();
+  return GEN_SITTINGS.filter(g => !g.extra && genDone(g.k) === T && drillDays[T] !== 'G' + g.k).map(g => 'G' + g.k);
+}
+function toggleGen(k) {
+  const c = genCode(k), by = genDone(k);
+  if (by) { delete flashLog[c]; queueOp({ unrevisit: [{ code: c, date: by }] }); }
+  else { const t = todayYMD(); flashLog[c] = [t]; queueOp({ revisits: { [c]: [t] } }); }
+  saveFlashLocal();
+  render();
+}
+function makeGenRow(id, status) {
+  const g = GEN_SITTINGS.find(x => 'G' + x.k === id), ticked = !!genDone(g.k);
+  const el = document.createElement('div');
+  el.className = 'card s-' + (ticked ? 'done' : status);
+  el.style.cssText = 'cursor:pointer;opacity:.9;border-left:3px solid #14b8a6;background:rgba(20,184,166,.06)';
+  el.addEventListener('click', e => { if (!e.target.closest('a')) toggleGen(g.k); });
+  el.innerHTML =
+    '<div class="card-head">'+
+      '<span class="card-code" style="color:#2dd4bf">🎯 '+g.paper+'</span>'+
+      '<span class="card-title">Mock tool: Generated, weak chapters</span>'+
+      '<span class="card-check">'+(ticked ? '✓' : '')+'</span>'+
+      '<span class="badge">'+(ticked ? '✓ Done' : g.qs+' q · '+Math.round(g.qs*1.8)+' min')+'</span>'+
+    '</div>'+
+    '<div class="card-sub">'+
+      '<span style="opacity:.75">'+(ticked ? 'Done · tap to undo'
+        : (g.extra ? 'On top of the Law Drills set' : 'In place of a repeat Law Drills set')+' · unseen questions first · explanations at the end')+'</span>'+
+      '<a class="card-link" href="SQE1_MockExam_Standalone.html#gen='+g.paper+'-'+g.mins+'" target="_blank" rel="noopener">↗ Open</a>'+
+    '</div>';
+  return el;
+}
+
 function buildDrillDays() {
   const T = todayYMD(), dayMs = 864e5;
   const days = freeDaysBetween(T, FLK1_EXAM);
@@ -1545,11 +1616,14 @@ function buildDrillDays() {
       if (!(s.n in last) || idx > last[s.n]) last[s.n] = idx;
     });
   });
-  const out = {};
+  const out = {}, gen = buildGenDays(days.filter(d => !doneOn[d]));
   days.forEach((day, i) => {
     if (doneOn[day]) { out[day] = doneOn[day]; last[doneOn[day]] = i; return; }
+    if (gen[day]) { out[day] = gen[day]; return; }
     const pri = s => weight(s) * (i - (s.n in last ? last[s.n] : -7));
-    const pick = DRILL_SETS.filter(x => !x.mini).sort((a, b) => pri(b) - pri(a) || a.n - b.n)[0];
+    // Sets never sat come first; a repeat is used only once those run out.
+    const pool = DRILL_SETS.filter(x => !x.mini), fresh = pool.filter(x => !(x.n in last));
+    const pick = (fresh.length ? fresh : pool).sort((a, b) => pri(b) - pri(a) || a.n - b.n)[0];
     out[day] = pick.n;
     last[pick.n] = i;
   });
@@ -1846,10 +1920,16 @@ function render() {
       Object.entries(drillDays).forEach(([date, n]) => {
         if (activeFilter === 'today' && date !== TODAY) return;
         bucketFor(date).drill = n;
-        bucketFor(date).drillBy = (flashLog[drillCode(n)] || []).includes(date) ? date : null;
+        bucketFor(date).drillBy = !isGen(n) && (flashLog[drillCode(n)] || []).includes(date) ? date : null;
       });
       const extraD = drillDoneToday(drillDays);
       if (extraD.length) bucketFor(TODAY).drillExtra = extraD;
+      const extraG = genDoneToday(drillDays);
+      if (extraG.length) bucketFor(TODAY).genExtra = extraG;
+      Object.entries(buildGenExtraDays()).forEach(([date, gs]) => {
+        if (activeFilter === 'today' && date !== TODAY) return;
+        bucketFor(date).genExtra = (bucketFor(date).genExtra || []).concat(gs);
+      });
     }
 
     // Mini mocks: the mixed 25-question set on each free day.
@@ -1889,7 +1969,8 @@ function render() {
       bucket.revisits.forEach(c => cardsEl.appendChild(makeRevisitRow(c, st, date)));
       if (bucket.flash) cardsEl.appendChild(makeFlashRow(bucket.flash, st, date, bucket.flashSlot));
       (bucket.flashExtra || []).forEach(p => cardsEl.appendChild(makeFlashRow(p, st, date, { by: date })));
-      if (bucket.drill) cardsEl.appendChild(makeDrillRow(bucket.drill, st, date, bucket.drillBy));
+      if (bucket.drill) cardsEl.appendChild(isGen(bucket.drill) ? makeGenRow(bucket.drill, st) : makeDrillRow(bucket.drill, st, date, bucket.drillBy));
+      (bucket.genExtra || []).forEach(g => cardsEl.appendChild(makeGenRow(g, st)));
       (bucket.drillExtra || []).forEach(n => cardsEl.appendChild(makeDrillRow(n, st, date, date)));
       (bucket.mini || []).forEach(k => cardsEl.appendChild(makeMiniRow(k, st)));
       section.appendChild(cardsEl);
