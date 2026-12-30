@@ -1104,6 +1104,200 @@
     }
    ],
    "captured": "2026-12-29"
+  },
+  "17290c94-5429-4c3a-a391-2393c65c90eb": {
+   "title": "WEAK 10 · DR procedure · service, case management, costs, evidence · draw 3",
+   "score": "60% 12/20",
+   "by_subject": {
+    "DISPUTE RESOLUTION": [
+     20,
+     8
+    ]
+   },
+   "mistakes": [
+    {
+     "q": 20,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A worker was employed at a manufacturing plant between 2006 and 2015. During his employment, he was frequently exposed to dust and fumes. In 2020, the worker began experiencing respiratory symptoms but attributed them to age and lifestyle. In May 2023, a consultant diagnosed obstructive lung disease likely caused by occupational exposure at the plant. In September 2023, the worker sought legal advice, stating he did not previously suspect a link between his symptoms and his employment conditions. Medical records confirm that prior to the consultant’s assessment, neither the worker nor any healthcare provider discussed the possibility of industrial disease. Which of the following best describes the starting point for calculating the limitation period applicable to the worker’s prospective personal injury claim?",
+     "picked": "The limitation period begins when the worker first suspects the disease is related to employment",
+     "correct": "The limitation period begins on the date of the consultant’s diagnosis in May 2023",
+     "why": "This is the best option. Under section 14 of the Limitation Act 1980, the limitation period for latent personal injury starts from the date when the claimant first has knowledge of both the significance of the injury and its attribution to employment. Here, neither the worker nor any professional recognized the occupational link before the May 2023 consultant’s diagnosis. The statutory trigger for the limitation clock is therefore the diagnosis.",
+     "picked_feedback": "No. While the limitation period does start from the claimant’s knowledge (which may involve reasonable suspicion), the law (section 14) requires actual or reasonably acquired knowledge of significance and attribution, not just suspicion. In this scenario, the worker’s suspicion only arose with the consultant's diagnosis, making this less precise than the correct choice."
+    },
+    {
+     "q": 13,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A company based in England entered into a commercial contract with a German manufacturer. The contract contains a clause stating, “This contract shall be governed by English law,” but does not specify any exclusive or non-exclusive jurisdiction nor include any agreement to arbitrate or mediate. A dispute has arisen concerning delayed delivery and alleged breaches of technical standards. The German manufacturer has raised concerns over English-language correspondence and has indicated an intention to bring legal proceedings in Munich. Which of the following best describes the legal effect of the contract’s lack of a jurisdiction clause and the options available to the company regarding forum?",
+     "picked": "The governing law clause does not by itself confer English court jurisdiction; the company may still contest jurisdiction in Germany under relevant statutory rules.",
+     "correct": "The lack of a jurisdiction clause means either English or German courts may have jurisdiction, subject to procedural and statutory jurisdiction rules.",
+     "why": "This is the best option. Without an express jurisdiction clause, courts in England or Germany can potentially assert jurisdiction depending on factors such as domicile, place of performance or breach, and applicable statutory or international rules; a governing law clause alone does not determine forum.",
+     "picked_feedback": "No. Correctly distinguishes governing law from jurisdiction and notes the right to contest jurisdiction abroad, but it is narrower than the best answer because it does not state that both English and German courts may potentially have jurisdiction under statutory rules."
+    },
+    {
+     "q": 7,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A company issued a claim form within England and Wales on 1 May. The claim form was to be served within the jurisdiction. On 1 September, the claimant sent the claim form by first‑class post to the defendant’s registered office. The posting occurred before midnight on that day. No application for an extension of time or for alternative service was made. No other method of service was attempted. Which of the following best states whether the claim form was served in time?",
+     "picked": "On these facts, service was out of time because the claim form was not deemed served within the four‑month validity period.",
+     "correct": "On these facts, service was in time because posting on the last day completed the required step. Deemed service later is irrelevant to validity.",
+     "why": "This is the best option. CPR 7.5 requires the claimant to complete the step for the chosen method before midnight on the calendar day four months after issue (here, 1 September). Posting occurred that day; CPR 6.14’s deemed service date only affects the defendant’s response timetable.",
+     "picked_feedback": "No. This conflates validity with deemed service. CPR 7.5 focuses on completion of the step (posting) within the four‑month window; CPR 6.14’s deemed service date need not fall within that period for service to be valid."
+    },
+    {
+     "q": 11,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A claimant issued a personal injury claim form two days before expiry of the primary limitation period. The claim form named the parent company of an industrial group. The accident occurred at a warehouse operated by a wholly‑owned subsidiary, which employed the claimant at the time. The claim form and particulars were served on the parent within four months of issue. After disclosure of payroll and HR records, the claimant applied to substitute the subsidiary as defendant. The claimant’s solicitor explains that the parent was named by mistake as a result of misreading Companies House records and that the subsidiary is the employer entity recorded in the disclosed documents. The parent and subsidiary have separate legal personalities and registered offices. No amendment is sought to the pleaded factual basis of the accident. Which of the following best describes whether the court can allow substitution and the effect on limitation?",
+     "picked": "The court may allow substitution because the claim cannot properly be carried on against the parent, satisfying the necessity test under CPR 19.6.",
+     "correct": "The court may allow substitution to correct a genuine mistake, and the substitution will take effect as if the correct defendant had been named from the outset.",
+     "why": "This is the best option. CPR r.19.5 permits substitution to correct a genuine mistake, and Limitation Act 1980 s.35 provides relation back so the claim is treated as issued against the correct defendant from the original date.",
+     "picked_feedback": "No. Although the necessity gateway can apply, this option omits the crucial relation-back effect on limitation and is less precise than relying on the stated genuine mistake."
+    },
+    {
+     "q": 8,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A law firm acts for a claimant in a professional negligence claim scheduled for trial in the High Court. The claimant intends to rely on an unsigned witness statement from a former employee of the defendant, who now resides abroad. The claimant also seeks to introduce an expert report prepared by a forensic accountant, instructed by a joint letter from both parties. Additionally, the claimant considers using internal emails that summarise settlement discussions held on a without prejudice basis, and a transcript of a phone conversation with the former employee, recorded two years after the alleged negligence occurred. The defendant's solicitors have rejected the use of the unsigned witness statement and have challenged the impartiality of the expert. Both parties have agreed to exchange electronic trial bundles. Which of the following best describes the admissibility and evidential status of the claimant's proposed materials for use at trial?",
+     "picked": "Internal emails that summarise without prejudice discussions are generally inadmissible to prove liability or quantum because the communications are protected by the without prejudice rule; they may only be adduced in narrow exceptions, such as misrepresentation, fraud or unambiguous impropriety, or for costs. Their summary form does not remove the privilege, and they should not be used to fill evidential gaps or to attack credibility, absent an exception.",
+     "correct": "The unsigned witness statement is admissible as civil hearsay on notice, with weight for the court; the jointly instructed expert’s report is admissible if the expert accepts the CPR 35 duty and is independent, any perceived bias going to weight; without‑prejudice emails are generally inadmissible to prove liability or quantum, save narrow exceptions; the phone transcript requires relevance, authentication and hearsay compliance.",
+     "why": "This option addresses all the materials: (i) the unsigned former‑employee statement can be adduced as civil hearsay with proper notice, with weight for the court; (ii) a jointly instructed expert’s report is admissible if the expert accepts the CPR 35 duty and is independent, with any bias going to weight; (iii) without‑prejudice emails are generally inadmissible to prove liability or quantum, subject to narrow exceptions; and (iv) the phone transcript demands relevance, authentication and compliance with the civil hearsay regime.",
+     "picked_feedback": "No. This correctly states the general without‑prejudice rule and recognised exceptions, but it addresses only the internal emails and says nothing about the unsigned statement, the expert report or the phone transcript. It is therefore incomplete and not the best overall answer."
+    },
+    {
+     "q": 14,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A District Judge in the County Court handed down judgment on 3 May, following a one‑day fast‑track trial. The judge refused permission to appeal on the spot. A sealed order was served on 6 May. The losing party filed an appellant’s notice on 27 May. This was more than 21 days after 3 May. On 28 May, it applied to the District Judge for an extension of time, which was granted the next day. On 5 June, a Circuit Judge refused permission on the papers. On 16 June, the party emailed the court to request an oral renewal hearing. No application had been made to the appeal court for an extension. Which of the following best states the correct procedural position for the appeal on these facts?",
+     "picked": "The appellant must treat time for filing as running from service of the sealed order, so the notice on 27 May was in time and renewal is allowed within fourteen days.",
+     "correct": "The appellant must renew to an oral hearing within seven days of the paper refusal, and any extension for the late notice lies with the appeal court rather than the District Judge.",
+     "why": "This is the best option. Renewal must be requested within seven days of a refusal on the papers, and only the appeal court can extend time for filing the appellant’s notice.",
+     "picked_feedback": "No. Time runs from the decision date, not service of the sealed order, and the renewal window is seven days, not fourteen."
+    },
+    {
+     "q": 12,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A creditor obtained a final money judgment in the Commercial Court of Paris following proceedings issued on 15 September 2025. The judgment concerns a sale of goods and does not involve arbitration, consumer or insurance issues. The debtor is a company registered in England and Wales with assets in London. The contract contained no exclusive choice‑of‑court agreement. The creditor seeks to enforce the judgment in England and Wales in 2026. Which route should be used to enforce the French judgment in England and Wales?",
+     "picked": "Enforcement should be sought by registration under the Brussels Recast/CJJA 1982 regime for EU judgments issued after 2020.",
+     "correct": "Enforcement should be sought by registering under CJJA 1982 section 4C and CPR Part 74 pursuant to the 2019 Hague Judgments Convention.",
+     "why": "This is the best option. The 2019 Hague Judgments Convention applies to proceedings instituted after 1 July 2025 (Art 16), and is implemented in the UK by CJJA 1982 s.4C with procedure under CPR Part 74, allowing registration and enforcement of qualifying civil and commercial judgments from France.",
+     "picked_feedback": "No. The Brussels Recast regime ceased to apply to proceedings instituted after 31 December 2020 in relation to the UK; these proceedings began in September 2025, so Brussels Recast does not apply."
+    },
+    {
+     "q": 6,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A company issued a claim in the county court for damages arising from allegedly defective machinery supplied under a commercial contract. Before proceedings were issued, the defendant’s solicitors invited the claimant to attend a mediation. The claimant declined, stating that its case was strong and a mediator’s fees would be disproportionate at that stage. After service of the defence, the defendant repeated the invitation to mediate and proposed three accredited mediators. The claimant again refused, explaining that disclosure should occur first and that the defendant appeared to be using mediation to delay matters. Two months later, the defendant made a written settlement proposal to pay a substantial proportion of the claimed damages plus a contribution to costs. The claimant rejected the offer and maintained its position against mediation. The parties later exchanged costs budgets and filed witness statements. No mediation took place and the claimant continued to decline ADR when the listing questionnaire asked about settlement steps. Which of the following best describes the likely costs consequences of the claimant’s refusals to mediate on these facts?",
+     "picked": "The court is likely to award indemnity costs to the defendant automatically, as the claimant rejected mediation and a monetary offer that was close to the eventual outcome.",
+     "correct": "The court is likely to reduce the claimant’s recoverable costs despite overall success, because its persistent refusal to mediate without good reason was unreasonable in the circumstances.",
+     "why": "This is the best option. The court may penalise a party in costs where it unreasonably refuses ADR. Strong merits alone are rarely sufficient; repeated invitations and a sensible offer make refusal risky.",
+     "picked_feedback": "No. Any sanction is discretionary, not automatic. Indemnity costs may be ordered in serious cases, but the court evaluates reasonableness and proportionality on the facts."
+    }
+   ],
+   "captured": "2026-12-30"
+  },
+  "91155311-348d-4ca0-862e-74a4920129f8": {
+   "title": "MINI MOCK FLK2 · 1 of 5",
+   "score": "76% 19/25",
+   "by_subject": {
+    "PROPERTY LAW AND PRACTICE": [
+     3,
+     0
+    ],
+    "WILLS AND THE ADMINISTRATION OF ESTATES": [
+     3,
+     0
+    ],
+    "SOLICITORS ACCOUNTS": [
+     2,
+     0
+    ],
+    "LAND LAW": [
+     4,
+     1
+    ],
+    "TRUSTS LAW": [
+     4,
+     1
+    ],
+    "CRIMINAL LIABILITY": [
+     3,
+     1
+    ],
+    "CRIMINAL LAW AND PRACTICE": [
+     4,
+     2
+    ],
+    "ETHICS AND PROFESSIONAL CONDUCT": [
+     2,
+     1
+    ]
+   },
+   "mistakes": [
+    {
+     "q": 11,
+     "status": "wrong",
+     "subject": "LAND LAW",
+     "stem": "An estate agent emailed draft heads of terms for a freehold sale at £500,000. The seller and buyer exchanged emails agreeing price, a six‑week completion period and a target date. Each email chain was headed “subject to contract”. Each sender typed their first name at the end. The buyer paid a £2,000 reservation fee to the agent on a non‑refundable receipt. No formal contract was prepared or exchanged. A week later, the seller accepted a higher offer. Which of the following best describes whether there is a binding contract for the sale of the freehold?",
+     "picked": "There is no binding contract because land sale agreements, to be legally enforceable, must be executed and delivered as a formal deed, and this agreement was not.",
+     "correct": "There is no binding contract. Section 2 LP(MP)A 1989 requires a single document or exchanged counterparts signed by both, and the ‘subject to contract’ label prevents formation despite the reservation fee.",
+     "why": "This is the best option. Section 2 LP(MP)A 1989 is not satisfied due to the ‘subject to contract’ qualification and the lack of a single signed document incorporating all expressly agreed terms, or a valid exchange of such documents. The reservation fee does not alter this.",
+     "picked_feedback": "No. While a formal deed is required for the transfer of a legal estate in land, a pre-contract for sale is required by Section 2 LP(MP)A 1989 to be a signed written contract or exchanged counterparts, not a deed."
+    },
+    {
+     "q": 18,
+     "status": "wrong",
+     "subject": "TRUSTS LAW",
+     "stem": "A discretionary trust benefits present and former employees and their dependants. The trustees meet quarterly. At a meeting, the trustees adopt a standing policy to prioritise members of the founder’s family. They approve a large grant to an adult child of the founder, an object of the power. Minutes show they did not consider 30 written applications from employees submitted for that meeting and relied on a short email from the founder pressing for “family first”. No comparative assessment of need or any eligibility criteria is recorded. The decision was made without taking any further advice. Which of the following best states the court’s approach to the trustees’ distribution decision?",
+     "picked": "The court will not interfere because the power was within the trustees’ discretion and exercised in good faith toward an eligible object, reflecting their broad remit.",
+     "correct": "The court will remit the matter for reconsideration if fiduciary error is shown, treating the decision as voidable, rather than void ab initio.",
+     "why": "This is the best option. An intra vires exercise of discretion affected by inadequate deliberation amounting to breach of fiduciary duty is voidable, subject to the distinct rules on fraud on a power and complete non-exercise of discretion. The court may set aside and remit for reconsideration without substituting its own discretion; relief is discretionary, taking account of the breach’s consequences and equitable defences (Pitt v Holt; Gisborne v Gisborne).",
+     "picked_feedback": "No. Good faith and eligibility do not cure fiduciary error. Failure to consider relevant claims, fettering discretion, or acting under dictation warrants intervention (Turner v Turner; Klug v Klug)."
+    },
+    {
+     "q": 8,
+     "status": "wrong",
+     "subject": "CRIMINAL LIABILITY",
+     "stem": "A man spent the evening drinking spirits and taking several diazepam tablets with friends. At about 2 a.m., he climbed over a fence into a neighbour’s detached garage. He prised an inner door with a screwdriver and stepped inside. He accepts he had no permission to enter. A neighbour saw him inside trying to remove a bolted toolbox and to unhook a wall‑mounted television. Police found a torch, gloves and a small crowbar in his rucksack. In interview he said he was “very drunk”, had looked for somewhere to sleep, and only decided to “take something” after going in. Which of the following best states the effect of the man’s voluntary intoxication on liability for burglary?",
+     "picked": "On these facts, the man is liable only for burglary by entering with intent, because carrying tools shows intent at entry. Burglary is a basic‑intent offence to which voluntary intoxication is no defence.",
+     "correct": "On these facts, the man is liable for burglary by attempting inside, if the jury are sure he tried to steal. Voluntary intoxication does not assist once intent to steal is formed.",
+     "why": "This is the best option. Under s.9(1)(b) Theft Act 1968, burglary is committed if, after trespass, he attempts theft; if he actually formed intent to steal when attempting inside, voluntary intoxication affords no defence (DPP v Majewski).",
+     "picked_feedback": "No. Burglary under s.9(1)(a) requires specific intent to steal at entry, and voluntary intoxication can negate that intent; it is not correctly classed as a basic‑intent offence."
+    },
+    {
+     "q": 4,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "stem": "A 17-year-old attended a voluntary police interview accompanied by her stepfather, who acted as an appropriate adult, and by a solicitor after being identified as a possible suspect in a shop theft. CCTV footage showed a person of similar build to the 17-year-old, but none of the police officers present had previously met her. During questioning, the 17-year-old showed confusion and said she could not recall the day of the alleged offence. The investigating officer asked about her movements and offered to show her the CCTV stills. The solicitor advised her to exercise her right to silence. She was not placed under arrest but remained for the full interview. Later, the officer considered arranging an identification procedure, as store staff had seen CCTV but had not seen the 17-year-old in person. Which of the following best describes the legal and procedural issues arising from the 17-year-old's police interview and identification process?",
+     "picked": "A formal identification procedure (PACE Code D) is required as no officer or witness has previously seen the 17-year-old and the CCTV is inconclusive",
+     "correct": "The 17-year-old’s voluntary attendance does not reduce police obligations to provide safeguards, and an appropriate adult and legal advice were present here",
+     "why": "This is the best option. PACE Code C preserves the interview safeguards for voluntary attendees, including appropriate-adult protection for a 17-year-old and access to legal advice. Both were present, although that does not establish compliance with every other interview requirement.",
+     "picked_feedback": "No. Inconclusive CCTV and the absence of prior in-person contact do not themselves require a formal identification procedure under PACE Code D. The facts do not establish the eye-witness circumstances required by paragraphs 3.0 and 3.12."
+    },
+    {
+     "q": 22,
+     "status": "wrong",
+     "subject": "CRIMINAL LAW AND PRACTICE",
+     "stem": "An adult is charged with burglary of a dwelling. At the first appearance in the Magistrates’ Court two weeks after arrest, defence solicitors state that identity is genuinely in issue pending a DNA analysis of blood found on a broken window. The prosecution confirms the DNA report is outstanding. The defendant indicates not guilty at that hearing. Six weeks later, before the Plea and Trial Preparation Hearing, the DNA report confirms a match. Counsel files an attendance note explaining previous advice that a plea could not reasonably be indicated until the forensic result. The defendant then indicates a guilty plea at the PTPH. Which of the following statements best describes the reduction that should be applied for the guilty plea?",
+     "picked": "The court should limit the reduction to one quarter because the plea was not indicated at the first stage of the proceedings.",
+     "correct": "The court should apply a one‑third reduction if satisfied an earlier plea could not reasonably have been expected before the DNA result, with its reasons recorded.",
+     "why": "This is the best option. The court must assess whether the DNA evidence was needed to understand guilt in fact and law, rather than merely to assess prosecution strength. If particular circumstances made an earlier plea unreasonable, the guideline provides for one third, with the court explaining its reasons.",
+     "picked_feedback": "No. One quarter is the maximum reduction after the first stage, on a sliding scale subject to exceptions. Outstanding forensic evidence does not itself establish the exception, but one third remains available if the court finds that the evidence was needed to understand guilt in fact and law and that an earlier plea could not reasonably have been expected."
+    },
+    {
+     "q": 25,
+     "status": "wrong",
+     "subject": "ETHICS AND PROFESSIONAL CONDUCT",
+     "stem": "Two partners at a small law firm meet with three siblings who have inherited a country house jointly. The siblings seek advice from the firm regarding the sale of the house to a property developer. One sibling prefers an immediate sale, while the other two wish to delay and consider redeveloping the property before selling. During their meeting, the fee earner discusses potential confidentiality risks between the siblings and refers to the possibility of erecting information barriers. The siblings verbally agree for the firm to act on behalf of all three. A week later, disagreements between the siblings escalate after the developer increases their offer. One sibling shares confidential information regarding the new offer with the fee earner during a private conversation. This information has not been disclosed to the other siblings. Which of the following best describes the firm's position under the SRA Code of Conduct regarding acting for the siblings in this scenario?",
+     "picked": "The firm could only act if all siblings gave informed consent in writing and effective information barriers were established.",
+     "correct": "The firm must cease acting unless all siblings waive confidentiality and give informed consent.",
+     "why": "This is the best option. Where a firm has received relevant confidential information from one joint client that cannot be disclosed to the others, the firm should stop acting unless all clients explicitly waive confidentiality and give informed, written consent; otherwise continued representation is improper under the SRA Code.",
+     "picked_feedback": "No. Information barriers are unlikely to be effective or appropriate for current joint clients in private client matters; SRA guidance treats such barriers as unsuitable in small firms and in joint-client situations where confidential material has been shared privately."
+    }
+   ],
+   "captured": "2026-12-30"
   }
  }
 }

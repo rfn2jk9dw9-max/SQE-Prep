@@ -485,6 +485,12 @@ button { cursor: pointer; font-family: inherit; }
     <div id="bank-summary">Select a paper above to see coverage.</div>
   </div>
 
+  <div class="setup-card" id="saved-results-card" style="display:none">
+    <h2>Saved Results</h2>
+    <div id="saved-results-list"></div>
+    <div class="sub" style="margin-top:.6rem">The last 8 sessions finished in this browser, and every Generated session. Reopen one to review it, print it or download it.</div>
+  </div>
+
   <div class="setup-card" id="dashboard-card">
     <h2>Your Progress</h2>
     <div id="dash-loading">Loading scores…</div>
@@ -586,6 +592,7 @@ button { cursor: pointer; font-family: inherit; }
 
   <div style="text-align:center;margin-top:24px">
     <button id="btn-print">Export / Print Results</button>
+    <button id="btn-download" style="padding:12px 24px;border:1px solid #1a56db;border-radius:8px;background:#fff;color:#1a56db;font-size:0.95rem;font-weight:600;cursor:pointer">Download Results</button>
     <button id="btn-new-session">New Session</button>
   </div>
 </div>
@@ -1819,6 +1826,72 @@ function confirmSubmit() {
 function openModal()  { document.getElementById('modal-overlay').classList.add('visible'); }
 function closeModal() { document.getElementById('modal-overlay').classList.remove('visible'); }
 
+// ── Saved results ─────────────────────────────────────────
+// Safari sometimes blanks the page after a session (17 and 30 Dec 2026), which
+// lost the results screen. The finished paper is therefore stored in full
+// before anything is displayed, and can be reopened from the setup screen.
+const LS_RESULTS = 'sqe1_saved_results';
+const KEEP_RESULTS = 8;
+function storeResults(datetime) {
+  const { timerInterval, ...rest } = session;
+  let all = lsGet(LS_RESULTS).filter(r => r.datetime !== datetime);
+  all.push({ ...rest, datetime });
+  all = all.slice(-KEEP_RESULTS);
+  while (all.length) {          // drop the oldest if the browser's storage is full
+    try { localStorage.setItem(LS_RESULTS, JSON.stringify(all)); return true; }
+    catch (e) { all.shift(); }
+  }
+  return false;
+}
+// Generated sessions finished before results were stored in full kept only
+// right/wrong per question: rebuild them, without the option that was picked.
+function savedResults() {
+  const full = lsGet(LS_RESULTS), have = new Set(full.map(r => r.datetime));
+  const byId = {}; GENERATED_BANK.forEach(q => { byId[q.id] = q; });
+  const old = lsGet(LS_GENERATED).filter(s => !have.has(s.datetime)).map(s => {
+    const a = (s.answers || []).filter(x => byId[x.id]);
+    return { datetime: s.datetime, paper: s.paper, source: 'gen', sitting: null, submitted: true,
+      questions: a.map(x => ({ ...byId[x.id], shuffledOptions: byId[x.id].options, correctShuffledIdx: byId[x.id].correct_index })),
+      answers: a.map(x => x.ok ? byId[x.id].correct_index : null),
+      pickLost: a.map(x => !x.ok), flags: a.map(() => false), currentIdx: 0, timerInterval: null, secondsLeft: 0, totalMinutes: 0 };
+  });
+  return full.concat(old).sort((a, b) => String(b.datetime).localeCompare(String(a.datetime)));
+}
+function resultsLabel(r) {
+  return r.paper + (r.sitting ? ' Session ' + r.sitting : '') + ' · ' + (SOURCE_LABEL[r.source] || 'COLP bank');
+}
+function renderSavedResults() {
+  const card = document.getElementById('saved-results-card'), list = savedResults();
+  card.style.display = list.length ? 'block' : 'none';
+  document.getElementById('saved-results-list').innerHTML = list.map(r => {
+    const ok = r.questions.filter((q, i) => r.answers[i] === q.correctShuffledIdx).length;
+    const when = new Date(r.datetime).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+    return `<div class="subject-row"><span>${when} · ${escHtml(resultsLabel(r))} · ${ok}/${r.questions.length}</span><span><button data-dt="${escHtml(r.datetime)}" style="padding:4px 12px;border:1px solid #1a56db;border-radius:6px;background:#fff;color:#1a56db;cursor:pointer">Reopen</button></span></div>`;
+  }).join('');
+  document.querySelectorAll('#saved-results-list button').forEach(b => b.addEventListener('click', () => {
+    const r = savedResults().find(x => x.datetime === b.dataset.dt);
+    if (!r) return;
+    stopTimer();
+    session = { ...r, timerInterval: null, paused: false, submitted: true };
+    showResults();
+    window.scrollTo(0, 0);
+  }));
+}
+// A small standalone file: no question bank, no scripts, every answer open.
+function downloadResults() {
+  const body = document.getElementById('screen-results').cloneNode(true);
+  body.querySelectorAll('button').forEach(b => b.remove());
+  body.querySelectorAll('[onclick]').forEach(e => e.removeAttribute('onclick'));
+  const name = ('SQE1 Mock Exam ' + resultsLabel(session).replace(/[^A-Za-z0-9 ]+/g, ' ') + ' ' + String(session.datetime || '').slice(0, 16).replace('T', ' ').replace(':', 'h')).replace(/\s+/g, ' ').trim();
+  const doc = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>' + escHtml(name) + '</title><style>'
+    + document.querySelector('style').textContent + '\n#screen-results,.review-q-body{display:block!important}</style></head><body>' + body.outerHTML + '</body></html>';
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([doc], { type: 'text/html' }));
+  a.download = name + '.html';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+}
+
 function submitExam() {
   closeModal();
   stopTimer();
@@ -1870,6 +1943,8 @@ function submitExam() {
       correctAnswer: q.shuffledOptions[q.correctShuffledIdx]
     }))
   };
+  session.datetime = result.datetime;
+  storeResults(result.datetime);
   if (session.source === 'gen') {
     const hist = lsGet(LS_GENERATED);
     hist.push({ datetime: result.datetime, paper: result.paper, percentage: result.percentage,
@@ -2068,7 +2143,8 @@ function showResults() {
   qs.forEach((q,i) => {
     const userAns = session.answers[i];
     const isCorrect = userAns === q.correctShuffledIdx;
-    const isSkipped = userAns === null;
+    const pickLost = !!(session.pickLost && session.pickLost[i]);
+    const isSkipped = userAns === null && !pickLost;
     const statusClass = isSkipped ? 'skipped' : isCorrect ? 'correct' : 'wrong';
     const statusText  = isSkipped ? '–' : isCorrect ? '✓' : '✗';
 
@@ -2096,6 +2172,7 @@ function showResults() {
       <div class="review-q-body">
         <div class="q-text">${escHtml(q.question_text)}</div>
         ${optHtml}
+        ${pickLost ? '<div style="font-size:.85rem;color:#991b1b;margin-top:8px">Answered wrongly. The option you picked was not recorded.</div>' : ''}
         ${q.explanation ? `<div class="review-expl"><strong>Explanation${q.n ? ' — book Q' + q.n + (q.session ? ', Session ' + q.session : '') : ''}</strong><br>${escHtml(q.explanation)}</div>` : ''}
       </div>`;
     reviewList.appendChild(div);
@@ -2113,7 +2190,10 @@ function escHtml(str) {
 }
 
 document.getElementById('btn-print').addEventListener('click', () => window.print());
+document.getElementById('btn-download').addEventListener('click', downloadResults);
+renderSavedResults();
 document.getElementById('btn-new-session').addEventListener('click', () => {
+  renderSavedResults();
   stopTimer();
   showScreen('setup');
   buildBankSummary();
