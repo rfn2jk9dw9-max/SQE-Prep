@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "BUS7.8-1",
+  "question_text": "A private company has five shareholders. Shareholder 1 holds 60% of the voting shares, Shareholder 2 holds 31% and the other three hold 3% each. The company has unamended model articles. The directors want to hold a general meeting on five days' notice. Shareholders 1 and 2 agree to the short notice. The other three do not reply. Can the meeting validly be held on short notice?",
+  "options": [
+   "No, because a majority in number of the shareholders has not agreed.",
+   "Yes, because shareholders holding more than 50% of the voting shares have agreed.",
+   "Yes, because shareholders holding at least 90% of the voting shares have agreed.",
+   "No, because shareholders holding at least 95% of the voting shares have not agreed.",
+   "No, because all of the shareholders must agree to short notice of a meeting."
+  ],
+  "correct_index": 0,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.8",
+  "chapter": "BUS7.8",
+  "explanation": "Short notice needs two things: agreement by a majority in number of the shareholders, and that majority must hold at least 90% of the voting shares. Shareholders 1 and 2 hold 91%, so the second limb is met, but they are only two out of five. Three would be needed. The 95% figure applies only if the articles raise the threshold. (Manual 7.8.4.2)"
+ },
+ {
+  "id": "BUS7.8-2",
+  "question_text": "A private company with unamended model articles circulates an ordinary resolution to its shareholders as a written resolution. The company has four shareholders: Shareholder 1 (40% of the voting shares), Shareholder 2 (15%), Shareholder 3 (25%) and Shareholder 4 (20%). Ten days after circulation, Shareholders 1 and 2 have signed and returned the resolution, Shareholder 3 has written to say that he objects and Shareholder 4 has not replied. What is the status of the resolution?",
+  "options": [
+   "It has failed, because only two of the four shareholders have agreed to it.",
+   "It has been passed, because members holding more than 50% of the total voting rights have agreed to it.",
+   "It has not yet been passed, because Shareholder 4 has not yet had the opportunity to vote.",
+   "It has not yet been passed, because the company must wait until 28 days from circulation have ended.",
+   "It has failed, because a written resolution of shareholders requires unanimous agreement."
+  ],
+  "correct_index": 1,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.8",
+  "chapter": "BUS7.8",
+  "explanation": "A shareholders' written resolution passes as soon as the required majority of the total voting rights has signified agreement. For an ordinary resolution that is more than 50%, and Shareholders 1 and 2 hold 55%. The company need not wait for the lapse date or for every reply. Unanimity is the model articles rule for directors' written resolutions, not shareholders' ones. (Manual 7.8.4.5)"
+ },
+ {
+  "id": "BUS7.8-3",
+  "question_text": "A private company proposes to change its articles by a shareholders' written resolution. The voting shares are held as follows: Shareholder 1 (45%), Shareholder 2 (25%), Shareholder 3 (20%) and Shareholder 4 (10%). Within a week of circulation Shareholders 1 and 2 sign and return the resolution. Shareholders 3 and 4 do not reply at all, and 28 days beginning with the circulation date pass. The articles do not specify a different lapse date. Has the resolution been passed?",
+  "options": [
+   "Yes, because members holding more than 50% of the total voting rights agreed in time.",
+   "No, because a written resolution must be signed by a majority in number of the shareholders.",
+   "No, because members holding 75% of the total voting rights did not agree in time.",
+   "Yes, because all of the shareholders who responded voted in favour of the resolution.",
+   "No, because the articles of a company can be changed only at a general meeting."
+  ],
+  "correct_index": 2,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.8",
+  "chapter": "BUS7.8",
+  "explanation": "Changing the articles needs a special resolution. On a written resolution the 75% is measured against the total voting rights of all eligible members, not against the votes returned, so silence works like a vote against. Shareholders 1 and 2 hold only 70%. At a meeting the result could have been different, because only votes cast are counted there. (Manual 7.8.4.5)"
+ },
+ {
+  "id": "BUS7.8-4",
+  "question_text": "A company with unamended model articles has three directors. A board meeting is held to decide whether the company should buy equipment for £4,000 from a business owned by the third director. All three directors attend and the third director declares his interest. The first director, who chairs the meeting, votes in favour. The second director votes against. No shareholder resolution has been passed about the matter. What is the outcome of the vote?",
+  "options": [
+   "The resolution is passed, because the third director may also vote once his interest is declared.",
+   "The resolution is not passed, because the board must act unanimously where a director is interested.",
+   "The resolution is not passed, because the meeting is inquorate without the third director.",
+   "The resolution is not passed, because a tied vote at a board meeting defeats a resolution.",
+   "The resolution is passed, because the meeting is quorate and the chair has a casting vote."
+  ],
+  "correct_index": 4,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.8",
+  "chapter": "BUS7.8",
+  "explanation": "Under the model articles an interested director is not counted in the quorum and cannot vote, unless the shareholders have disapplied the rule. That leaves two directors, which is the quorum. The vote is tied at one each and the model articles give the chair of a board meeting a casting vote. Declaring an interest does not restore the right to vote. (Manual 7.8.3.1)"
+ },
+ {
+  "id": "BUS7.8-5",
+  "question_text": "A company has four shareholders. Shareholder 1 holds 45% of the voting shares, Shareholder 2 holds 15%, Shareholder 3 holds 10% and Shareholder 4 holds 30%. At a properly convened general meeting, a special resolution is put to a poll vote. Shareholders 1, 2 and 3 attend. Shareholder 4 does not attend and has not appointed a proxy. Shareholders 1 and 2 vote in favour and Shareholder 3 votes against. Has the resolution been passed?",
+  "options": [
+   "No, because the holder of more than 25% of the voting shares was absent.",
+   "Yes, because more than 50% of the company's total voting shares were voted in favour.",
+   "No, because only 60% of the company's total voting shares were voted in favour.",
+   "No, because only two of the four shareholders voted in favour.",
+   "Yes, because at least 75% of the votes cast at the meeting were in favour."
+  ],
+  "correct_index": 4,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.8",
+  "chapter": "BUS7.8",
+  "explanation": "On a poll at a meeting, the percentage is worked out on the votes actually cast in person or by proxy. Seventy percentage points of the shares were voted and 60 of those were in favour, which is about 86%. The absent 30% is ignored. The comparison with the total voting rights applies only to written resolutions. (Manual 7.8.4.4)"
+ },
+ {
+  "id": "BUS7.8-6",
+  "question_text": "A company has four shareholders. Shareholder 1 holds 70% of the voting shares and the other three hold 10% each. All four attend a properly convened general meeting. An ordinary resolution is put to the meeting on a show of hands. Shareholder 1 votes in favour and the other three vote against. Nobody demands a poll. What is the result?",
+  "options": [
+   "The vote is of no effect, because an ordinary resolution must be decided on a poll.",
+   "The resolution is passed, because Shareholder 1 holds more than 50% of the voting shares.",
+   "The resolution is passed, because votes at a general meeting are always counted by shareholding.",
+   "The resolution is defeated, because an ordinary resolution needs 75% of the votes cast.",
+   "The resolution is defeated, because each shareholder has one vote on a show of hands."
+  ],
+  "correct_index": 4,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.8",
+  "chapter": "BUS7.8",
+  "explanation": "On a show of hands each shareholder present has one vote, whatever the size of the holding, so the resolution is lost by three votes to one. Shareholder 1 should have demanded a poll, where there is one vote for each share and the 70% holding would have carried the resolution. (Manual 7.8.4.4)"
+ },
+ {
+  "id": "BUS7.8-7",
+  "question_text": "The holders of 80% of the voting shares in a private company want to remove one of its directors before his term of office ends. They ask whether this can be done by a shareholders' written resolution, so that no meeting is needed. What is the best advice?",
+  "options": [
+   "A written resolution cannot be used, and the removal must be voted on at a general meeting.",
+   "A written resolution can be used, provided that members holding at least 75% of the votes agree.",
+   "A written resolution can be used, provided that a copy is first sent to the director concerned.",
+   "A written resolution can be used, provided that members holding more than 50% of the votes agree.",
+   "A written resolution cannot be used, because only the board can remove a director from office."
+  ],
+  "correct_index": 0,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.8",
+  "chapter": "BUS7.8",
+  "explanation": "Private companies can pass most shareholder resolutions in writing, but there are two exceptions: dismissing a director and dismissing an auditor. Both need a general meeting. The resolution itself is an ordinary one, so the 80% holding is more than enough once the meeting is held. (Manual 7.8.4.5)"
+ },
+ {
+  "id": "BUS7.8-8",
+  "question_text": "A private company with unamended model articles wants to hold a general meeting. Notice is given to everyone entitled to it on Monday 1 June. No one has agreed to short notice. What is the earliest date on which the meeting can validly be held?",
+  "options": [
+   "Wednesday 17 June.",
+   "Tuesday 16 June.",
+   "Sunday 14 June.",
+   "Monday 15 June.",
+   "Monday 22 June."
+  ],
+  "correct_index": 1,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.8",
+  "chapter": "BUS7.8",
+  "explanation": "At least 14 clear days are needed. The day on which notice is given and the day of the meeting are both left out of the count. The first clear day is 2 June and the fourteenth is 15 June, so the meeting can take place on 16 June. (Manual 7.8.4.2)"
+ },
+ {
+  "id": "BUS7.8-9",
+  "question_text": "A shareholder holding 6% of the voting shares in a private company properly asks the directors to call a general meeting. The directors ignore the request and more than 21 days pass. What can the shareholder do now?",
+  "options": [
+   "Call the general meeting himself and recover his reasonable expenses from the company.",
+   "Nothing, because only the directors have power to call a general meeting.",
+   "Apply to the court, because only the court can call the meeting if the directors do not.",
+   "Nothing, because a request must come from shareholders holding at least 10% of the voting shares.",
+   "Call the general meeting himself, but only at his own expense."
+  ],
+  "correct_index": 0,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.8",
+  "chapter": "BUS7.8",
+  "explanation": "Shareholders with at least 5% of the voting shares can require the directors to call a general meeting. The directors have 21 days to call it, for a date no more than 28 days after the notice. If they fail, the shareholders can call it themselves and claim their reasonable expenses from the company, which recovers them from the directors. (Manual 7.8.4.1)"
+ },
+ {
+  "id": "BUS7.8-10",
+  "question_text": "At a general meeting the shareholders of a private company pass two resolutions: an ordinary resolution approving the company's purchase of a property from one of its directors, and a special resolution amending the company's articles. Which of the following best describes the filing requirements for copies of the resolutions?",
+  "options": [
+   "Only the ordinary resolution must be sent to Companies House, because it concerns a director.",
+   "Only the special resolution must be sent to Companies House, within 15 days.",
+   "Neither resolution need be sent to Companies House, but both must be kept for 10 years.",
+   "Both resolutions must be sent to Companies House, within 15 days.",
+   "Both resolutions must be sent to Companies House, within 21 days."
+  ],
+  "correct_index": 1,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.8",
+  "chapter": "BUS7.8",
+  "explanation": "Every special resolution must be sent to Companies House within 15 days. Ordinary resolutions generally are not filed. There are exceptions, such as a resolution giving the directors authority to allot shares, but approval of a substantial property transaction is not one of them. (Manual 7.8.4.6)"
+ },
+ {
+  "id": "BUS7.16-1",
+  "question_text": "In the tax year 2026/27 an individual has net income of £110,000. The personal allowance for the year is £12,570. What personal allowance is the individual entitled to?",
+  "options": [
+   "£2,570.",
+   "£7,570.",
+   "£12,570.",
+   "£5,000.",
+   "Nil."
+  ],
+  "correct_index": 1,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.16",
+  "chapter": "BUS7.16",
+  "explanation": "The personal allowance falls by £1 for every £2 of net income above £100,000. The excess is £10,000, so the allowance is cut by £5,000 to £7,570. It is lost entirely only when net income reaches £125,140. (Manual 7.16.3.1)"
+ },
+ {
+  "id": "BUS7.16-2",
+  "question_text": "Three partners run a business. Their partnership agreement gives the first partner a salary of £10,000 a year and the second partner £6,000 a year as interest on capital. The remaining profit is shared equally. The partnership's taxable profit for the tax year is £130,000. The first partner took only £30,000 out of the business in the year. On what amount of partnership profit is the first partner charged to income tax?",
+  "options": [
+   "£43,333.",
+   "£48,000.",
+   "£53,333.",
+   "£30,000.",
+   "£38,000."
+  ],
+  "correct_index": 1,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.16",
+  "chapter": "BUS7.16",
+  "explanation": "Take off the salary (£10,000) and interest (£6,000) first, leaving £114,000, or £38,000 each. The first partner is taxed on £38,000 plus the £10,000 salary, which makes £48,000. Partners are taxed on their share of profit, whether or not they draw it. The partnership 'salary' is an allocation of profit, not employment income. (Manual 7.16.2.2)"
+ },
+ {
+  "id": "BUS7.16-3",
+  "question_text": "In 2026/27 a woman has taxable income, after deduction of her personal allowance, of £43,500. This is made up of £40,000 of salary and £3,500 of dividends. The basic rate band is £37,700, the dividend allowance is £500 and the dividend rates are 10.75% (basic), 35.75% (higher) and 39.35% (additional). How much income tax is due on the dividends?",
+  "options": [
+   "£1,072.50.",
+   "£376.25.",
+   "£1,200.00.",
+   "£322.50.",
+   "£1,251.25."
+  ],
+  "correct_index": 0,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.16",
+  "chapter": "BUS7.16",
+  "explanation": "Dividends are taxed as the top slice of income. The salary has already used up the £37,700 basic rate band, so the dividends fall in the higher rate band. The first £500 is taxed at 0% and the other £3,000 at 35.75%, which gives £1,072.50. The 40% rate does not apply to dividends. (Manual 7.16.3.1)"
+ },
+ {
+  "id": "BUS7.16-4",
+  "question_text": "A father who pays income tax at the additional rate gives some shares to his unmarried daughter, aged 10. In the tax year the shares produce dividends of £900, which are paid into the daughter's bank account. She has no other income. How will the £900 be treated for income tax purposes?",
+  "options": [
+   "The first £100 will be taxed as the daughter's income and £800 as the father's income.",
+   "It will be exempt from income tax because it arises from a gift to a child.",
+   "It will all be taxed as the father's income.",
+   "It will be taxed as the daughter's income and covered by her personal allowance.",
+   "It will be taxed as the father's income only if the daughter pays the money back to him."
+  ],
+  "correct_index": 2,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.16",
+  "chapter": "BUS7.16",
+  "explanation": "Under the settlement rules, where a parent's gift to a minor unmarried child produces more than £100 of income in a tax year, the income is taxed as the parent's. The £100 is a threshold, not an allowance, so once it is passed the whole £900 is the father's income. The rule does not catch gifts by grandparents, uncles or aunts. (Manual 7.16.6.2)"
+ },
+ {
+  "id": "BUS7.16-5",
+  "question_text": "A man left salaried employment and started trading as a sole trader in the tax year 2026/27. He made a trading loss in that first year. In each of the previous five tax years he paid income tax on a substantial salary. He wants to use the loss to obtain a repayment of tax already paid. How will early trade losses relief apply to the loss?",
+  "options": [
+   "It is set against his trading profits of the previous three tax years only.",
+   "It is set against his net income of 2023/24, then 2024/25, then 2025/26.",
+   "It is set against future profits of the same trade, earliest year first.",
+   "It is set against his net income of 2025/26 only.",
+   "It is set against his net income of 2025/26, then 2024/25, then 2023/24."
+  ],
+  "correct_index": 1,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.16",
+  "chapter": "BUS7.16",
+  "explanation": "Early trade losses relief covers losses made in the first four tax years of a trade. The loss is carried back against net income from any source in the three preceding tax years, taking the earliest year first. The order is reversed for terminal loss relief, which takes the latest year first and is limited to trading profits. (Manual 7.16.4.2)"
+ },
+ {
+  "id": "BUS7.16-6",
+  "question_text": "A sole trader has run the same business for 20 years. She closes it permanently and makes a loss in her final period of trading. In the three previous tax years she made trading profits and also received rental income. She claims terminal loss relief. Against what can the loss be set?",
+  "options": [
+   "Trading profits of the final tax year and then of the three previous tax years, taking later years first.",
+   "All net income of the three previous tax years, taking earlier years first.",
+   "Trading profits and rental income of the previous tax year only.",
+   "All net income of the final tax year and then of the three previous tax years, taking later years first.",
+   "Trading profits of the final tax year and then of the three previous tax years, taking earlier years first."
+  ],
+  "correct_index": 0,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.16",
+  "chapter": "BUS7.16",
+  "explanation": "Terminal loss relief applies when a trade ceases. The loss goes against trading profits of the tax year of cessation, then of the three preceding tax years, latest first. It cannot be used against other income such as rent. Taking earlier years first, against net income generally, describes the relief for the opening years. (Manual 7.16.4.2)"
+ },
+ {
+  "id": "BUS7.16-7",
+  "question_text": "A self-employed plumber had an income tax liability of £8,000 for 2025/26. No tax was deducted at source. He expects a higher liability for 2026/27. What must he pay on account of his 2026/27 income tax liability?",
+  "options": [
+   "£8,000 by 31 January 2028.",
+   "£4,000 by 31 January 2027 and £4,000 by 31 July 2027.",
+   "£8,000 by 31 January 2027.",
+   "£4,000 by 31 July 2027 and £4,000 by 31 January 2028.",
+   "Half of his estimated 2026/27 liability by 31 January 2027 and half by 31 July 2027."
+  ],
+  "correct_index": 1,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.16",
+  "chapter": "BUS7.16",
+  "explanation": "Payments on account are due on 31 January in the tax year and on 31 July after it ends. Each is 50% of the previous year's liability, so they are based on £8,000 and not on an estimate for the current year. Any balance for 2026/27 is due by 31 January 2028. (Manual 7.16.4.5)"
+ },
+ {
+  "id": "BUS7.16-8",
+  "question_text": "In the current tax year a sole trader makes a trading loss of £30,000. She also has rental income of £22,000 and capital gains of £15,000. She decides to set the loss against her income of the current tax year. Which of the following best describes the effect of the claim?",
+  "options": [
+   "The loss is set against all £22,000 of rental income, and the remaining £8,000 may be set against her capital gains.",
+   "The loss is set against her rental income only so far as it exceeds her personal allowance, and the rest may be set against her capital gains.",
+   "The loss cannot be set against rental income, because it can be used only against trading profits.",
+   "The loss is set against all £22,000 of rental income, and the remaining £8,000 can only be carried forward.",
+   "The loss is set against her capital gains first, and the remaining £15,000 is set against her rental income."
+  ],
+  "correct_index": 0,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.16",
+  "chapter": "BUS7.16",
+  "explanation": "Loss relief is given against net income, before the personal allowance is applied, and partial claims are not allowed. She must use the loss against the full £22,000 even though this wastes her personal allowance. A balance left after a claim against net income can be used as an allowable loss against capital gains. (Manual 7.16.4.2)"
+ },
+ {
+  "id": "BUS7.16-9",
+  "question_text": "A man subscribes £40,000 for new shares in a company that qualifies under the Enterprise Investment Scheme (EIS). He is not connected with the company. His income tax liability is £9,000 for the current tax year and was £6,000 for the previous tax year. EIS income tax relief is given at 30%. What is the maximum income tax relief he can obtain?",
+  "options": [
+   "£12,000, by using £9,000 in the current tax year and carrying £3,000 forward.",
+   "£12,000, by using £9,000 in the current tax year and £3,000 in the previous tax year.",
+   "£9,000, because relief is limited to his liability for the current tax year.",
+   "£12,000, all in the current tax year, giving him a repayment of £3,000 above his liability.",
+   "£15,000, because relief can cancel his whole liability for both tax years."
+  ],
+  "correct_index": 1,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.16",
+  "chapter": "BUS7.16",
+  "explanation": "The relief is 30% of £40,000, which is £12,000. It cannot turn the liability for a year into a negative figure, but it can be split in any proportion between the year of subscription and the previous year. He can use £9,000 in the current year and the other £3,000 against the £6,000 liability of the previous year. (Manual 7.16.3.2)"
+ },
+ {
+  "id": "BUS7.16-10",
+  "question_text": "In 2026/27 a man has taxable income, after deduction of his personal allowance, of £38,500. It is made up of £36,000 of salary and £2,500 of bank interest. The basic rate band is £37,700. The rates are 20% (basic) and 40% (higher). The personal savings allowance is £1,000 for basic rate taxpayers and £500 for higher rate taxpayers. How much income tax is due on the interest?",
+  "options": [
+   "£660.",
+   "£400.",
+   "£800.",
+   "£560.",
+   "£300."
+  ],
+  "correct_index": 3,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.16",
+  "chapter": "BUS7.16",
+  "explanation": "His taxable income passes £37,700, so he is a higher rate taxpayer with a savings allowance of £500. Savings income sits on top of the salary. The first £500 is taxed at 0% but still uses up band, taking him to £36,500. The next £1,200 fills the basic rate band at 20% (£240). The last £800 is taxed at 40% (£320). The total is £560. (Manual 7.16.3.1)"
+ },
+ {
+  "id": "BUS7.18-1",
+  "question_text": "Two partners share income profits equally. Their partnership agreement provides that capital profits are shared 60% to the first partner and 40% to the second. The partnership sells a piece of land and makes a chargeable gain of £90,000. How will the gain be taxed?",
+  "options": [
+   "The first partner is liable to Income Tax on £54,000 and the second on £36,000.",
+   "The partnership is liable to Capital Gains Tax on £90,000.",
+   "The partnership is liable to Corporation Tax on £90,000.",
+   "The first partner is liable to Capital Gains Tax on £54,000 and the second on £36,000.",
+   "Each partner is liable to Capital Gains Tax on £45,000."
+  ],
+  "correct_index": 3,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.18",
+  "chapter": "BUS7.18",
+  "explanation": "A partnership is not itself charged to tax on gains. Each partner is treated as disposing of a share of the asset and pays Capital Gains Tax on it. The share follows the agreement on capital profits, not the one on income profits. A gain on a capital asset is not income, so Income Tax does not apply. (Manual 7.18.2)"
+ },
+ {
+  "id": "BUS7.18-2",
+  "question_text": "In one tax year an individual makes a gain of £8,000 on the sale of a painting and a loss of £12,000 on the sale of some shares. She makes no other disposals. The annual exempt amount is £3,000. What is her position?",
+  "options": [
+   "The annual exempt amount is used first, £7,000 of loss can be carried forward indefinitely and no tax is due.",
+   "The loss must be set against the gain, £4,000 of loss can be carried forward to the next tax year only and the annual exempt amount is lost.",
+   "The loss must be set against the gain, £4,000 of loss can be carried back to the previous tax year and the annual exempt amount is lost.",
+   "The loss must be set against the gain, £4,000 of loss can be carried forward indefinitely and the annual exempt amount is lost.",
+   "The loss must be set against the gain, and £4,000 of loss and the annual exempt amount can both be carried forward."
+  ],
+  "correct_index": 3,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.18",
+  "chapter": "BUS7.18",
+  "explanation": "Losses of the same tax year are set off automatically and in full, even where this wastes the annual exempt amount. The unused £4,000 can be carried forward without time limit. The annual exempt amount can never be carried forward or transferred. (Manual 7.18.5)"
+ },
+ {
+  "id": "BUS7.18-3",
+  "question_text": "In 2026/27 a higher rate taxpayer makes a gain of £50,000 on shares that qualify for business asset disposal relief (BADR) and a gain of £20,000 on a painting. He has made no previous BADR claims. He has an unused loss of £5,000 brought forward. The annual exempt amount is £3,000. The rate is 18% for BADR gains and 24% for his other gains. What is the lowest Capital Gains Tax bill he can achieve?",
+  "options": [
+   "£14,880.",
+   "£13,800.",
+   "£11,880.",
+   "£12,360.",
+   "£12,600."
+  ],
+  "correct_index": 2,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.18",
+  "chapter": "BUS7.18",
+  "explanation": "The loss and the annual exempt amount should be set against the gain taxed at the higher rate. The painting gain becomes £20,000 less £5,000 less £3,000, which is £12,000, taxed at 24% (£2,880). The full £50,000 gain on the shares is taxed at 18% (£9,000). The total is £11,880. Setting them against the shares would give £12,360. (Manual 7.18.5.3)"
+ },
+ {
+  "id": "BUS7.18-4",
+  "question_text": "A woman has owned 10% of the ordinary voting shares in an unquoted trading company for five years. She has never worked for the company or held any office in it. She sells all her shares at a gain. Can she claim business asset disposal relief on the gain?",
+  "options": [
+   "Yes, because the relief is available on any shares in a trading company held for two years.",
+   "No, because she was not an officer or employee of the company.",
+   "No, because the relief is available only to sole traders and partners.",
+   "Yes, because she owned at least 5% of the ordinary voting shares for at least two years.",
+   "No, because she owned less than 25% of the ordinary voting shares."
+  ],
+  "correct_index": 1,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.18",
+  "chapter": "BUS7.18",
+  "explanation": "For shares in a trading company the seller must hold at least 5% of the ordinary voting shares and must also have been an officer or employee, both for the two years before disposal. She meets the first condition but not the second. (Manual 7.18.4.1)"
+ },
+ {
+  "id": "BUS7.18-5",
+  "question_text": "A man bought a flat as an investment for £120,000. Some years later, when it is worth £200,000, he sells it to his brother for £150,000. Ignore acquisition and disposal costs. What is the man's gain for Capital Gains Tax purposes, before any annual exempt amount?",
+  "options": [
+   "£30,000.",
+   "Nil.",
+   "£50,000.",
+   "£80,000.",
+   "£200,000."
+  ],
+  "correct_index": 3,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.18",
+  "chapter": "BUS7.18",
+  "explanation": "A brother is a connected person, so the market value of £200,000 replaces the price actually paid. The gain is £200,000 less £120,000, which is £80,000. If he had made a bad bargain with an unconnected buyer at arm's length, the actual price would have been used, giving £30,000. The no-gain, no-loss rule applies only to spouses and civil partners. (Manual 7.18.3)"
+ },
+ {
+  "id": "BUS7.18-6",
+  "question_text": "A woman bought a house and lived in it as her only home for four years. She then spent five years travelling with friends, during which the house was empty. She returned and lived in the house for three more years, and then sold it. She was not working during her absence. The gain is £240,000. How much of the gain is chargeable after private residence relief?",
+  "options": [
+   "£60,000.",
+   "Nil.",
+   "£40,000.",
+   "£85,000.",
+   "£100,000."
+  ],
+  "correct_index": 2,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.18",
+  "chapter": "BUS7.18",
+  "explanation": "She owned the house for 12 years and lived there for seven. Up to three years of absence for any reason counts as occupation if she lived there before and after it. That gives ten years out of 12, so £200,000 is exempt and £40,000 is chargeable. The final nine months of ownership add nothing here because she was living in the house at that time. (Manual 7.18.4.6)"
+ },
+ {
+  "id": "BUS7.18-7",
+  "question_text": "A husband bought shares for £10,000. When they were worth £50,000 he gave them to his wife, with whom he lives. She later sold them for £60,000. Ignore costs and the annual exempt amount. What are the Capital Gains Tax consequences?",
+  "options": [
+   "The husband has no gain on the gift, and the wife has a gain of £50,000 on the sale.",
+   "The husband has no gain on the gift, and the wife has a gain of £10,000 on the sale.",
+   "The husband has a gain of £40,000 on the gift, and the wife has a gain of £10,000 on the sale.",
+   "Neither has a gain, because transfers between spouses are exempt.",
+   "The husband has a gain of £40,000 on the gift, and the wife has a gain of £50,000 on the sale."
+  ],
+  "correct_index": 0,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.18",
+  "chapter": "BUS7.18",
+  "explanation": "A transfer between spouses is treated as giving rise to no gain and no loss. The wife takes over the husband's cost of £10,000, so her gain on the sale is £60,000 less £10,000. The gain is postponed, not wiped out, and it falls on the spouse who sells. (Manual 7.18.2.2)"
+ },
+ {
+  "id": "BUS7.18-8",
+  "question_text": "On 1 March 2026 a sole trader sells the shop from which she trades for £400,000, making a chargeable gain. She continues to trade from other premises. She will reinvest all the proceeds. Which of the following purchases would allow her to claim business assets roll-over relief on the gain?",
+  "options": [
+   "A warehouse bought in October 2024 for use in her trade.",
+   "A warehouse bought in February 2028 for use in her trade.",
+   "A warehouse bought in May 2029 for use in her trade.",
+   "Shares in a trading company bought in June 2026.",
+   "A flat bought in June 2026 and let to residential tenants."
+  ],
+  "correct_index": 1,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.18",
+  "chapter": "BUS7.18",
+  "explanation": "The replacement must be a qualifying asset used in the trade and must be bought within one year before or three years after the disposal, so between 1 March 2025 and 1 March 2029. The two assets need not be of the same type. Shares do not qualify, and a flat let as an investment is not used in her trade. (Manual 7.18.4.3)"
+ },
+ {
+  "id": "BUS7.18-9",
+  "question_text": "A father gives his daughter the workshop he uses in his trade. He bought it for £180,000 and it is worth £300,000 at the date of the gift. They jointly elect for gift hold-over relief. The daughter later sells the workshop for £340,000. Ignore costs and the annual exempt amount. What gain does the daughter make on the sale?",
+  "options": [
+   "£220,000.",
+   "£160,000.",
+   "£120,000.",
+   "£40,000.",
+   "£340,000."
+  ],
+  "correct_index": 1,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.18",
+  "chapter": "BUS7.18",
+  "explanation": "The father's gain of £120,000 is held over and taken off the daughter's acquisition cost. Her base cost is £300,000 less £120,000, which is £180,000. Her gain is £340,000 less £180,000. She is taxed on her own increase in value (£40,000) and on her father's deferred gain (£120,000). (Manual 7.18.4.2)"
+ },
+ {
+  "id": "BUS7.18-10",
+  "question_text": "On 10 June 2026 a woman completes the sale of a residential flat in England that she had let as an investment. On 1 July 2026 she sells a painting. Both sales give rise to Capital Gains Tax. She lives in the UK. When must the tax be paid?",
+  "options": [
+   "On the flat within 60 days of completion, and on the painting by 31 January 2027.",
+   "On both by 31 January 2028.",
+   "On both by two equal payments on 31 January 2027 and 31 July 2027.",
+   "On the flat within 60 days of completion, and on the painting by 31 January 2028.",
+   "On both within 60 days of completion of each sale."
+  ],
+  "correct_index": 3,
+  "subject": "Business Law and Practice",
+  "paper": "FLK1",
+  "source": "Generated BUS7.18",
+  "chapter": "BUS7.18",
+  "explanation": "Tax on a disposal of UK residential property must be reported and paid within 60 days of completion. Other gains follow the general rule: payment by 31 January after the end of the tax year. Both sales fall in 2026/27, which ends on 5 April 2027, so tax on the painting is due by 31 January 2028. Payments on account apply to Income Tax and not to Capital Gains Tax. (Manual 7.18.5.4)"
+ },
+ {
+  "id": "DISP8.8-1",
+  "question_text": "A claimant sues for the price of goods. In its defence the defendant says that, in a telephone call, the claimant's sales manager agreed that payment could be postponed for six months. The sales manager denies this in a witness statement. There are no documents recording the call. The claimant applies for summary judgment. What is the most likely outcome?",
+  "options": [
+   "The application will be granted, because the defendant has no document to support its account.",
+   "The application will be dismissed, because only a defendant can apply for summary judgment on disputed facts.",
+   "The application will be adjourned, so that both witnesses can be cross-examined at the hearing.",
+   "The application will be dismissed, because the dispute depends on oral evidence that should be tested at trial.",
+   "The application will be granted, if the judge finds the sales manager's statement more credible."
+  ],
+  "correct_index": 3,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.8",
+  "chapter": "DISP8.8",
+  "explanation": "Summary judgment needs two things: the respondent has no real prospect of success, and there is no other compelling reason for a trial. The hearing is not a mini-trial and there is no live evidence. The judge cannot choose between two credible accounts on paper, so a case that turns on who said what in a call should go to trial. (Manual 8.8.3.1)"
+ },
+ {
+  "id": "DISP8.8-2",
+  "question_text": "A defendant has been served with an application for summary judgment. The hearing is fixed for Friday 26 June. The court has given no special directions. The defendant wants to rely on a witness statement in response. What is the time limit for filing and serving it?",
+  "options": [
+   "At least 3 clear days before the hearing.",
+   "At least 7 days before the hearing.",
+   "At least 14 days before the hearing.",
+   "At least 24 hours before the hearing.",
+   "At least 3 days before the hearing."
+  ],
+  "correct_index": 1,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.8",
+  "chapter": "DISP8.8",
+  "explanation": "There are three time limits for summary judgment. The applicant gives at least 14 days' notice of the hearing. The respondent's evidence is due at least 7 days before it. The applicant's evidence in reply is due at least 3 days before it. The general period of 3 clear days is for serving an ordinary application, and 24 hours is the limit for statements of costs. (Manual 8.8.3.1)"
+ },
+ {
+  "id": "DISP8.8-3",
+  "question_text": "A claimant has served its claim form and particulars of claim. The defendant has not yet filed an acknowledgment of service or a defence, and the time for doing so has not expired. The claimant believes there is no defence and wants to apply for summary judgment immediately. What is the best advice?",
+  "options": [
+   "The claimant cannot apply until the case management conference.",
+   "The claimant can apply at this stage without permission, but the defendant must still serve a defence on time.",
+   "The claimant needs the court's permission to apply at this stage.",
+   "The claimant cannot apply until disclosure has taken place.",
+   "The claimant can apply at this stage without permission, if it gives 14 days' notice."
+  ],
+  "correct_index": 2,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.8",
+  "chapter": "DISP8.8",
+  "explanation": "A claimant needs permission to apply for summary judgment before the defendant has filed an acknowledgment of service or a defence. If an application is made before a defence is filed, the defendant's time for serving the defence is extended until after the hearing. Applications should be made early, so there is no need to wait for disclosure. (Manual 8.8.3.1)"
+ },
+ {
+  "id": "DISP8.8-4",
+  "question_text": "On a claimant's application for summary judgment, the judge concludes that the defence is not hopeless but that it is improbable that it will succeed. Which order is the judge most likely to make?",
+  "options": [
+   "Judgment for the claimant, with permission for the defendant to apply to set it aside.",
+   "An order striking out the defence as an abuse of process.",
+   "An order for security for costs against the claimant.",
+   "A conditional order, such as requiring the defendant to pay money into court.",
+   "Judgment for the claimant, because the defence will probably fail."
+  ],
+  "correct_index": 3,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.8",
+  "chapter": "DISP8.8",
+  "explanation": "Summary judgment requires that the respondent has no real prospect of success. An improbable defence can still have a real prospect, so judgment is not available. The court can mark its doubts with a conditional order, which lets the defence go on subject to terms such as a payment into court. (Manual 8.8.3.1)"
+ },
+ {
+  "id": "DISP8.8-5",
+  "question_text": "A client has a strong claim for breach of contract against a company in England. The client has evidence that the company is moving its money to accounts abroad so that any judgment will be unpaid. The client wants a freezing order. Which of the following best describes how the application should be made?",
+  "options": [
+   "On 3 clear days' notice, supported by an affidavit and with an undertaking in damages.",
+   "Without notice, supported by an affidavit, but only after the claim form has been served.",
+   "On 14 days' notice, supported by a witness statement.",
+   "Without notice, supported by a witness statement and with an undertaking in damages.",
+   "Without notice, supported by an affidavit and with an undertaking in damages."
+  ],
+  "correct_index": 4,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.8",
+  "chapter": "DISP8.8",
+  "explanation": "Notice would give the company the chance to move its assets, so freezing orders are normally sought without notice and before the claim form is served. The evidence must be on affidavit, since a witness statement is not enough. The applicant has to give a cross-undertaking in damages and must make full and frank disclosure. (Manual 8.8.3.4)"
+ },
+ {
+  "id": "DISP8.8-6",
+  "question_text": "A man who lives in Leeds has brought a claim against a company. The company's solicitor has learned that the man has large debts and no assets. The company is worried that it will not recover its costs if it wins. It wants to apply for security for costs on the basis of the man's financial position. What is the best advice?",
+  "options": [
+   "The application will fail, because the poverty of an individual claimant is not a ground for security.",
+   "The application will succeed, because there is reason to believe that he cannot pay the costs.",
+   "The application will succeed, provided the court considers it just to make the order.",
+   "The application will fail, because security is available only against claimants resident abroad.",
+   "The application will fail, because only a claimant can apply for security for costs."
+  ],
+  "correct_index": 0,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.8",
+  "chapter": "DISP8.8",
+  "explanation": "Inability to pay is a ground only where the claimant is a company or other body, never where the claimant is an individual. The man lives within the jurisdiction, so the residence ground is not available either. The court considers whether an order would be just only once a ground is made out. It is defendants, not claimants, who apply for security. (Manual 8.8.3.5)"
+ },
+ {
+  "id": "DISP8.8-7",
+  "question_text": "A small company sues a customer for a large unpaid invoice. The customer applies for security for costs and shows that the company would be unable to pay the customer's costs if ordered to do so. The company shows that it is short of money because the customer has not paid the invoice. The claim appears genuine. How should the court approach the application?",
+  "options": [
+   "The court has a discretion, and the cause of the company's poverty is relevant.",
+   "The court must refuse the order, because the claim appears to be genuine.",
+   "The court has a discretion, but may consider only the amount of the customer's likely costs.",
+   "The court must refuse the order, because the company is resident in the jurisdiction.",
+   "The court must make the order, because the ground of inability to pay has been established."
+  ],
+  "correct_index": 0,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.8",
+  "chapter": "DISP8.8",
+  "explanation": "Proving a ground is only the first step. The court must also be satisfied that it is just to make the order in all the circumstances. Relevant matters include whether the claim is genuine, whether the application is being used to stifle it, delay, and whether the defendant's own conduct caused the claimant's lack of money. (Manual 8.8.3.5)"
+ },
+ {
+  "id": "DISP8.8-8",
+  "question_text": "A claimant was injured in an accident at work. The employer has admitted liability but says that the claimant was partly to blame. Damages are likely to be about £200,000 before any reduction. The claimant applies for an interim payment. Which of the following best describes the court's power?",
+  "options": [
+   "It cannot order an interim payment unless the claimant has first obtained judgment.",
+   "It cannot order an interim payment until contributory negligence has been decided.",
+   "It may order payment of the full £200,000, because liability has been admitted.",
+   "It may order payment of no more than a reasonable proportion of the likely final judgment, taking contributory negligence into account.",
+   "It may order payment of a reasonable proportion of £200,000, and must leave contributory negligence to the trial."
+  ],
+  "correct_index": 3,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.8",
+  "chapter": "DISP8.8",
+  "explanation": "An admission of liability is one of the conditions that allow an interim payment, so judgment is not needed. The amount must not be more than a reasonable proportion of the likely final judgment, and the court must take account of contributory negligence and any set-off or counterclaim. (Manual 8.8.3.3)"
+ },
+ {
+  "id": "DISP8.8-9",
+  "question_text": "A retailer applies for an interim injunction to stop a competitor using a particular type of packaging until trial. The court is satisfied that there is a serious question to be tried. The retailer's losses before trial would be easy to calculate and the competitor is a large and solvent company. What is the court most likely to decide?",
+  "options": [
+   "To grant the injunction, because it would preserve the status quo.",
+   "To refuse the injunction, because an interim injunction can be granted only after proceedings are issued.",
+   "To refuse the injunction, because damages would be an adequate remedy for the retailer.",
+   "To refuse the injunction, because the retailer has not shown a high degree of assurance that it will win at trial.",
+   "To grant the injunction, because there is a serious question to be tried."
+  ],
+  "correct_index": 2,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.8",
+  "chapter": "DISP8.8",
+  "explanation": "Under American Cyanamid, once there is a serious question to be tried the court asks whether damages would compensate the applicant and whether the respondent could pay them. If the answer to both is yes, no injunction is granted and the court does not reach the status quo. The high degree of assurance test is for mandatory injunctions. (Manual 8.8.3.4)"
+ },
+ {
+  "id": "DISP8.8-10",
+  "question_text": "A claimant obtains an interim injunction without notice to the defendant. At the return hearing it emerges that the claimant's solicitor knew of a letter that weakened the claimant's case and did not mention it to the judge. What is the most likely consequence?",
+  "options": [
+   "None, because the defendant can now put the letter before the court.",
+   "The claim will be struck out automatically, because the claimant has breached a court rule.",
+   "None, unless the defendant proves that the claimant acted dishonestly.",
+   "The injunction may be set aside, because the claimant did not give full and frank disclosure.",
+   "None, because an applicant need only disclose documents that support the application."
+  ],
+  "correct_index": 3,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.8",
+  "chapter": "DISP8.8",
+  "explanation": "When the other side is absent, the applicant must tell the judge about everything material, including points against its own case. A failure to do so is serious. It can lead to the order being set aside and to other sanctions, and the duty does not depend on dishonesty. There is no automatic strike out. (Manual 8.8.2.1)"
+ },
+ {
+  "id": "DISP8.9-1",
+  "question_text": "A claimant issues a claim in 2026 for £29,000, a figure which includes £2,500 of interest. In its defence the defendant admits that it owes £4,000 and disputes the rest. The trial would last one day and each party would call one expert. To which track is the claim most likely to be allocated?",
+  "options": [
+   "The small claims track, because part of the claim has been admitted.",
+   "The fast track, because the amount in dispute is £22,500.",
+   "The multi-track, because expert evidence is required.",
+   "The intermediate track, because the amount in dispute is £25,000 or more.",
+   "The intermediate track, because the claim is for £29,000."
+  ],
+  "correct_index": 1,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.9",
+  "chapter": "DISP8.9",
+  "explanation": "When working out financial value the court ignores interest and any amount that is not in dispute. £29,000 less £2,500 less £4,000 leaves £22,500. That is between £10,000 and £25,000, and the claim meets the other fast track criteria of a one day trial and limited expert evidence. (Manual 8.9.4)"
+ },
+ {
+  "id": "DISP8.9-2",
+  "question_text": "A patient issues a clinical negligence claim in 2026 against a private hospital. The claim is valued at £45,000. The hospital denies both breach of duty and causation. To which track will the claim be allocated?",
+  "options": [
+   "The multi-track, but only if the parties agree.",
+   "The multi-track, because of the type of claim.",
+   "The fast track, because it is a personal injury claim.",
+   "The intermediate track, because of the value of the claim.",
+   "The intermediate track, unless the trial will last more than three days."
+  ],
+  "correct_index": 1,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.9",
+  "chapter": "DISP8.9",
+  "explanation": "Some claims go to the multi-track whatever their value. Clinical negligence is one of them, unless breach and causation are fully admitted. Here both are denied, so the claim does not go to the intermediate track even though its value falls between £25,000 and £100,000. (Manual 8.9.4)"
+ },
+ {
+  "id": "DISP8.9-3",
+  "question_text": "A company issues a breach of contract claim in 2026 for £60,000. The facts are moderately complex. Each side proposes to call two experts and the trial is estimated to last three days. To which track is the claim most likely to be allocated?",
+  "options": [
+   "The multi-track, because each side will call two experts.",
+   "The multi-track, because the trial will last more than one day.",
+   "The fast track.",
+   "The small claims track.",
+   "The intermediate track."
+  ],
+  "correct_index": 4,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.9",
+  "chapter": "DISP8.9",
+  "explanation": "The intermediate track is for claims of more than £25,000 and up to £100,000 where the trial should last no longer than three days and oral expert evidence is likely to be limited to two experts for each party. This claim is within every limit. The one day trial limit belongs to the fast track. (Manual 8.9.4)"
+ },
+ {
+  "id": "DISP8.9-4",
+  "question_text": "A multi-track claim is worth £400,000. The claimant's solicitor fails to file a costs budget by the deadline. The claimant does not obtain relief from sanctions. What is the consequence for the claimant?",
+  "options": [
+   "The claimant must pay the defendant's costs whatever the outcome of the claim.",
+   "The claimant's costs will be decided by detailed assessment without any budget.",
+   "The claim is automatically struck out.",
+   "The claimant is treated as having filed a budget limited to the applicable court fees.",
+   "The claimant is treated as having agreed the defendant's costs budget as its own."
+  ],
+  "correct_index": 3,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.9",
+  "chapter": "DISP8.9",
+  "explanation": "A party that fails to file a budget on time is treated as having filed one made up only of the applicable court fees, unless the court orders otherwise. The effect is that a party can win at trial and still be unable to recover nearly all of its future legal costs. (Manual 8.9.7.5)"
+ },
+ {
+  "id": "DISP8.9-5",
+  "question_text": "A solicitor acts for the claimant in a multi-track claim worth £150,000. The first costs and case management conference has been listed. The court has made no special order about costs budgets. When must the claimant file and exchange its costs budget?",
+  "options": [
+   "No later than 21 days before the conference.",
+   "With the directions questionnaire.",
+   "No later than 14 days before the conference.",
+   "At the conference itself.",
+   "No later than 7 days before the conference."
+  ],
+  "correct_index": 0,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.9",
+  "chapter": "DISP8.9",
+  "explanation": "Where the claim is worth £50,000 or more, budgets are due 21 days before the first case management conference. They are filed with the directions questionnaire only if the claim is worth less than £50,000. The 7 day limit applies to the budget discussion report, and the 14 day limit applies to the disclosure report. (Manual 8.9.7.5)"
+ },
+ {
+  "id": "DISP8.9-6",
+  "question_text": "A court order requires the parties to exchange witness statements by 4 May. The rules provide that a party who misses the deadline cannot call the witness without permission. On 28 April the claimant's solicitor asks the defendant's solicitor for more time. The trial is six months away. What can the parties do?",
+  "options": [
+   "Nothing by agreement, because the claimant must apply for relief from sanctions.",
+   "Agree in writing to extend the deadline by up to 28 days, provided no hearing date is put at risk.",
+   "Agree orally to extend the deadline by up to 28 days, provided the court is told afterwards.",
+   "Nothing by agreement, because a deadline in a court order can be changed only by the court.",
+   "Agree in writing to extend the deadline by any period, provided no hearing date is put at risk."
+  ],
+  "correct_index": 1,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.9",
+  "chapter": "DISP8.9",
+  "explanation": "Where a rule or order sets a sanction for missing a deadline, the parties can still agree in writing beforehand to extend it by up to 28 days if no hearing date is put at risk. A longer extension needs the court's approval, for example through a consent order. Relief from sanctions is needed only after a deadline has been missed. (Manual 8.9.9.1)"
+ },
+ {
+  "id": "DISP8.9-7",
+  "question_text": "Because of a computer fault, a claimant serves its witness statements 45 minutes after the deadline set by the court. The trial date is not affected and the defendant has suffered no prejudice. The defendant refuses to agree to the late service. The claimant promptly applies for relief from sanctions. What is the most likely outcome?",
+  "options": [
+   "Relief will be granted, and the defendant may be penalised in costs for opposing it.",
+   "Relief will be granted, but the claimant will be limited to recovering its court fees.",
+   "Relief is unnecessary, because the delay was shorter than one day.",
+   "Relief will be refused, because court deadlines must be strictly complied with.",
+   "Relief will be refused, because a computer fault can never be a good reason for a breach."
+  ],
+  "correct_index": 0,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.9",
+  "chapter": "DISP8.9",
+  "explanation": "Under Denton the court first asks whether the breach was serious or significant. A delay of minutes which affects neither the trial nor the other side is not, so relief will usually be granted. Parties are expected not to take opportunistic points about minor breaches, and an unreasonable refusal to agree can lead to an adverse costs order. (Manual 8.9.9.2)"
+ },
+ {
+  "id": "DISP8.9-8",
+  "question_text": "A defendant serves its expert report seven weeks late. As a result the trial date is lost. The defendant's solicitor explains that he had too much work. The defendant applies for relief from sanctions so that it can rely on the report. What is the most likely outcome?",
+  "options": [
+   "Relief will be refused, because the breach was serious and there was no good reason for it.",
+   "Relief will be granted, because the report is important to the defendant's case.",
+   "Relief will be refused, because relief can never be granted once a trial date has been lost.",
+   "Relief will be granted, provided that the defendant pays the claimant's costs of the application.",
+   "Relief will be granted, because the breach was the solicitor's fault and not the defendant's."
+  ],
+  "correct_index": 0,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.9",
+  "chapter": "DISP8.9",
+  "explanation": "The breach is serious because it caused the loss of the trial date. Pressure of work is not a good reason. At the third stage the court looks at all the circumstances, giving weight to efficient litigation and to compliance with orders, and here these point against relief. The loss of a trial date is not an absolute bar, but it weighs heavily. (Manual 8.9.9.2)"
+ },
+ {
+  "id": "DISP8.9-9",
+  "question_text": "In a contract dispute the claimant is willing to mediate. The defendant refuses and gives no reason. The claimant asks the court to stay the proceedings and order the parties to mediate. Which of the following best describes the court's power?",
+  "options": [
+   "The court cannot order mediation, but must refuse the defendant its costs if it wins.",
+   "The court can order the parties to mediate, if that is a proportionate step.",
+   "The court can encourage mediation, but cannot order it unless both parties agree.",
+   "The court must order mediation, because the overriding objective requires it in every case.",
+   "The court can order mediation only in claims allocated to the small claims track."
+  ],
+  "correct_index": 1,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.9",
+  "chapter": "DISP8.9",
+  "explanation": "In Churchill v Merthyr Tydfil the Court of Appeal held that a court can stay proceedings and order the parties to engage in alternative dispute resolution without their agreement. The order must be proportionate and must leave intact the right to a judicial hearing. The power is now in the court's general case management powers. It is a discretion, not a duty. (Manual 8.9.2)"
+ },
+ {
+  "id": "DISP8.9-10",
+  "question_text": "In a county court claim for a specified sum of money, the claimant does not file its directions questionnaire by the date in the notice of proposed allocation. The court serves a notice requiring the claimant to file it within 7 days. The claimant again fails to do so. What is the consequence?",
+  "options": [
+   "The court will list a hearing to consider whether to strike out the claim.",
+   "The claim is struck out without any further order.",
+   "The claim is allocated to the track proposed in the notice.",
+   "The claim is stayed for one month to allow settlement.",
+   "The defendant may enter default judgment against the claimant."
+  ],
+  "correct_index": 1,
+  "subject": "Dispute Resolution",
+  "paper": "FLK1",
+  "source": "Generated DISP8.9",
+  "chapter": "DISP8.9",
+  "explanation": "For county court money claims the rules provide an automatic sanction. If the questionnaire is not filed within 7 days of the court's further notice, the party's statement of case is struck out without further order. In other claims the court decides what to do and may give directions, list a case management conference or strike out. (Manual 8.9.5)"
+ },
+ {
+  "id": "CRMP9.5-1",
+  "question_text": "A solicitor with higher rights of audience is defending a man charged with murder in the Crown Court. The trial judge is a High Court judge. How should the solicitor address the judge in court?",
+  "options": [
+   "My Lord or My Lady.",
+   "Your Worship.",
+   "Judge.",
+   "Your Honour.",
+   "Sir or Madam."
+  ],
+  "correct_index": 0,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.5",
+  "chapter": "CRMP9.5",
+  "explanation": "The form of address depends on the judge, not on the court building. A High Court judge is My Lord or My Lady, including when sitting in the Crown Court. A circuit judge in the Crown Court is Your Honour, a district judge in the magistrates' court is Judge, and magistrates are Your Worships or Sir or Madam. (Manual 9.5.2.7)"
+ },
+ {
+  "id": "CRMP9.5-2",
+  "question_text": "At a Crown Court trial for robbery the only evidence against the defendant is that of the victim. In cross-examination the victim admits to one inconsistency about what the robber was wearing but remains firm that it was the defendant, whom she has known for years. The defence submits that there is no case to answer. What is the judge most likely to decide?",
+  "options": [
+   "To accept the submission, because there is only one prosecution witness.",
+   "To leave it to the jury to decide whether there is a case to answer.",
+   "To reject the submission, because the credibility of the victim is a matter for the jury.",
+   "To accept the submission, because there is an inconsistency in the prosecution evidence.",
+   "To reject the submission, because it can be made only after the defendant has given evidence."
+  ],
+  "correct_index": 2,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.5",
+  "chapter": "CRMP9.5",
+  "explanation": "Under Galbraith the judge asks whether there is evidence of the offence and, if so, whether that evidence taken at its highest could properly lead a jury to convict. The judge does not decide whether a witness is telling the truth. Clear evidence from a witness who knows the defendant passes the test despite one inconsistency. (Manual 9.5.3.2)"
+ },
+ {
+  "id": "CRMP9.5-3",
+  "question_text": "In a Crown Court trial the defence wants to submit that there is no case to answer. When and how should the submission be made?",
+  "options": [
+   "At the close of the defence case, in the absence of the jury.",
+   "After the closing speeches, before the judge sums up.",
+   "At the close of the prosecution case, in the absence of the jury.",
+   "At the close of the prosecution case, in the presence of the jury.",
+   "After the prosecution opening speech, in the absence of the jury."
+  ],
+  "correct_index": 2,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.5",
+  "chapter": "CRMP9.5",
+  "explanation": "The submission is made once the prosecution has called all its evidence and before the defence case begins. It is argued without the jury, so that the jury is not influenced by the judge's view of the evidence. If it succeeds, the judge directs the jury to acquit on the count concerned. (Manual 9.5.3.2)"
+ },
+ {
+  "id": "CRMP9.5-4",
+  "question_text": "A woman is on trial for assault occasioning actual bodily harm. She accepts that she punched the complainant but says that he attacked her first and that she acted in self-defence. She gives evidence to that effect. Which of the following best describes the burden and standard of proof on self-defence?",
+  "options": [
+   "The prosecution must prove beyond reasonable doubt that she did not act in self-defence.",
+   "The woman must prove on the balance of probabilities that she acted in self-defence.",
+   "The prosecution must prove on the balance of probabilities that she did not act in self-defence.",
+   "The woman must prove beyond reasonable doubt that she acted in self-defence.",
+   "The prosecution need not deal with self-defence, because the woman admits the punch."
+  ],
+  "correct_index": 0,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.5",
+  "chapter": "CRMP9.5",
+  "explanation": "For self-defence the defendant has only an evidential burden, which means raising enough evidence to put the issue before the jury. She did that by giving evidence. The legal burden stays with the prosecution, which must disprove self-defence beyond reasonable doubt. (Manual 9.5.2.5)"
+ },
+ {
+  "id": "CRMP9.5-5",
+  "question_text": "A chef is stopped in the street and found to have a kitchen knife in his bag. He is charged with having a bladed article in a public place. He accepts that he had the knife but says that he was taking it to work. Which of the following best describes the burden and standard of proof on this defence?",
+  "options": [
+   "The prosecution must prove on the balance of probabilities that he had no good reason for having the knife.",
+   "The chef must prove beyond reasonable doubt that he had a good reason for having the knife.",
+   "The chef must prove on the balance of probabilities that he had a good reason for having the knife.",
+   "The chef must raise some evidence of a good reason, which the prosecution must disprove beyond reasonable doubt.",
+   "The prosecution must prove beyond reasonable doubt that he had no good reason for having the knife."
+  ],
+  "correct_index": 2,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.5",
+  "chapter": "CRMP9.5",
+  "explanation": "This is one of the statutory defences that place the legal burden on the defendant. Whenever a defendant has a legal burden, the standard is the balance of probabilities. The prosecution must still prove beyond reasonable doubt that he had a bladed article in a public place. Self-defence works differently, because there the defendant has only to raise the issue. (Manual 9.5.2.5)"
+ },
+ {
+  "id": "CRMP9.5-6",
+  "question_text": "A man of 45 with no previous convictions or other misconduct is on trial for theft. He made no comment in his police interview, made no other statement before trial and does not give evidence. What good character direction should the judge give?",
+  "options": [
+   "A direction on both credibility and propensity.",
+   "A direction on credibility only.",
+   "No direction, because he has not given evidence.",
+   "A direction on propensity only.",
+   "No direction, because he has not proved his good character."
+  ],
+  "correct_index": 3,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.5",
+  "chapter": "CRMP9.5",
+  "explanation": "He has absolute good character. The propensity limb, that he is less likely to have committed the offence, is given whether or not a defendant testifies. The credibility limb is given only if there is something from the defendant to believe, either evidence at trial or a pre-trial statement. Here there is nothing. A defendant need not prove positive good character. (Manual 9.5.3.6)"
+ },
+ {
+  "id": "CRMP9.5-7",
+  "question_text": "A woman aged 50 is on trial for fraud. Her only previous conviction is for a minor public order offence when she was 19. She gives evidence denying the fraud. Her advocate asks the judge to treat her as a person of good character. Which of the following best describes the position?",
+  "options": [
+   "The judge must treat her as being of absolute good character, because the conviction is old.",
+   "The judge must treat her as being of effective good character, because the conviction is irrelevant.",
+   "The judge has a discretion to treat her as being of effective good character.",
+   "The judge cannot give any good character direction, because she has a previous conviction.",
+   "The jury must decide whether she is to be treated as being of good character."
+  ],
+  "correct_index": 2,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.5",
+  "chapter": "CRMP9.5",
+  "explanation": "Absolute good character requires no previous convictions. A person whose convictions are old, minor or irrelevant to the charge may be treated as being of effective good character, but the judge decides and is not obliged to do so. It is a question for the judge and not for the jury. If the judge does treat her in that way, she receives the full direction. (Manual 9.5.3.6)"
+ },
+ {
+  "id": "CRMP9.5-8",
+  "question_text": "A client is charged with burglary. Before trial he tells his solicitor that he committed the burglary but that he wants to plead not guilty because the only eyewitness saw him briefly at night. What should the solicitor do?",
+  "options": [
+   "Cease to act immediately, because a solicitor cannot act for a client who has admitted guilt.",
+   "Continue to act and put to the eyewitness that she is mistaken because the client was elsewhere.",
+   "Continue to act and call the client's brother to say that the client was at home at the time.",
+   "Continue to act and test the eyewitness's evidence, without suggesting that someone else was the burglar.",
+   "Tell the court of the client's admission, because of the duty not to mislead the court."
+  ],
+  "correct_index": 3,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.5",
+  "chapter": "CRMP9.5",
+  "explanation": "A solicitor can go on acting on a not guilty plea after a private admission, because the prosecution has to prove its case. The solicitor may test the evidence, for example on light, distance and time. The solicitor cannot put forward a positive case known to be untrue, such as an alibi. The admission is confidential, so the solicitor must not reveal it. (Manual 9.5.5.1)"
+ },
+ {
+  "id": "CRMP9.5-9",
+  "question_text": "During a Crown Court trial one juror falls ill and is discharged, leaving 11 jurors. The jury has been deliberating for over three hours and cannot reach a unanimous verdict. The judge gives a majority direction. What is the minimum number of jurors who must agree for a guilty verdict?",
+  "options": [
+   "11.",
+   "9.",
+   "10.",
+   "6.",
+   "8."
+  ],
+  "correct_index": 2,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.5",
+  "chapter": "CRMP9.5",
+  "explanation": "With a full jury of 12, a majority verdict needs at least 10 jurors, so 11 to 1 or 10 to 2. With 11 jurors it must be 10 to 1. With 10 jurors it must be 9 to 1. A 9 to 2 split is therefore not enough. The judge can accept a majority only after at least two hours of deliberation, or longer if the case requires it. (Manual 9.5.3.7)"
+ },
+ {
+  "id": "CRMP9.5-10",
+  "question_text": "At a Crown Court trial the defence will call three witnesses: the defendant, an eyewitness and an expert. When should the defendant normally give evidence?",
+  "options": [
+   "Before the close of the prosecution case, so that the prosecution can respond.",
+   "After the eyewitness but before the expert.",
+   "In whatever order the defence advocate prefers.",
+   "Before the other defence witnesses.",
+   "After the other defence witnesses, so that he can respond to what they say."
+  ],
+  "correct_index": 3,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.5",
+  "chapter": "CRMP9.5",
+  "explanation": "If the defendant chooses to give evidence, his testimony should come before that of any other defence witness. Otherwise he would be able to shape his account after hearing the others, since he is in court throughout the trial. (Manual 9.5.3.3)"
+ },
+ {
+  "id": "CRMP9.12-1",
+  "question_text": "A boy aged 16 and a man aged 19 are jointly charged with burglary. Both are charged on the same day and both have said that they will plead not guilty. In which court will the boy first appear?",
+  "options": [
+   "The adult magistrates' court, together with the man.",
+   "The youth court, separately from the man.",
+   "The youth court, together with the man.",
+   "The Crown Court, together with the man.",
+   "The adult magistrates' court, separately from the man."
+  ],
+  "correct_index": 0,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.12",
+  "chapter": "CRMP9.12",
+  "explanation": "Someone under 18 who is charged alone, or only with others under 18, starts in the youth court. A youth who is jointly charged with an adult starts in the adult magistrates' court with the adult. That court then decides where the youth will be tried. (Manual 9.12.5)"
+ },
+ {
+  "id": "CRMP9.12-2",
+  "question_text": "A girl aged 15 and a man aged 25 are jointly charged with theft. They appear in the adult magistrates' court. The man pleads guilty and the girl pleads not guilty. How may the court deal with the girl's trial?",
+  "options": [
+   "It must send the girl to the Crown Court for trial.",
+   "It must remit the girl to the youth court for trial, because the adult has pleaded guilty.",
+   "It must try the girl itself, because she was jointly charged with an adult.",
+   "It may try the girl itself or remit her to the youth court for trial.",
+   "It must adjourn the girl's trial until the man has been sentenced."
+  ],
+  "correct_index": 3,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.12",
+  "chapter": "CRMP9.12",
+  "explanation": "If both had pleaded not guilty and the man were to be tried summarily, the adult magistrates' court would have to try the girl too. Because the adult has pleaded guilty there will be no joint trial, so the court has a choice: it may try her or remit her to the youth court. (Manual 9.12.5.2)"
+ },
+ {
+  "id": "CRMP9.12-3",
+  "question_text": "A boy aged 14 and a man aged 30 are jointly charged with robbery, which is indictable only. The man is sent to the Crown Court for trial. The boy indicates a not guilty plea. The offence is one for which the youth court would have adequate sentencing powers in the boy's case. On what basis will the magistrates decide whether to send the boy to the Crown Court with the man?",
+  "options": [
+   "They have no choice, because a youth charged with an adult must be tried with the adult.",
+   "They have no choice, because a youth must always be tried in the youth court.",
+   "Whether the man agrees to a joint trial.",
+   "Whether the boy elects trial by jury.",
+   "Whether it is in the interests of justice for them to be tried jointly."
+  ],
+  "correct_index": 4,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.12",
+  "chapter": "CRMP9.12",
+  "explanation": "When the adult goes to the Crown Court, the youth is sent too only if the court considers it in the interests of justice for them to be tried together. Relevant factors include whether separate trials would cause inconvenience to witnesses or injustice, the youth's age and maturity, and the part he played. A youth has no right to elect jury trial. (Manual 9.12.5.1)"
+ },
+ {
+  "id": "CRMP9.12-4",
+  "question_text": "A girl aged 16 pleads guilty in the youth court to a single offence of theft from a shop. She has no previous convictions. The court has decided that a discharge, a hospital order and custody are all inappropriate. What sentence must the court impose?",
+  "options": [
+   "A detention and training order.",
+   "A youth rehabilitation order.",
+   "A fine payable by her parents.",
+   "A referral order.",
+   "A reparation order."
+  ],
+  "correct_index": 3,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.12",
+  "chapter": "CRMP9.12",
+  "explanation": "A referral order is compulsory where the offence is imprisonable, the youth pleads guilty, the youth has no previous convictions, and none of a discharge, a hospital order or custody is appropriate. Theft is imprisonable, so all the conditions are met. The order lasts between 3 and 12 months. (Manual 9.12.6.4)"
+ },
+ {
+  "id": "CRMP9.12-5",
+  "question_text": "A boy aged 15 with no previous convictions is charged with one offence of criminal damage. He pleads not guilty and the case is proved against him after a trial in the youth court. His solicitor asks for a referral order. What is the position?",
+  "options": [
+   "A referral order is compulsory, because he has no previous convictions.",
+   "A referral order is not available, because he did not plead guilty to any offence.",
+   "A referral order is available at the court's discretion, because he has no previous convictions.",
+   "A referral order is not available, because only the Crown Court can make one.",
+   "A referral order is not available, because he is under 16."
+  ],
+  "correct_index": 1,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.12",
+  "chapter": "CRMP9.12",
+  "explanation": "A referral order depends on a guilty plea to at least one of the offences before the court. He denied the only offence, so the order cannot be made even though this is his first conviction. If he had faced two charges and admitted one of them, the court would have had a discretion. (Manual 9.12.6.4)"
+ },
+ {
+  "id": "CRMP9.12-6",
+  "question_text": "A boy aged 13 and a girl aged 16 each plead guilty in the youth court to the same serious offence. Neither has any previous convictions, neither is being sentenced for any other offence, and neither is regarded as a persistent offender. The court considers that the custody threshold is passed for both. On whom can it impose a detention and training order?",
+  "options": [
+   "Neither of them.",
+   "Both of them.",
+   "The girl only.",
+   "The girl only, and only if the Crown Court approves the sentence.",
+   "The boy only."
+  ],
+  "correct_index": 2,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.12",
+  "chapter": "CRMP9.12",
+  "explanation": "A detention and training order can be made for a youth aged 15 to 17 without any finding of persistence. For those aged 12 to 14 the youth must be a persistent offender. It is never available below the age of 12. The youth court can make the order itself for up to 24 months. (Manual 9.12.6.7)"
+ },
+ {
+  "id": "CRMP9.12-7",
+  "question_text": "A youth court concludes that, after a trial, the right sentence for a 17 year old would have been a detention and training order of 4 months. However, the youth pleaded guilty at the first opportunity and is entitled to a reduction. How does this affect the court's powers?",
+  "options": [
+   "The court can make a detention and training order for less than 4 months.",
+   "The court cannot make a detention and training order, as the term would be too short.",
+   "The court must commit the youth to the Crown Court for sentence.",
+   "The court must make a detention and training order of 4 months, because that is the minimum.",
+   "The court can make a detention and training order of 4 months and suspend it."
+  ],
+  "correct_index": 1,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.12",
+  "chapter": "CRMP9.12",
+  "explanation": "The minimum length of a detention and training order is 4 months. If credit for the plea takes the term below that, the order is not available and the court must use another sentence, such as a youth rehabilitation order. A detention and training order cannot be suspended. (Manual 9.12.6.7)"
+ },
+ {
+  "id": "CRMP9.12-8",
+  "question_text": "A boy aged 16 is charged alone with robbery, which carries a maximum sentence of life imprisonment for an adult. He has asked to be tried by a jury. How should the youth court decide where he is to be tried?",
+  "options": [
+   "It should keep the case, because a youth charged alone can never be tried in the Crown Court.",
+   "It should send the case to the Crown Court, because robbery is a grave crime.",
+   "It should send the case to the Crown Court, because he has elected trial by jury.",
+   "It should send the case to the Crown Court, because robbery is indictable only for an adult.",
+   "It should keep the case unless a sentence substantially above two years' detention is a realistic possibility."
+  ],
+  "correct_index": 4,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.12",
+  "chapter": "CRMP9.12",
+  "explanation": "Robbery is a grave crime because an adult could receive 14 years or more, but that only gives the youth court power to send the case up. It should do so only if there is a realistic possibility of a sentence substantially above two years, which is beyond its own powers. A youth cannot elect, though the defence can make representations. (Manual 9.12.4.3)"
+ },
+ {
+  "id": "CRMP9.12-9",
+  "question_text": "A girl aged 14 is charged alone with manslaughter. She has no previous convictions and intends to plead not guilty. Where will she be tried?",
+  "options": [
+   "In the youth court, because she is charged alone.",
+   "In the adult magistrates' court, because the youth court cannot hear indictable offences.",
+   "In the Crown Court, because the charge is one of homicide.",
+   "In the youth court, because she has no previous convictions.",
+   "In the youth court, unless it decides that its sentencing powers are inadequate."
+  ],
+  "correct_index": 2,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.12",
+  "chapter": "CRMP9.12",
+  "explanation": "Homicide is an exception to the general rule that youths are tried in the youth court. A youth charged with murder or manslaughter must be sent to the Crown Court at the first opportunity, and the youth court has no decision to make about its powers. For other serious offences the grave crimes procedure applies. (Manual 9.12.4.1)"
+ },
+ {
+  "id": "CRMP9.12-10",
+  "question_text": "A youth court decides to fine a boy aged 14, who lives with his mother. The mother can be found, has the means to pay and there is nothing unreasonable about requiring her to do so. Who will be ordered to pay the fine?",
+  "options": [
+   "The mother, because the court must order a parent to pay where the offender is under 16.",
+   "The boy, unless the mother agrees to pay.",
+   "The boy, because a fine is personal to the offender.",
+   "Either of them, because the court has a free choice whatever the offender's age.",
+   "The mother, but only if she contributed to the offence."
+  ],
+  "correct_index": 0,
+  "subject": "Criminal Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated CRMP9.12",
+  "chapter": "CRMP9.12",
+  "explanation": "Where an offender under 16 is fined, the court must order the parent or guardian to pay. For offenders aged 16 or 17 the court may do so but does not have to. (Manual 9.12.6.8)"
+ },
+ {
+  "id": "CRML5.4-1",
+  "question_text": "A woman lends a man a crowbar. She knows that he intends to use it to commit either a burglary or a robbery that night, but he does not tell her which, or where. She wants to help him because he owes her money. The man uses the crowbar to commit a burglary. Is the woman guilty of burglary as an accomplice?",
+  "options": [
+   "Yes, because burglary was one of the offences she knew he might commit and she intended to help him.",
+   "No, because she was not present when the burglary was committed.",
+   "No, because she did not know where or when the burglary would take place.",
+   "Yes, because anyone who supplies an item used in an offence is liable for that offence.",
+   "No, because she did not know which offence he would commit."
+  ],
+  "correct_index": 0,
+  "subject": "Criminal Liability",
+  "paper": "FLK2",
+  "source": "Generated CRML5.4",
+  "chapter": "CRML5.4",
+  "explanation": "An accomplice must intend to assist and must know the essential matters that make the act an offence. It is enough that the offence committed was one of the types she had in mind. She need not know which one it would be, or the time, place or victim. Supplying an item without that knowledge and intention would not be enough. (Manual 5.4.3.2)"
+ },
+ {
+  "id": "CRML5.4-2",
+  "question_text": "Three people take part in a robbery at a shop. The first threatens the shopkeeper with a knife. While she does so, the second takes the money from the till. The third waits outside in a car to drive them away. All three planned the robbery together. Which of the following best describes how they took part?",
+  "options": [
+   "The first and second are co-principals, and the third is an accomplice.",
+   "The first is the principal, and the second and third are accomplices.",
+   "The second is the principal, and the first and third are accomplices.",
+   "All three are accomplices, because no one person committed the whole offence.",
+   "All three are co-principals, because they planned the robbery together."
+  ],
+  "correct_index": 0,
+  "subject": "Criminal Liability",
+  "paper": "FLK2",
+  "source": "Generated CRML5.4",
+  "chapter": "CRML5.4",
+  "explanation": "A principal is someone who carries out the actus reus. Robbery is made up of stealing and the use or threat of force, and the first and second each performed part of it together. The driver did not perform any of it but intentionally helped, so he is an accomplice. Sharing in the plan does not make someone a principal. (Manual 5.4.2)"
+ },
+ {
+  "id": "CRML5.4-3",
+  "question_text": "Two men agree to burgle a house together. The second man knows that the first sometimes carries a knife and realises that he might use it if they are disturbed. During the burglary the first man stabs the householder with intent to kill, and the householder dies. The jury is sure that the second man foresaw this possibility but not that he intended to assist or encourage it. Is the second man guilty of murder as an accomplice?",
+  "options": [
+   "Yes, because he took part in the burglary during which the killing took place.",
+   "No, because he did not carry out the stabbing.",
+   "Yes, because he foresaw that the first man might intentionally kill or cause serious harm.",
+   "No, because he did not know for certain that the first man had a knife with him.",
+   "No, because foresight is only evidence from which intention to assist or encourage may be inferred."
+  ],
+  "correct_index": 4,
+  "subject": "Criminal Liability",
+  "paper": "FLK2",
+  "source": "Generated CRML5.4",
+  "chapter": "CRML5.4",
+  "explanation": "Since Jogee, foresight that the principal might commit the further offence is not enough by itself. It is evidence that the jury may use when deciding whether the accomplice intended to assist or encourage the offence, with the necessary intent. The jury was not sure of that intention, so he is not guilty of murder. He may be guilty of manslaughter. (Manual 5.4.3.2)"
+ },
+ {
+  "id": "CRML5.4-4",
+  "question_text": "A man is walking home with a friend when the friend, without warning, attacks a stranger. The man stands and watches. He says nothing and does nothing. He is charged as an accomplice to the assault. What must the prosecution prove, in addition to his presence, for him to be convicted?",
+  "options": [
+   "That his presence in fact encouraged the friend and that he intended it to do so.",
+   "That he knew that the friend was committing an offence.",
+   "That the friend would not have committed the assault if he had not been there.",
+   "That he failed to take reasonable steps to stop the friend.",
+   "That he and the friend had agreed in advance to commit the assault."
+  ],
+  "correct_index": 0,
+  "subject": "Criminal Liability",
+  "paper": "FLK2",
+  "source": "Generated CRML5.4",
+  "chapter": "CRML5.4",
+  "explanation": "Mere presence is not necessarily enough, even with knowledge that an offence is taking place. There must be actual assistance or encouragement, and an intention to assist or encourage. The prosecution need not prove a prior agreement, nor that the offence would not have happened without him. There is no general duty to intervene. (Manual 5.4.3.1)"
+ },
+ {
+  "id": "CRML5.4-5",
+  "question_text": "A woman tells her neighbour's son, aged 8, that a bicycle outside a shop belongs to her and asks him to bring it to her. The boy believes her and does so. The bicycle belongs to a stranger and the woman intends to keep it. Which of the following best describes criminal liability for theft?",
+  "options": [
+   "The woman is guilty as principal, because she used the boy as an innocent agent.",
+   "The woman is not guilty, because no one committed the offence of theft.",
+   "The woman and the boy are guilty as co-principals.",
+   "The woman is not guilty, because she did not take the bicycle herself.",
+   "The woman is guilty as an accomplice, because the boy took the bicycle."
+  ],
+  "correct_index": 0,
+  "subject": "Criminal Liability",
+  "paper": "FLK2",
+  "source": "Generated CRML5.4",
+  "chapter": "CRML5.4",
+  "explanation": "A person who causes the actus reus through someone who is not criminally responsible is treated as the principal. The boy is below the age of criminal responsibility and in any event was not dishonest, so he is an innocent agent. The woman has the mens rea and is liable as if she had taken the bicycle herself. (Manual 5.4.2)"
+ },
+ {
+  "id": "CRML5.4-6",
+  "question_text": "During an argument a man stabs another man in the leg. The victim survives. The man admits that he intended to cause really serious harm, but the jury accepts that he did not intend to kill. Can he be convicted of attempted murder?",
+  "options": [
+   "Yes, provided that he foresaw death as a possible result.",
+   "No, because the victim did not suffer a life-threatening injury.",
+   "Yes, because he did an act that was more than merely preparatory.",
+   "No, because attempted murder requires an intention to kill.",
+   "Yes, because an intention to cause serious harm is enough for murder."
+  ],
+  "correct_index": 3,
+  "subject": "Criminal Liability",
+  "paper": "FLK2",
+  "source": "Generated CRML5.4",
+  "chapter": "CRML5.4",
+  "explanation": "The mens rea for an attempt is an intention to bring about the actus reus of the full offence. The actus reus of murder is a killing, so only an intention to kill is enough. An intention to cause serious harm would support murder if the victim had died, but does not support attempted murder. He may be guilty of an offence of wounding or grievous bodily harm with intent. (Manual 5.4.4.2)"
+ },
+ {
+  "id": "CRML5.4-7",
+  "question_text": "A man agrees to bring a suitcase into the country in return for money. He believes that it contains cocaine. When he is arrested at the airport the packets are found to contain only talcum powder. Can he be convicted of attempting to be knowingly concerned in the illegal importation of a controlled drug?",
+  "options": [
+   "No, because it was impossible for him to commit the full offence.",
+   "Yes, because importing any concealed powder is an offence.",
+   "Yes, because he is judged on the facts as he believed them to be.",
+   "No, because his acts were merely preparatory.",
+   "No, because he had no controlled drug in his possession."
+  ],
+  "correct_index": 2,
+  "subject": "Criminal Liability",
+  "paper": "FLK2",
+  "source": "Generated CRML5.4",
+  "chapter": "CRML5.4",
+  "explanation": "Impossibility is no defence to an attempt. If the facts had been as the defendant believed, his acts would have amounted to the offence, and he intended to commit it. Carrying the suitcase through the airport is well beyond preparation. He cannot be guilty of the full offence, because there were no drugs. (Manual 5.4.4.3)"
+ },
+ {
+  "id": "CRML5.4-8",
+  "question_text": "A man plans to rob a post office. He goes there with an imitation gun and a threatening note in his pocket. He walks up and down the street outside. Before he reaches the door he is arrested by the police. Is he likely to be guilty of attempted robbery?",
+  "options": [
+   "No, because he had not yet threatened anyone, which is the last act needed for the offence.",
+   "No, because the gun was only an imitation.",
+   "Yes, because he intended to commit robbery and had the equipment to do it.",
+   "No, because he has not gone beyond acts that are merely preparatory.",
+   "Yes, because he had travelled to the place where the robbery was to happen."
+  ],
+  "correct_index": 3,
+  "subject": "Criminal Liability",
+  "paper": "FLK2",
+  "source": "Generated CRML5.4",
+  "chapter": "CRML5.4",
+  "explanation": "An attempt requires an act that is more than merely preparatory. A person who has equipped himself and gone to the area, but has not entered the place or begun to confront anyone, has usually not embarked on the crime itself. The defendant need not have reached the last act before the full offence, so that is not the test. Intention alone is not enough. (Manual 5.4.4.1)"
+ },
+ {
+  "id": "CRML5.4-9",
+  "question_text": "A security guard gives a gang the alarm code for a warehouse and agrees to act as lookout on the night of the planned burglary. He changes his mind and simply does not turn up. He tells no one. The gang uses the code and commits the burglary. Is the guard guilty of burglary as an accomplice?",
+  "options": [
+   "Yes, because he did not clearly communicate his withdrawal to the gang.",
+   "No, because he withdrew before the burglary was committed.",
+   "Yes, because a person can never withdraw once assistance has been given.",
+   "No, because the gang would have carried on without a lookout.",
+   "No, because he was not present at the burglary."
+  ],
+  "correct_index": 0,
+  "subject": "Criminal Liability",
+  "paper": "FLK2",
+  "source": "Generated CRML5.4",
+  "chapter": "CRML5.4",
+  "explanation": "He assisted by supplying the code. To escape liability he had to withdraw effectively before the offence was completed, which for a planned offence means at least clearly telling the others. Having already given them the code, he might have needed to do more than that. Not turning up is not enough. Withdrawal without communication is considered only where the violence is spontaneous and there is no real chance to communicate. (Manual 5.4.3.3)"
+ },
+ {
+  "id": "CRML5.4-10",
+  "question_text": "A man gets into a neighbour's car and tries to start it so that he can drive it around and then bring it back. He is caught before the engine starts. Taking a conveyance without consent is a summary only offence. He is charged under the Criminal Attempts Act 1981 with attempting to take the car without consent. Can he be convicted of that attempt?",
+  "options": [
+   "Yes, because he intended to take the car without the owner's consent.",
+   "No, because he intended to return the car.",
+   "Yes, because his acts were more than merely preparatory.",
+   "No, because a summary only offence cannot be attempted under the Act.",
+   "No, because his acts were merely preparatory."
+  ],
+  "correct_index": 3,
+  "subject": "Criminal Liability",
+  "paper": "FLK2",
+  "source": "Generated CRML5.4",
+  "chapter": "CRML5.4",
+  "explanation": "The 1981 Act applies only to attempts to commit indictable offences, which include either-way offences. There is no attempt under the Act where the full offence is summary only. His conduct may amount to a different offence, such as interfering with a vehicle. An intention to return the car would be a reason why he is not guilty of attempted theft. (Manual 5.4.4.1)"
+ },
+ {
+  "id": "TRUS6.1-1",
+  "question_text": "A woman wants her brother to hold her shares in a private company on trust for her son. She signs a stock transfer form in her brother's favour and tells him what she has done. She puts the form and the share certificate in her own desk, meaning to give them to him the next week. She dies the following day. Her will leaves everything to a charity. Has the trust been constituted?",
+  "options": [
+   "Yes, because she had told her brother that she had made the transfer.",
+   "Yes, because equity treats her as holding the shares on trust for her son.",
+   "Yes, because she had signed the correct form of transfer.",
+   "No, because she had not done everything in her power to transfer the shares.",
+   "No, because the company had not registered the brother as shareholder before she died."
+  ],
+  "correct_index": 3,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.1",
+  "chapter": "TRUS6.1",
+  "explanation": "Under Re Rose, equity treats a transfer as complete once the transferor has done everything that she herself has to do, leaving only the act of a third party such as registration. She still had to deliver the form and certificate to her brother or the company. If she had, the lack of registration would not have mattered. Equity will not turn a failed transfer into a declaration of trust. (Manual 6.1.5.2)"
+ },
+ {
+  "id": "TRUS6.1-2",
+  "question_text": "For several years before her death a woman told her nephew that she was giving him a painting that hung in her house. She said it was his from that day but asked him to collect it, and he never did. She repeated this until her death. Her will appoints the nephew as her executor and does not mention the painting. The residuary estate passes to a friend. Who is entitled to the painting?",
+  "options": [
+   "The nephew, because an oral promise to give a chattel is binding in equity.",
+   "The nephew, because the woman made a gift in contemplation of death.",
+   "The friend, because the painting was never delivered to the nephew.",
+   "The nephew, because the imperfect gift was perfected when he became executor.",
+   "The friend, because an executor cannot benefit personally from the estate."
+  ],
+  "correct_index": 3,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.1",
+  "chapter": "TRUS6.1",
+  "explanation": "This is the rule in Strong v Bird. The woman intended an immediate gift, the intention continued until she died, and legal title then came to the nephew as executor. The gift is complete without delivery. There was no gift in contemplation of death because it was not conditional on her dying. (Manual 6.1.5.2)"
+ },
+ {
+  "id": "TRUS6.1-3",
+  "question_text": "A man told his daughter: 'When I have had the car repaired, I will give it to you.' He continued to use the car himself. He died before the repairs were done. His will appoints the daughter as executor and leaves his whole estate to his son. The daughter claims the car under the rule in Strong v Bird. Will her claim succeed?",
+  "options": [
+   "No, because the rule applies only to land and shares.",
+   "No, because the rule applies only where the donee is an administrator.",
+   "No, because the man did not intend to make an immediate gift.",
+   "Yes, because legal title to the car has passed to her as executor.",
+   "Yes, because the man still intended to give her the car when he died."
+  ],
+  "correct_index": 2,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.1",
+  "chapter": "TRUS6.1",
+  "explanation": "The rule needs an intention to make an immediate gift, continuing until death, followed by the donee obtaining legal title as personal representative. A promise to give something in future is not an immediate gift, and his continued use of the car points the same way. The car passes to the son under the will. (Manual 6.1.5.2)"
+ },
+ {
+  "id": "TRUS6.1-4",
+  "question_text": "A man owns a cottage. In conversation he tells his sister that from now on he holds the cottage on trust for her. Nothing is put in writing. Which of the following best describes the trust?",
+  "options": [
+   "It is valid and enforceable, because no formalities apply to a trust.",
+   "It is void, because a trust of land must be declared in writing.",
+   "It is valid but cannot be enforced until the sister is registered as owner.",
+   "It is valid but cannot be enforced until there is signed written evidence of it.",
+   "It is void, because a trust of land must be created by deed."
+  ],
+  "correct_index": 3,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.1",
+  "chapter": "TRUS6.1",
+  "explanation": "Under section 53(1)(b) of the Law of Property Act 1925, a declaration of trust of land must be manifested and proved by signed writing. The writing is evidence and can come later. Until then the trust exists but is unenforceable. As he declared himself trustee, no transfer of the cottage is needed. (Manual 6.1.4)"
+ },
+ {
+  "id": "TRUS6.1-5",
+  "question_text": "Trustees hold shares on trust for a woman absolutely. She telephones the trustees and tells them that from now on they are to hold the shares for her cousin instead. The trustees agree. Nothing is put in writing. What is the effect of the telephone call?",
+  "options": [
+   "It is effective, because writing is needed only for land.",
+   "It is effective, because the trustees have agreed to it.",
+   "It is effective but unenforceable until there is written evidence of it.",
+   "It has no effect, because the disposition had to be in signed writing.",
+   "It has no effect, because a beneficiary cannot transfer an equitable interest."
+  ],
+  "correct_index": 3,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.1",
+  "chapter": "TRUS6.1",
+  "explanation": "The woman is disposing of an existing equitable interest while the legal title stays with the trustees. Section 53(1)(c) of the Law of Property Act 1925 requires the disposition itself to be in writing and signed, for any type of property. Without this it is void, as in Grey v IRC. The rule that writing can follow later applies only to declarations of trust of land. (Manual 6.1.4)"
+ },
+ {
+  "id": "TRUS6.1-6",
+  "question_text": "A testator's will says: 'I give £80,000 to my husband, and I am confident that he will use it to look after our children.' What is the most likely effect of the gift?",
+  "options": [
+   "The husband holds the £80,000 on trust for the children.",
+   "The husband holds half of the £80,000 for himself and half on trust for the children.",
+   "The husband holds the £80,000 on resulting trust for the estate.",
+   "The husband takes the £80,000 absolutely.",
+   "The gift is void, because the objects are uncertain."
+  ],
+  "correct_index": 3,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.1",
+  "chapter": "TRUS6.1",
+  "explanation": "Words that express confidence or hope are precatory and do not usually impose a binding duty. Where the property is certain but there is no certainty of intention to create a trust, the person named as recipient takes the property as a gift. A resulting trust arises where the intention and property are certain but the objects are not. (Manual 6.1.3)"
+ },
+ {
+  "id": "TRUS6.1-7",
+  "question_text": "A woman owns 1,000 identical ordinary shares in a company and 100 bottles of the same wine, stored together. She declares that she holds 500 of the shares and 20 of the bottles on trust for her niece. She does not set any shares or bottles aside. Which of the following best describes the trusts?",
+  "options": [
+   "The trust of the wine is valid, but the trust of the shares fails.",
+   "The trust of the shares is valid, but the trust of the wine fails.",
+   "Both trusts fail, because the property has not been set aside.",
+   "Both trusts are valid, provided that the niece chooses which items she wants.",
+   "Both trusts are valid, because the quantities are certain."
+  ],
+  "correct_index": 1,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.1",
+  "chapter": "TRUS6.1",
+  "explanation": "Tangible property must be separated from the rest so that the trust property can be identified, as in Re London Wine. Intangible property such as identical shares does not need to be separated, as in Hunter v Moss, because each share is the same as any other. A stated number is needed in both cases, but for goods it is not enough. (Manual 6.1.3.2)"
+ },
+ {
+  "id": "TRUS6.1-8",
+  "question_text": "A testator leaves two houses to trustees on trust to transfer to his daughter whichever house she chooses, and to transfer the other house to his son. The daughter dies before the testator without having chosen. What is the effect on the gift to the son?",
+  "options": [
+   "It fails for uncertainty, because the house he is to receive cannot be identified.",
+   "It takes effect in relation to the less valuable house.",
+   "It fails for lack of intention, because the testator did not name a house.",
+   "It takes effect in relation to both houses, because the daughter has died.",
+   "It takes effect in relation to the house that the trustees select."
+  ],
+  "correct_index": 0,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.1",
+  "chapter": "TRUS6.1",
+  "explanation": "These are the facts of Boyce v Boyce. The son was to have whichever house the daughter did not choose. As she can no longer choose, it is impossible to say which house is his, so the subject matter of his interest is uncertain. The trustees have no power to choose, because the testator did not give them one. The houses go back to the estate. (Manual 6.1.3.2)"
+ },
+ {
+  "id": "TRUS6.1-9",
+  "question_text": "A company director transfers £500,000 to trustees to distribute 'among such of the past and present employees of my company as my trustees in their absolute discretion think fit'. The company's old staff records are incomplete, so not every past employee can be identified. Is the trust valid?",
+  "options": [
+   "Yes, because it can be said of any given person whether they are in the class.",
+   "Yes, because certainty of objects is not required for a discretionary trust.",
+   "No, because the shares of the beneficiaries have not been fixed.",
+   "No, because the trustees could choose to give nothing to some employees.",
+   "No, because the trustees cannot draw up a complete list of the beneficiaries."
+  ],
+  "correct_index": 0,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.1",
+  "chapter": "TRUS6.1",
+  "explanation": "A discretionary trust is tested by asking whether it can be said of any given person that he or she is or is not in the class, as laid down in McPhail v Doulton. 'Past and present employees' is conceptually certain. A complete list is required only for a fixed trust. Gaps in the evidence do not by themselves defeat a discretionary trust. (Manual 6.1.3.3)"
+ },
+ {
+  "id": "TRUS6.1-10",
+  "question_text": "A man writes on the back of his share certificate, 'I give these shares to my grandson', and signs it. He hands the certificate to the grandson but does not sign a stock transfer form. After the man's death the grandson argues that the man had declared himself trustee of the shares for him. Will the argument succeed?",
+  "options": [
+   "Yes, because no form of transfer is needed where the settlor is the trustee.",
+   "Yes, because the man clearly intended the grandson to benefit.",
+   "Yes, because the man did everything in his power to transfer the shares.",
+   "No, because a declaration of trust over shares must be made by deed.",
+   "No, because equity will not treat a failed outright gift as a declaration of trust."
+  ],
+  "correct_index": 4,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.1",
+  "chapter": "TRUS6.1",
+  "explanation": "The man intended an outright gift, not to keep the shares as trustee. Equity will not save a gift that fails for want of the right transfer by calling it a trust, as Milroy v Lord confirms. He had not done everything in his power either, because he never signed a stock transfer form. (Manual 6.1.5)"
+ },
+ {
+  "id": "TRUS6.3-1",
+  "question_text": "A testator leaves £200,000 on trust 'for the relief of poverty among employees and former employees of my company'. The company has 900 employees. Is this a valid charitable trust?",
+  "options": [
+   "No, because the trust benefits individuals and not the whole public.",
+   "No, because the beneficiaries are linked to the testator by contract.",
+   "Yes, because 900 employees are a sufficient section of the public.",
+   "No, because the beneficiaries are linked by a common employer.",
+   "Yes, because the trust is for the relief of poverty."
+  ],
+  "correct_index": 4,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.3",
+  "chapter": "TRUS6.3",
+  "explanation": "A class defined by a common employer or a family link is not normally a section of the public, whatever its size, as Oppenheim v Tobacco Securities shows. Trusts for the relief of poverty are the exception, as confirmed in Dingle v Turner. The same gift for the education of employees' children would have failed. (Manual 6.3.2)"
+ },
+ {
+  "id": "TRUS6.3-2",
+  "question_text": "A testator's will leaves £50,000 to a named animal sanctuary, 'because of the kindness its staff showed to my dog'. The sanctuary closed permanently two years before the testator died and its work was not taken over by anyone. The court finds that the testator wanted to benefit only that sanctuary. What will happen to the £50,000?",
+  "options": [
+   "It will be paid to the former staff of the sanctuary.",
+   "It will be applied cy-pres to another animal charity.",
+   "It will pass to the Crown as ownerless property.",
+   "It will be applied cy-pres to general charitable purposes.",
+   "It will be held on resulting trust for the testator's estate."
+  ],
+  "correct_index": 4,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.3",
+  "chapter": "TRUS6.3",
+  "explanation": "The gift failed before it could take effect. In a case of initial failure, property is applied cy-pres only if the donor had a general charitable intention. The testator wanted to benefit one particular body, so the gift returns to the estate on resulting trust. (Manual 6.3.2.1)"
+ },
+ {
+  "id": "TRUS6.3-3",
+  "question_text": "A testator's will leaves £50,000 to a named animal charity. The charity was operating when the testator died. Before the executors pay the money, the charity closes. The testator had wanted to benefit only that charity. What will happen to the £50,000?",
+  "options": [
+   "It will be applied cy-pres to a charity with similar purposes.",
+   "It will be held on resulting trust, because there was no general charitable intention.",
+   "It will be divided among the members of the closed charity.",
+   "It will be held on resulting trust, because the money had not been paid.",
+   "It will pass to the residuary beneficiaries under the will."
+  ],
+  "correct_index": 0,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.3",
+  "chapter": "TRUS6.3",
+  "explanation": "The gift took effect when the testator died, because the charity then existed. The failure is therefore a subsequent one. Once property has been given to charity it stays charitable, and it is applied cy-pres without any need to show a general charitable intention. The date of death matters, not the date of payment. (Manual 6.3.2.1)"
+ },
+ {
+  "id": "TRUS6.3-4",
+  "question_text": "A man is the sole legal owner of a house. When his girlfriend moved in he told her: 'This house is half yours as well as mine.' Relying on this, she paid £35,000 for an extension. They have separated and he denies that she has any interest. There is no written declaration of trust. Which of the following best describes her position?",
+  "options": [
+   "She has a beneficial interest under a resulting trust, equal to the cost of the extension.",
+   "She has no interest, because a trust of land must be evidenced in writing.",
+   "She has no interest, because she did not contribute to the purchase price.",
+   "She has a right to repayment of the £35,000, but no interest in the house.",
+   "She has a beneficial interest under an express common intention constructive trust."
+  ],
+  "correct_index": 4,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.3",
+  "chapter": "TRUS6.3",
+  "explanation": "There was an express discussion that shows an intention to share ownership, and she relied on it to her detriment by paying for the extension. That creates an express common intention constructive trust. Constructive trusts need no writing. A direct contribution to the price matters where intention has to be inferred, not where there was an express agreement. (Manual 6.3.5.4)"
+ },
+ {
+  "id": "TRUS6.3-5",
+  "question_text": "An unmarried couple buy a home in their joint names. The transfer does not say how they own it in equity. The man paid 70% of the price and the woman 30%. They shared all household expenses during a long relationship. They have now separated and the man claims 70% of the proceeds of sale. What is the starting point?",
+  "options": [
+   "They are presumed to own the home equally, and the man must prove a different common intention.",
+   "They are presumed to own the home equally, and the woman must prove that this was intended.",
+   "They are presumed to own the home in the shares in which they paid for it.",
+   "The court will divide the proceeds in whatever way it considers fair.",
+   "They are presumed to own the home as the man says, because he paid more."
+  ],
+  "correct_index": 0,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.3",
+  "chapter": "TRUS6.3",
+  "explanation": "Where a home is in joint names with no declaration, equity follows the law and the beneficial interest is presumed to be equal. The person who says otherwise must prove it. Unequal contributions are not usually enough by themselves, as Stack v Dowden and Fowler v Barron show. The court looks at what is fair only once a different intention is established and the shares are unclear. (Manual 6.3.5.5)"
+ },
+ {
+  "id": "TRUS6.3-6",
+  "question_text": "Two business associates buy a flat as an investment to let. The first pays 75% of the price and the second pays 25%. The flat is transferred into the first associate's sole name. They did not discuss who would own it. They have since fallen out. What is the most likely analysis of the second associate's position?",
+  "options": [
+   "He has no interest, because his payment is presumed to be a gift.",
+   "He has a 50% beneficial interest under a common intention constructive trust.",
+   "He has no interest, because the flat is in the first associate's sole name.",
+   "He has a 25% beneficial interest under a presumed resulting trust.",
+   "He has a right to repayment of his money as a loan, but no interest in the flat."
+  ],
+  "correct_index": 3,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.3",
+  "chapter": "TRUS6.3",
+  "explanation": "In a commercial setting a contribution to the price gives rise to a presumed resulting trust in proportion to what was paid. The common intention constructive trust is the usual approach for a family home. There is no presumption of gift between business associates. The presumption could be rebutted by evidence of a gift or loan, but there is none. (Manual 6.3.4.2)"
+ },
+ {
+  "id": "TRUS6.3-7",
+  "question_text": "A father transfers shares worth £40,000 to his adult daughter for no payment. Neither says anything about why. The father later asks for the shares back and says that the daughter holds them on trust for him. There is no other evidence. What is the most likely outcome?",
+  "options": [
+   "The father recovers the shares, because a voluntary transfer is presumed to create a resulting trust.",
+   "The father and daughter share the shares equally, because the intention is unclear.",
+   "The daughter keeps the shares, because a trust of shares must be in writing.",
+   "The father recovers the shares, because the daughter gave no consideration.",
+   "The daughter keeps the shares, because the transfer is presumed to be a gift."
+  ],
+  "correct_index": 4,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.3",
+  "chapter": "TRUS6.3",
+  "explanation": "A voluntary transfer normally raises a presumption of resulting trust. Where a father transfers property to his child, the presumption of advancement applies instead, and the transfer is presumed to be a gift. The father could rebut this with evidence that he did not intend a gift, but he has none. (Manual 6.3.4.2)"
+ },
+ {
+  "id": "TRUS6.3-8",
+  "question_text": "A trustee honestly but wrongly believes that the trust deed allows him to lend trust money to his own company. His accountant knows that the deed forbids such loans, says nothing to the trustee, and prepares the documents and makes the transfer. The money is lost. Can the accountant be liable for dishonest assistance?",
+  "options": [
+   "Yes, because it is the accountant's dishonesty that is relevant, not the trustee's.",
+   "No, because the accountant had no fiduciary relationship with the beneficiaries.",
+   "Yes, because anyone who assists in a breach of trust is liable, whether honest or not.",
+   "No, because the accountant did not receive any trust property.",
+   "No, because the trustee was not dishonest."
+  ],
+  "correct_index": 0,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.3",
+  "chapter": "TRUS6.3",
+  "explanation": "Dishonest assistance needs a trust, a breach by the trustee, assistance by the third party and dishonesty of the third party judged by the standards of ordinary honest people. The trustee need not be dishonest. Helping to carry out a transaction known to be forbidden is dishonest. Receipt of property is needed for knowing receipt and not for this claim. (Manual 6.3.7.1)"
+ },
+ {
+  "id": "TRUS6.3-9",
+  "question_text": "In breach of trust a trustee gives his friend £10,000 of trust money. The friend has no reason to suspect anything and spends £4,000 on a holiday. She then learns that the money came from the trust. She spends the other £6,000 on clothes. The trustee is bankrupt. For how much, if anything, is the friend personally liable in knowing receipt?",
+  "options": [
+   "£10,000.",
+   "£4,000.",
+   "Nothing, because she no longer has any of the money.",
+   "Nothing, because she received the money innocently.",
+   "£6,000."
+  ],
+  "correct_index": 4,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.3",
+  "chapter": "TRUS6.3",
+  "explanation": "Liability for knowing receipt depends on knowledge that makes it unconscionable for the recipient to keep the benefit of the property. The knowledge can come after receipt, and liability runs from that moment. She was innocent when she spent £4,000 but knew the truth when she spent the remaining £6,000. The claim is personal, so it does not matter that the money has gone. (Manual 6.3.7.2)"
+ },
+ {
+  "id": "TRUS6.3-10",
+  "question_text": "For 25 years a man worked on his uncle's farm for very low wages because the uncle repeatedly promised that he would inherit it. After a quarrel the uncle made a will leaving the farm to someone else and told the nephew to leave. The nephew establishes proprietary estoppel. How will the court approach the remedy?",
+  "options": [
+   "It must transfer the whole farm to the nephew, because that is what was promised.",
+   "It will aim to undo the uncle's unconscionable conduct, and may award less than the farm.",
+   "It must award the nephew the difference between his wages and the market rate.",
+   "It must refuse any remedy until the uncle has died, because the promise concerned inheritance.",
+   "It must limit the remedy to a right to live on the farm for life."
+  ],
+  "correct_index": 1,
+  "subject": "Trusts Law",
+  "paper": "FLK2",
+  "source": "Generated TRUS6.3",
+  "chapter": "TRUS6.3",
+  "explanation": "In Guest v Guest the Supreme Court held that the aim is to prevent or undo unconscionable conduct. Fulfilling the promise is often the starting point, but the court has a discretion and may order less, for example where full performance would be out of all proportion to the detriment or where the promise was to take effect only in future. The remedy is not simply compensation for the detriment. (Manual 6.3.6)"
+ },
+ {
+  "id": "PROP12.15-1",
+  "question_text": "A landlord and tenant are about to enter into a five year lease of an office. They have agreed to exclude security of tenure under the Landlord and Tenant Act 1954. The landlord serves the warning notice only five days before the tenant is to commit to the lease. The parties do not want to delay. What must the tenant do for the exclusion to be valid?",
+  "options": [
+   "Wait until 14 days have passed, because the period cannot be shortened.",
+   "Make a statutory declaration before an independent solicitor.",
+   "Sign a simple declaration that the notice has been received.",
+   "Nothing more, provided that the lease refers to the notice.",
+   "Obtain an order of the court approving the exclusion."
+  ],
+  "correct_index": 1,
+  "subject": "Property Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated PROP12.15",
+  "chapter": "PROP12.15",
+  "explanation": "If the warning notice is served at least 14 days before the tenant commits to the lease, a simple signed declaration is enough. If there are fewer than 14 days, the tenant must make a formal statutory declaration before an independent solicitor, waiving the notice period. In both cases the lease must refer to the notice, the declaration and the agreement to exclude. (Manual 12.15.2.1)"
+ },
+ {
+  "id": "PROP12.15-2",
+  "question_text": "A landlord grants a seven year lease of a shop. A warning notice was served three weeks beforehand and the tenant signed a simple declaration. The lease does not mention the notice, the declaration or any agreement to exclude the Landlord and Tenant Act 1954. The tenant trades from the shop. What is the position when the lease reaches its contractual end?",
+  "options": [
+   "The tenant has no security of tenure, because both parties intended to exclude the Act.",
+   "The tenant has security of tenure, because the exclusion is void.",
+   "The tenant has no security of tenure, because the notice and declaration were valid.",
+   "The tenant has security of tenure only if the landlord consents.",
+   "The tenant has security of tenure for a maximum of six months."
+  ],
+  "correct_index": 1,
+  "subject": "Property Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated PROP12.15",
+  "chapter": "PROP12.15",
+  "explanation": "There are three requirements for contracting out: the warning notice, the tenant's declaration and a reference in the lease. All three must be met. If any is missing, the exclusion is void and the tenancy is protected, whatever the parties intended. (Manual 12.15.2.1)"
+ },
+ {
+  "id": "PROP12.15-3",
+  "question_text": "A tenant of business premises protected by the Landlord and Tenant Act 1954 has paid the rent late in almost every quarter for four years. The landlord opposes a new tenancy on the ground of persistent delay in paying rent and proves the facts. Which of the following best describes the position?",
+  "options": [
+   "The court must refuse a new tenancy, and compensation is payable.",
+   "The court must order a new tenancy if the tenant pays the arrears before the hearing.",
+   "The court may still order a new tenancy, and no compensation is payable if it refuses.",
+   "The court may still order a new tenancy, but compensation is payable if it refuses.",
+   "The court must refuse a new tenancy, and no compensation is payable."
+  ],
+  "correct_index": 2,
+  "subject": "Property Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated PROP12.15",
+  "chapter": "PROP12.15",
+  "explanation": "Persistent delay in paying rent is a discretionary ground, so proof of the facts does not oblige the court to refuse a new tenancy. It is also a ground based on the tenant's fault, so the tenant gets no compensation if the landlord succeeds. The discretionary grounds are disrepair, late rent, other breaches and subletting of part. (Manual 12.15.4)"
+ },
+ {
+  "id": "PROP12.15-4",
+  "question_text": "A landlord opposes the grant of a new tenancy of protected business premises on the ground that suitable alternative accommodation is available for the tenant. The landlord proves this ground at the hearing. What is the result?",
+  "options": [
+   "The court must order a new tenancy of the alternative accommodation.",
+   "The court must refuse a new tenancy, and the tenant is entitled to compensation.",
+   "The court may refuse a new tenancy, and the tenant is entitled to compensation.",
+   "The court must refuse a new tenancy, and the tenant is not entitled to compensation.",
+   "The court may refuse a new tenancy, and the tenant is not entitled to compensation."
+  ],
+  "correct_index": 3,
+  "subject": "Property Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated PROP12.15",
+  "chapter": "PROP12.15",
+  "explanation": "Alternative accommodation is a mandatory ground, as are redevelopment and the landlord's own occupation. It is the one mandatory ground that carries no compensation, because the tenant has somewhere suitable to go and has suffered no loss. Compensation is payable on the grounds of subletting of part, redevelopment and own occupation. (Manual 12.15.4)"
+ },
+ {
+  "id": "PROP12.15-5",
+  "question_text": "A tenant of business premises protected by the Landlord and Tenant Act 1954 serves a valid section 26 request for a new tenancy. The landlord wants the premises for its own business but does nothing for ten weeks. It then tells the tenant that it opposes the request. What is the position?",
+  "options": [
+   "The landlord can oppose the new tenancy, because it has until the start date in the request to object.",
+   "The landlord can oppose the new tenancy, because it has a mandatory ground.",
+   "The landlord can no longer oppose the grant of a new tenancy.",
+   "The landlord can oppose the new tenancy, but must pay double compensation.",
+   "The tenant must serve a fresh request, because the first one has lapsed."
+  ],
+  "correct_index": 2,
+  "subject": "Property Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated PROP12.15",
+  "chapter": "PROP12.15",
+  "explanation": "A landlord who receives a section 26 request has two months to give notice that it will oppose a new tenancy and on which ground. Having missed that limit, it loses the right to oppose, however strong its ground. The terms of the new tenancy, such as the rent, can still be disputed. (Manual 12.15.3.4)"
+ },
+ {
+  "id": "PROP12.15-6",
+  "question_text": "A company took a ten year lease of a warehouse, which was not contracted out of the Landlord and Tenant Act 1954. After three years, with the landlord's consent, it sublet the whole warehouse to another business and moved out. The subtenant trades from the warehouse. The headlease is about to expire. Does the company have the right to a new tenancy under the Act?",
+  "options": [
+   "No, because the landlord consented to the subletting.",
+   "No, because it does not occupy the premises.",
+   "Yes, because it is still the tenant under the headlease.",
+   "Yes, because the premises are used for business purposes.",
+   "Yes, because the headlease was not contracted out of the Act."
+  ],
+  "correct_index": 1,
+  "subject": "Property Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated PROP12.15",
+  "chapter": "PROP12.15",
+  "explanation": "The Act protects a tenant only where it occupies the premises for the purposes of its own business. A tenant that has sublet the whole and left is no longer in occupation, so it has no right to renew. The business use by the subtenant may give the subtenant protection under its own lease. (Manual 12.15.2)"
+ },
+ {
+  "id": "PROP12.15-7",
+  "question_text": "The contractual term of a protected business lease ends on 30 September 2027. The landlord wants to occupy the premises itself and wants the tenancy to end on that date. What is the latest date on which it can serve a section 25 notice to achieve this?",
+  "options": [
+   "30 September 2026.",
+   "30 March 2027.",
+   "30 June 2027.",
+   "30 July 2027.",
+   "30 December 2026."
+  ],
+  "correct_index": 1,
+  "subject": "Property Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated PROP12.15",
+  "chapter": "PROP12.15",
+  "explanation": "A section 25 notice must be given not more than 12 months and not less than 6 months before the termination date stated in it. For a termination date of 30 September 2027 the landlord can serve between 30 September 2026 and 30 March 2027. The date in the notice also cannot be earlier than the contractual end of the lease. (Manual 12.15.3.3)"
+ },
+ {
+  "id": "PROP12.15-8",
+  "question_text": "A tenant holds a protected lease of a shop for a fixed term ending on 24 June. It has decided to close the business. It moves out completely on 1 June and hands back the keys on 24 June. It has served no notice on the landlord. The landlord claims rent for the period after 24 June. Is the tenant liable?",
+  "options": [
+   "Yes, because it did not enter into a deed of surrender.",
+   "No, because a protected lease always ends on the last day of the contractual term.",
+   "Yes, because it did not give three months' notice under section 27.",
+   "No, because it was no longer in occupation when the contractual term ended.",
+   "Yes, because the tenancy continues until the landlord serves a section 25 notice."
+  ],
+  "correct_index": 3,
+  "subject": "Property Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated PROP12.15",
+  "chapter": "PROP12.15",
+  "explanation": "A protected tenancy normally continues after the contractual end date until it is ended in one of the ways set out in the Act. That depends on the tenant being in business occupation at the end of the term. A tenant that has left by then is no longer protected, and the lease ends on the contractual date without a section 27 notice. (Manual 12.15.3.5)"
+ },
+ {
+  "id": "PROP12.15-9",
+  "question_text": "A landlord serves a valid section 25 notice on a protected business tenant. The notice says that the landlord will not oppose a new tenancy and proposes new terms. The parties negotiate but do not agree. Neither applies to the court before the termination date in the notice, and they have not agreed to extend the time. What is the position after that date?",
+  "options": [
+   "The tenant can apply to the court within two months after that date.",
+   "The tenant has a new tenancy on the terms that the landlord proposed.",
+   "The tenant has lost the right to a new tenancy under the Act.",
+   "The tenancy continues on its existing terms until the parties agree.",
+   "The tenant still has the right to a new tenancy, because the landlord did not oppose it."
+  ],
+  "correct_index": 2,
+  "subject": "Property Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated PROP12.15",
+  "chapter": "PROP12.15",
+  "explanation": "Either party can apply to the court, but an application must be made on or before the termination date in the notice, unless the parties agreed in writing before then to extend the time. This is so even where the landlord does not oppose renewal. The tenant should apply, or obtain a written extension, while negotiations are still going on. (Manual 12.15.3.3)"
+ },
+ {
+  "id": "PROP12.15-10",
+  "question_text": "The fixed term of a lease of a factory unit expired last month. The lease was protected by the Landlord and Tenant Act 1954. The tenant is still manufacturing in the unit. Neither party has served any notice. What is the tenant's position?",
+  "options": [
+   "The tenancy continues automatically until it is ended by one of the methods the Act allows.",
+   "The tenant is a trespasser, because the fixed term has expired.",
+   "The tenant can stay only if it serves a section 26 request within two months of expiry.",
+   "The tenant automatically has a new fixed term of the same length.",
+   "The tenant is a tenant at will, who can be asked to leave at any time."
+  ],
+  "correct_index": 0,
+  "subject": "Property Law and Practice",
+  "paper": "FLK2",
+  "source": "Generated PROP12.15",
+  "chapter": "PROP12.15",
+  "explanation": "A protected tenancy does not end when the fixed term runs out. The tenant is said to hold over and the tenancy continues until it is ended by forfeiture, surrender, a section 25 notice, a section 26 request or a section 27 notice. No new lease arises unless one is agreed or ordered by the court. (Manual 12.15.1)"
+ },
+ {
+  "id": "LAND4.6-1",
+  "question_text": "A landlord grants a headlease of a building to a tenant. With consent, the tenant grants a sublease of one floor to a subtenant. The tenant breaks its covenants and the landlord lawfully forfeits the headlease. The subtenant has always complied with the sublease. What is the subtenant's position?",
+  "options": [
+   "The sublease continues, because the landlord consented to it.",
+   "The sublease continues until its contractual term ends, but the subtenant pays rent to no one.",
+   "The sublease ends with the headlease, and the subtenant's only remedy is against the tenant.",
+   "The sublease ends with the headlease, but the subtenant can apply to the court for relief.",
+   "The sublease continues, and the subtenant becomes the landlord's immediate tenant."
+  ],
+  "correct_index": 3,
+  "subject": "Land Law",
+  "paper": "FLK2",
+  "source": "Generated LAND4.6",
+  "chapter": "LAND4.6",
+  "explanation": "Forfeiture of a headlease brings down any sublease that depends on it. The subtenant is protected by its right to apply for relief, which the court can give by granting it a new lease directly from the landlord. Surrender is different: if the tenant had surrendered the headlease, the sublease would have survived and the subtenant would have become the landlord's immediate tenant. (Manual 4.6.5.5)"
+ },
+ {
+  "id": "LAND4.6-2",
+  "question_text": "In 2012 a landlord granted a 20 year commercial lease to a company. In 2018 the company assigned the lease to a second company and, as the lease required, gave an authorised guarantee agreement. In 2023 the second company assigned the lease to a third company with the landlord's consent. The third company has stopped paying rent. Can the landlord recover the rent from the first company?",
+  "options": [
+   "Yes, but only for rent that fell due in the last six months.",
+   "Yes, because its guarantee covers every later assignee.",
+   "Yes, because an original tenant is liable for the whole term of the lease.",
+   "No, because its guarantee covered only the period when the second company held the lease.",
+   "No, because an original tenant is always released from all liability on assignment of a lease."
+  ],
+  "correct_index": 3,
+  "subject": "Land Law",
+  "paper": "FLK2",
+  "source": "Generated LAND4.6",
+  "chapter": "LAND4.6",
+  "explanation": "The lease was granted on or after 1 January 1996, so the tenant is released from its covenants when it assigns, apart from any authorised guarantee agreement. Such an agreement guarantees only the immediate assignee, and only while that assignee holds the lease. The first company's liability ended when the second company assigned. (Manual 4.6.2.2)"
+ },
+ {
+  "id": "LAND4.6-3",
+  "question_text": "In 2005 a landlord granted a 25 year lease of a warehouse. The lease contains covenants by the landlord to repair the roof. In 2024 the landlord sells the freehold to a buyer. The roof now needs repair and the buyer refuses to act. The landlord did not ask the tenant for a release and served no notice when it sold. Can the tenant enforce the covenant against the original landlord?",
+  "options": [
+   "No, because the covenant can be enforced only against the present owner of the freehold.",
+   "No, because a landlord is automatically released when it sells the freehold.",
+   "Yes, because a landlord is not automatically released when it sells the freehold.",
+   "No, because the tenant should have objected at the time of the sale.",
+   "Yes, because the original landlord and tenant still have privity of estate."
+  ],
+  "correct_index": 2,
+  "subject": "Land Law",
+  "paper": "FLK2",
+  "source": "Generated LAND4.6",
+  "chapter": "LAND4.6",
+  "explanation": "For leases granted on or after 1 January 1996 there is a difference between the parties. A tenant is released automatically on assignment. A landlord stays liable after selling the reversion unless the tenant releases it or it uses the statutory release procedure. That is why a selling landlord should obtain an indemnity from the buyer. The buyer is also bound. (Manual 4.6.2.2)"
+ },
+ {
+  "id": "LAND4.6-4",
+  "question_text": "On 1 March a landlord and tenant sign a written agreement for a lease of an office for two years at the best rent reasonably obtainable. No premium is paid. The agreement contains all the agreed terms but is not a deed. The lease is to start, and the tenant is to take possession, on 1 June. What kind of lease, if any, has been created?",
+  "options": [
+   "An equitable lease only, because every legal lease must be made by deed.",
+   "An equitable lease only, because the tenant does not take possession immediately.",
+   "A legal lease, because it is for less than three years.",
+   "No lease of any kind, because every lease must be made by deed.",
+   "A legal lease, because it is in writing and at the best rent."
+  ],
+  "correct_index": 1,
+  "subject": "Land Law",
+  "paper": "FLK2",
+  "source": "Generated LAND4.6",
+  "chapter": "LAND4.6",
+  "explanation": "A lease for three years or less can be legal without a deed only if it takes effect in possession, is at the best rent reasonably obtainable and involves no premium. This one starts three months later, so it does not take effect in possession and would need a deed to be legal. The signed writing contains all the terms, so equity will recognise it. (Manual 4.6.3.4)"
+ },
+ {
+  "id": "LAND4.6-5",
+  "question_text": "A landowner whose freehold is registered agrees to let a workshop for five years. Both parties sign a document containing all the terms, but it is not a deed. The tenant wants to be sure that the lease will bind anyone who buys the freehold. What is the best advice?",
+  "options": [
+   "The lease is equitable and should be protected by a notice on the freehold title.",
+   "The lease is equitable and should be protected by registration of a C(iv) land charge.",
+   "The lease is legal and needs no protection, because it is for seven years or less.",
+   "The lease is legal and must be registered with its own title number.",
+   "The lease is equitable and must be registered with its own title number."
+  ],
+  "correct_index": 0,
+  "subject": "Land Law",
+  "paper": "FLK2",
+  "source": "Generated LAND4.6",
+  "chapter": "LAND4.6",
+  "explanation": "A lease for more than three years must be made by deed to be legal. A signed document with all the terms can take effect in equity. For registered land an equitable lease is protected by a notice on the charges register of the landlord's title. A C(iv) land charge is the method for unregistered land. Only legal leases of more than seven years have their own title. (Manual 4.6.3.4)"
+ },
+ {
+  "id": "LAND4.6-6",
+  "question_text": "A woman occupies a small one bedroom flat under a document headed 'Licence'. She pays £900 a month on a monthly basis and has the only keys. The document says that the owner may move another person into the flat at any time. The owner has never done so and has never intended to. The owner provides no services. What is the woman's status?",
+  "options": [
+   "She is a tenant, because anyone who pays rent for a home is a tenant.",
+   "She is a licensee, because the owner has the right to introduce another occupier.",
+   "She is a licensee, because the arrangement was not made by deed.",
+   "She is a licensee, because the document is headed 'Licence'.",
+   "She is a tenant, because in reality she has exclusive possession for a term at a rent."
+  ],
+  "correct_index": 4,
+  "subject": "Land Law",
+  "paper": "FLK2",
+  "source": "Generated LAND4.6",
+  "chapter": "LAND4.6",
+  "explanation": "The court looks at the substance of the arrangement and not the label, as Street v Mountford shows. A clause that neither side seriously expects to be used, inserted to avoid creating a tenancy, is disregarded as a pretence. She has exclusive possession for a periodic term at a rent. A periodic tenancy of this kind does not need a deed. (Manual 4.6.3.2)"
+ },
+ {
+  "id": "LAND4.6-7",
+  "question_text": "A council lets a strip of land to a company in writing 'until the land is needed for widening the road'. The company goes into possession and pays rent yearly. The road has not been widened and no date has been fixed. Does the document create a valid fixed term lease?",
+  "options": [
+   "Yes, because the company has gone into possession and paid rent.",
+   "No, because a lease of land must be for at least one year.",
+   "Yes, because the event that will end the term is clearly described.",
+   "No, because the company does not have exclusive possession.",
+   "No, because the maximum length of the term was not known when it was granted."
+  ],
+  "correct_index": 4,
+  "subject": "Land Law",
+  "paper": "FLK2",
+  "source": "Generated LAND4.6",
+  "chapter": "LAND4.6",
+  "explanation": "The term of a lease must be certain, so its maximum duration must be known from the outset. Letting land until an event with no fixed date does not satisfy this, just as a lease 'for the duration of the war' failed in Lace v Chantler. The company is not necessarily without rights, because possession and yearly rent can give rise to a periodic tenancy. (Manual 4.6.3.3)"
+ },
+ {
+  "id": "LAND4.6-8",
+  "question_text": "A ten year commercial lease contains the following covenant: 'The tenant shall not assign this lease.' The tenant finds a financially strong buyer for the lease who would use the premises in the same way. The landlord refuses to agree to the assignment and gives no reason. What is the best advice to the tenant?",
+  "options": [
+   "The landlord is entitled to refuse, because the covenant is absolute.",
+   "The landlord must give written reasons for refusal within a reasonable time.",
+   "The landlord must consent, because the proposed assignee is financially strong.",
+   "The landlord is entitled to refuse, but only if it offers to accept a surrender.",
+   "The landlord must not unreasonably withhold consent, because statute implies this into every covenant against assignment."
+  ],
+  "correct_index": 0,
+  "subject": "Land Law",
+  "paper": "FLK2",
+  "source": "Generated LAND4.6",
+  "chapter": "LAND4.6",
+  "explanation": "An absolute covenant prohibits assignment altogether. Section 19 of the Landlord and Tenant Act 1927 and the duties in the Landlord and Tenant Act 1988 apply only to qualified covenants, meaning those that prohibit assignment without the landlord's consent. The tenant can ask the landlord to relax the covenant, but the landlord can refuse and need not explain. (Manual 4.6.5.3)"
+ },
+ {
+  "id": "LAND4.6-9",
+  "question_text": "A lease of commercial premises says that the tenant may not change the use of the premises 'without the landlord's prior written consent'. It says nothing about how the landlord must exercise the power. The tenant asks for consent to a change that would cause the landlord no harm. The landlord refuses. No alteration to the premises is involved. What is the position?",
+  "options": [
+   "The landlord may refuse, because the covenant is an absolute one.",
+   "The landlord may not refuse, because the change would cause it no harm.",
+   "The landlord may refuse, but only if it gives written reasons within a reasonable time.",
+   "The landlord may not refuse, because statute requires consent not to be unreasonably withheld.",
+   "The landlord may refuse, because no duty to act reasonably is implied into a covenant about use."
+  ],
+  "correct_index": 4,
+  "subject": "Land Law",
+  "paper": "FLK2",
+  "source": "Generated LAND4.6",
+  "chapter": "LAND4.6",
+  "explanation": "This is a qualified covenant about use. For assignment, statute adds that consent must not be unreasonably withheld. For use, section 19(3) of the Landlord and Tenant Act 1927 does not do that. It only restricts the landlord from asking for a lump sum or higher rent as the price of consent in some cases. A tenant who wants protection must negotiate express wording. (Manual 4.6.5.3)"
+ },
+ {
+  "id": "LAND4.6-10",
+  "question_text": "A commercial lease contains a right for the landlord to forfeit for any breach of covenant. The tenant owes three months' rent and has also failed to repair the windows. The landlord wants to forfeit. For which breach or breaches must the landlord first serve a notice under section 146 of the Law of Property Act 1925?",
+  "options": [
+   "Both breaches.",
+   "The non-payment of rent only.",
+   "Neither breach, unless the landlord intends to forfeit by court order.",
+   "Neither breach, because the lease contains a right to forfeit.",
+   "The failure to repair only."
+  ],
+  "correct_index": 4,
+  "subject": "Land Law",
+  "paper": "FLK2",
+  "source": "Generated LAND4.6",
+  "chapter": "LAND4.6",
+  "explanation": "A section 146 notice is needed before forfeiture for any breach except non-payment of rent. The notice gives the tenant the chance to put the breach right. A forfeiture clause must be in the lease for either breach, but having one does not remove the need for a notice. The rule applies whether the landlord re-enters peaceably or goes to court. (Manual 4.6.5.5)"
+ }
+]
