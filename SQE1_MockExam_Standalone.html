@@ -369,6 +369,26 @@ button { cursor: pointer; font-family: inherit; }
   #question-area { padding: 16px; }
   .radio-grid.cols4 { grid-template-columns: 1fr 1fr; }
 }
+
+/* ── Weak spot session ── */
+#screen-weak { max-width: 780px; margin: 32px auto; padding: 0 16px 64px; }
+.wk-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.wk-top .t { font-weight: 600; } .wk-top .p { font-size: .85rem; color: #555; }
+.wk-card { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 24px 28px; margin-bottom: 18px; }
+.wk-meta { font-size: .82rem; color: #666; margin-bottom: 12px; }
+.wk-stem { white-space: pre-line; line-height: 1.6; margin-bottom: 18px; }
+.wk-opt { display: flex; gap: 12px; width: 100%; text-align: left; padding: 12px 14px; margin-bottom: 8px; border: 2px solid #ddd;
+  border-radius: 8px; background: #fff; color: #1a1a1a; font-size: 1rem; line-height: 1.45; }
+.wk-opt b { min-width: 1.1em; } .wk-opt.sel { border-color: #1a56db; background: #eff6ff; }
+.wk-opt.ok { border-color: #16a34a; background: #dcfce7; } .wk-opt.bad { border-color: #dc2626; background: #fee2e2; }
+.wk-opt:disabled { cursor: default; }
+.wk-ask { font-size: .9rem; color: #444; margin: 16px 0 8px; }
+.wk-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.wk-btn { padding: 11px 20px; border-radius: 8px; border: 1px solid #1a56db; background: #fff; color: #1a56db; font-size: .95rem; font-weight: 600; }
+.wk-btn.main { background: #1a56db; color: #fff; } .wk-btn:disabled { opacity: .4; cursor: default; }
+.wk-verdict { font-weight: 600; margin-top: 16px; } .wk-verdict.ok { color: #15803d; } .wk-verdict.bad { color: #b91c1c; }
+.wk-group { font-size: 1rem; font-weight: 600; margin: 22px 0 10px; }
+#wk-copybox { width: 100%; height: 160px; margin-top: 12px; font-size: .85rem; display: none; }
 </style>
 </head>
 <body>
@@ -378,6 +398,13 @@ button { cursor: pointer; font-family: inherit; }
   <div class="setup-header">
     <h1>SQE1 Mock Exam</h1>
     <p>Exam-condition practice · Questions drawn exclusively from your question bank</p>
+  </div>
+
+  <div class="setup-card" id="weak-card">
+    <h2>Weak Spot Session</h2>
+    <p style="font-size:.9rem;color:#444;line-height:1.5;margin-bottom:14px">12 questions you have already seen, from your 12 weakest chapters. No timer, and you can stop and come back. Say how sure you were before you see the answer. Not counted in your averages or weak spots.</p>
+    <div class="wk-row" id="weak-start"></div>
+    <div id="weak-past" style="margin-top:14px;font-size:.88rem"></div>
   </div>
 
   <div class="setup-card">
@@ -563,6 +590,9 @@ button { cursor: pointer; font-family: inherit; }
     <p id="pause-note">The clock is stopped and the question is hidden. Progress is saved in this browser, so you can close the page and resume later from the setup screen.</p>
   </div>
 </div>
+
+<!-- ══════════ WEAK SPOT SESSION ══════════ -->
+<div id="screen-weak" class="screen"></div>
 
 <!-- ══════════ RESULTS SCREEN ══════════ -->
 <div id="screen-results" class="screen">
@@ -960,6 +990,7 @@ function weakSpotsHtml(R) {
 }
 
 function renderDashboard(sessions) {
+  window.lastSessions = sessions;
   let WSR = null;
   try { if (typeof WS !== 'undefined') WSR = WS.rank(sessions); } catch (e) { console.warn('weak_spots.js:', e); }
   sessions = rescoreSessions(retagSessions(sessions));
@@ -2323,6 +2354,189 @@ document.getElementById('btn-calc').addEventListener('click', () => {
     document.addEventListener('mouseup', up);
   });
 })();
+
+// ══════════════════════════════════════════════════════════
+//  WEAK SPOT SESSION (30 Dec 2026)
+// ══════════════════════════════════════════════════════════
+// Known questions from the weakest chapters, one at a time and untimed. The
+// answer appears only after she says Sure, Unsure or Guessed. Nothing here is
+// sent to the server or read by the weak-spot rule: these are repeats without a
+// clock, so the marks would flatter the averages. Everything stays in this browser.
+const LS_WEAK = 'sqe1_weak_active', LS_WEAK_HIST = 'sqe1_weak_history';
+const WEAK_N = 12, WEAK_KEEP_FULL = 10;
+const CONF = { sure: 'Sure', unsure: 'Unsure', guessed: 'Guessed' };
+let weak = null, weakPick = null;
+
+const weakKey = t => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const weakSaved = () => { try { const v = JSON.parse(localStorage.getItem(LS_WEAK)); return v && v.items && v.items.length ? v : null; } catch (e) { return null; } };
+const weakPersist = () => { try { localStorage.setItem(LS_WEAK, JSON.stringify(weak)); } catch (e) { console.warn('Weak spot session not saved:', e); } };
+const weakTitle = c => { const m = (typeof WS !== 'undefined' ? WS.MODULES : []).find(x => x.code === c); return c + (m ? ' ' + m.title : ''); };
+
+function weakChapterOf(q, byNum) {
+  if (byNum[q.chapter] || Object.values(byNum).includes(q.chapter)) return byNum[q.chapter] || q.chapter;
+  for (const s of [q.chapter, q.source]) {
+    const m = String(s || '').match(/(?:^|[^\d.])(\d{1,2}\.\d{1,2})(?!\d)/);
+    if (m && byNum[m[1]]) return byNum[m[1]];
+  }
+  return null;
+}
+
+function weakPool(paper) {
+  const sessions = window.lastSessions || mergeSessions(lsGet(LS_CACHE), lsGet(LS_PENDING));
+  if (typeof WS === 'undefined') return null;
+  const spots = WS.rank(sessions).spots.map(m => m.code);
+  const byNum = {}; WS.MODULES.forEach(m => { byNum[m.code.replace(/^[A-Z]+/, '')] = m.code; });
+  // COLP bank questions all come from tests already taken. SRA, Revise and
+  // Generated questions count as known only once sat, so unseen ones stay unseen.
+  const sat = new Set(), missed = new Set();
+  sessions.forEach(s => (s.questions || []).forEach(q => { const k = weakKey(q.questionText); sat.add(k); if (!q.isCorrect) missed.add(k); }));
+  const gen = {}; lsGet(LS_GENERATED).forEach(s => (s.answers || []).forEach(a => { gen[a.id] = gen[a.id] === false ? false : !!a.ok; }));
+  const last = {};                      // stem -> latest result in this mode
+  lsGet(LS_WEAK_HIST).forEach(s => s.marks.forEach(m => { last[m.k] = { ok: m.ok && m.conf === 'sure', at: s.datetime }; }));
+  const today = new Date().toDateString(), seen = new Set(), by = {};
+  const add = (q, known, wasMissed) => {
+    if (!known || (paper !== 'BOTH' && q.paper !== paper && q.paper !== 'BOTH') || (q.options || []).length !== 5 || q.correct_index == null) return;
+    const ch = weakChapterOf(q, byNum), k = weakKey(q.question_text);
+    if (!spots.includes(ch) || seen.has(k)) return;
+    seen.add(k);
+    const l = last[k], doneToday = l && new Date(l.at).toDateString() === today;
+    // not known last time > missed in the past > never drawn here > oldest first; today's go last
+    const rank = doneToday ? 9 : l ? (l.ok ? 5 : 0) : (wasMissed ? 1 : 2);
+    (by[ch] = by[ch] || []).push({ q, ch, k, rank, at: l ? l.at : '' });
+  };
+  GENERATED_BANK.forEach(q => add(q, q.id in gen, gen[q.id] === false));
+  [SRA_BANK, REVISE_BANK].forEach(b => b.forEach(q => { const k = weakKey(q.question_text); add(q, sat.has(k), missed.has(k)); }));
+  QUESTION_BANK.forEach(q => add(q, true, q.user_wrong_index != null || missed.has(weakKey(q.question_text))));
+  Object.values(by).forEach(a => { shuffle(a); a.sort((x, y) => x.rank - y.rank || x.at.localeCompare(y.at)); });
+  return { spots: spots.filter(c => by[c]), by };
+}
+
+function startWeak(paper) {
+  const p = weakPool(paper);
+  if (!p || !p.spots.length) { alert('No known questions found for your weak spots. Check your connection and reload the page.'); return; }
+  const chosen = [];
+  for (let r = 0; chosen.length < WEAK_N; r++) {        // one per chapter, weakest first, then round again
+    const n = chosen.length;
+    p.spots.forEach(c => { if (chosen.length < WEAK_N && p.by[c][r]) chosen.push(p.by[c][r]); });
+    if (chosen.length === n) break;
+  }
+  const items = shuffle(chosen).map(({ q, ch, k }) => {
+    // Explanations that quote an option letter only make sense in the printed order.
+    const fixed = q.n || /\b(?:option|answer|answers|options)\b(?:\s+(?:was|is|choice))?\s*\(?[A-E]\b/i.test(q.explanation || '') || /(?:^|[.\s(])[A-E]\s+(?:is|was)\s/.test(q.explanation || '');
+    const order = fixed ? [0, 1, 2, 3, 4] : shuffle([0, 1, 2, 3, 4]);
+    return { k, ch, stem: q.question_text, opts: order.map(i => q.options[i]), key: order.indexOf(q.correct_index),
+             expl: q.explanation || '', src: q.id ? 'Generated' : q.sra ? 'SRA sample' : q.n ? 'Revise SQE' : 'COLP', pick: null, conf: null };
+  });
+  weak = { datetime: new Date().toISOString(), paper, items, idx: 0 };
+  weakPick = null;
+  weakPersist(); showScreen('weak'); renderWeak();
+}
+
+function renderWeak() {
+  const el = document.getElementById('screen-weak'), it = weak.items[weak.idx], done = it.conf !== null, n = weak.items.length;
+  const ok = it.pick === it.key, answered = weak.items.filter(x => x.conf).length;
+  el.innerHTML = `<div class="wk-top"><div><div class="t">Weak spot session</div><div class="p">Question ${weak.idx + 1} of ${n}</div></div>
+      <div class="wk-row"><button class="wk-btn" id="wk-exit">Save &amp; exit</button><button class="wk-btn" id="wk-finish"${answered ? '' : ' disabled'}>Finish now</button></div></div>
+    <div class="wk-card"><div class="wk-meta">${done ? escHtml(weakTitle(it.ch)) + ' · ' : ''}${it.src}</div>
+      <div class="wk-stem">${escHtml(it.stem)}</div>
+      ${it.opts.map((o, i) => `<button class="wk-opt${done ? (i === it.key ? ' ok' : i === it.pick ? ' bad' : '') : i === weakPick ? ' sel' : ''}" data-i="${i}"${done ? ' disabled' : ''}><b>${LETTERS[i]}</b><span>${escHtml(o)}</span></button>`).join('')}
+      ${done ? `<div class="wk-verdict ${ok ? 'ok' : 'bad'}">${ok ? 'Right' : 'Wrong: the answer is ' + LETTERS[it.key]} · you said ${CONF[it.conf].toLowerCase()}</div>
+        ${it.expl ? `<div class="review-expl">${escHtml(it.expl)}</div>` : '<div class="review-expl">COLP gave no explanation for this question.' + (ok && it.conf === 'sure' ? '' : ' It is on your review list, so we can go through it.') + '</div>'}`
+      : `<div class="wk-ask">Choose an answer, then say how sure you are.</div>
+        <div class="wk-row">${Object.entries(CONF).map(([c, t]) => `<button class="wk-btn wk-conf" data-c="${c}"${weakPick === null ? ' disabled' : ''}>${t}</button>`).join('')}</div>`}
+      <div class="wk-row" style="margin-top:20px;justify-content:space-between">
+        <button class="wk-btn" id="wk-prev"${weak.idx ? '' : ' disabled'}>Previous</button>
+        ${done ? `<button class="wk-btn main" id="wk-next">${weak.idx < n - 1 ? 'Next question' : 'See my review list'}</button>` : ''}</div></div>`;
+  el.querySelectorAll('.wk-opt').forEach(b => b.addEventListener('click', () => {
+    weakPick = +b.dataset.i;
+    el.querySelectorAll('.wk-opt').forEach(x => x.classList.toggle('sel', x === b));
+    el.querySelectorAll('.wk-conf').forEach(x => { x.disabled = false; });
+  }));
+  el.querySelectorAll('.wk-conf').forEach(b => b.addEventListener('click', () => {
+    it.pick = weakPick; it.conf = b.dataset.c; weakPick = null; weakPersist(); renderWeak();
+  }));
+  const go = i => { weak.idx = i; weakPick = null; weakPersist(); renderWeak(); window.scrollTo(0, 0); };
+  el.querySelector('#wk-prev').addEventListener('click', () => go(weak.idx - 1));
+  const nx = el.querySelector('#wk-next');
+  if (nx) nx.addEventListener('click', () => {
+    if (weak.idx < n - 1) return go(weak.idx + 1);
+    const left = weak.items.findIndex(x => !x.conf);
+    if (left >= 0) go(left); else finishWeak();
+  });
+  el.querySelector('#wk-exit').addEventListener('click', () => { weakPersist(); leaveWeak(); });
+  el.querySelector('#wk-finish').addEventListener('click', () => {
+    const left = n - weak.items.filter(x => x.conf).length;
+    if (left && !confirm(left + ' question' + (left > 1 ? 's' : '') + ' not answered. Finish without ' + (left > 1 ? 'them' : 'it') + '?')) return;
+    finishWeak();
+  });
+}
+
+function finishWeak() {
+  const items = weak.items.filter(x => x.conf);
+  const rec = { datetime: weak.datetime, paper: weak.paper, items, marks: items.map(x => ({ k: x.k, ch: x.ch, ok: x.pick === x.key, conf: x.conf })) };
+  const hist = lsGet(LS_WEAK_HIST).filter(s => s.datetime !== rec.datetime).concat([rec]);
+  hist.slice(0, -WEAK_KEEP_FULL).forEach(s => { delete s.items; });      // older sessions keep only the marks
+  let saved = true;
+  try { localStorage.setItem(LS_WEAK_HIST, JSON.stringify(hist)); localStorage.removeItem(LS_WEAK); } catch (e) { saved = false; }
+  weak = null; showWeakReview(rec, saved);
+}
+
+const WEAK_GROUPS = [['Wrong, but you were sure', x => !x.ok && x.conf === 'sure'], ['Wrong and unsure', x => !x.ok && x.conf === 'unsure'], ['Wrong guesses', x => !x.ok && x.conf === 'guessed'],
+  ['Right, but guessed', x => x.ok && x.conf === 'guessed'], ['Right, but unsure', x => x.ok && x.conf === 'unsure']];
+const weakGroups = rec => { const its = rec.items.map(x => ({ ...x, ok: x.pick === x.key })); return WEAK_GROUPS.map(([t, f]) => [t, its.filter(f)]).filter(g => g[1].length); };
+
+function weakText(rec) {
+  let n = 0; const its = rec.items, ok = its.filter(x => x.pick === x.key).length, sure = its.filter(x => x.pick === x.key && x.conf === 'sure').length;
+  return `Weak spot session, ${new Date(rec.datetime).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' })}: ${ok}/${its.length} right, ${sure} of them sure. Please go through these with me.\n`
+    + weakGroups(rec).map(([t, a]) => `\n== ${t} ==\n` + a.map(x => `\n${++n}. [${weakTitle(x.ch)} · ${x.src}]\n${x.stem}\n${x.opts.map((o, i) => LETTERS[i] + ') ' + o).join('\n')}\nMy answer: ${LETTERS[x.pick]} (${CONF[x.conf].toLowerCase()})\nCorrect answer: ${LETTERS[x.key]}\n${x.expl ? 'Explanation given: ' + x.expl + '\n' : ''}`).join('')).join('');
+}
+
+function showWeakReview(rec, saved) {
+  showScreen('weak'); window.scrollTo(0, 0);
+  const el = document.getElementById('screen-weak'), its = rec.items, groups = weakGroups(rec);
+  const ok = its.filter(x => x.pick === x.key).length, sure = its.filter(x => x.pick === x.key && x.conf === 'sure').length, n = its.length - sure;
+  el.innerHTML = `<div class="wk-top"><div><div class="t">Weak spot session: review list</div><div class="p">${ok} of ${its.length} right · ${sure} right and sure · ${n} to go through</div></div>
+      <button class="wk-btn" id="wk-home">Back to start page</button></div>
+    ${saved === false ? '<div class="wk-card" style="border-color:#dc2626">This session could not be saved in the browser. Copy the list before you leave this page.</div>' : ''}
+    <div class="wk-card">${n ? `<div style="line-height:1.5">These are the questions you got wrong or weren't sure about. Copy the list and paste it into the chat to go through it.</div>
+      <div class="wk-row" style="margin-top:14px"><button class="wk-btn main" id="wk-copy">Copy for Claude</button></div><textarea id="wk-copybox" readonly></textarea>` : 'Every answer was right and you were sure of each one. Nothing to go through.'}</div>
+    ${groups.map(([t, a]) => `<div class="wk-group">${t} (${a.length})</div>` + a.map(x => `<div class="wk-card"><div class="wk-meta">${escHtml(weakTitle(x.ch))} · ${x.src}</div><div class="wk-stem">${escHtml(x.stem)}</div>
+      ${x.opts.map((o, i) => `<div class="wk-opt${i === x.key ? ' ok' : i === x.pick ? ' bad' : ''}"><b>${LETTERS[i]}</b><span>${escHtml(o)}</span></div>`).join('')}
+      ${x.expl ? `<div class="review-expl">${escHtml(x.expl)}</div>` : ''}</div>`).join('')).join('')}`;
+  el.querySelector('#wk-home').addEventListener('click', leaveWeak);
+  const c = el.querySelector('#wk-copy');
+  if (c) c.addEventListener('click', async () => {
+    const t = weakText(rec);
+    try { await navigator.clipboard.writeText(t); c.textContent = 'Copied. Now paste it into the chat'; }
+    catch (e) {
+      const b = el.querySelector('#wk-copybox'); b.value = t; b.style.display = 'block'; b.focus(); b.select();
+      c.textContent = document.execCommand && document.execCommand('copy') ? 'Copied. Now paste it into the chat' : 'Press Cmd+C to copy the text below';
+    }
+  });
+}
+
+function leaveWeak() { showScreen('setup'); renderWeakCard(); window.scrollTo(0, 0); }
+
+function renderWeakCard() {
+  const a = weakSaved(), box = document.getElementById('weak-start');
+  box.innerHTML = a ? `<button class="wk-btn main" data-w="resume">Resume (${a.items.filter(x => x.conf).length} of ${a.items.length} answered)</button><button class="wk-btn" data-w="discard">Discard</button>`
+    : [['BOTH', 'Start: both papers'], ['FLK1', 'FLK1 only'], ['FLK2', 'FLK2 only']].map(([p, t], i) => `<button class="wk-btn${i ? '' : ' main'}" data-w="${p}">${t}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    const w = b.dataset.w;
+    if (w === 'resume') { weak = weakSaved(); weakPick = null; if (!weak) return renderWeakCard(); showScreen('weak'); renderWeak(); window.scrollTo(0, 0); }
+    else if (w === 'discard') { if (confirm('Discard this weak spot session?')) { localStorage.removeItem(LS_WEAK); renderWeakCard(); } }
+    else startWeak(w);
+  }));
+  const past = lsGet(LS_WEAK_HIST).filter(s => s.items).reverse();
+  document.getElementById('weak-past').innerHTML = past.length ? '<div style="font-weight:600;margin-bottom:6px">Past review lists</div>' + past.map(s => {
+    const sure = s.marks.filter(m => m.ok && m.conf === 'sure').length;
+    return `<div class="subject-row" style="display:flex;justify-content:space-between;padding:3px 0"><span>${new Date(s.datetime).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })} · ${s.marks.filter(m => m.ok).length}/${s.marks.length} right · ${s.marks.length - sure} to go through</span><button class="wk-btn" style="padding:3px 12px;font-size:.82rem" data-dt="${escHtml(s.datetime)}">Open</button></div>`;
+  }).join('') : '';
+  document.querySelectorAll('#weak-past button').forEach(b => b.addEventListener('click', () => {
+    const s = lsGet(LS_WEAK_HIST).find(x => x.datetime === b.dataset.dt); if (s && s.items) showWeakReview(s);
+  }));
+}
+renderWeakCard();
 </script>
 </body>
 </html>
