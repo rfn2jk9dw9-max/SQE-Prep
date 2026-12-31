@@ -1298,6 +1298,270 @@
     }
    ],
    "captured": "2026-12-30"
+  },
+  "c13aaf45-651e-4e88-a2d1-ed2e3c5bda27": {
+   "title": "WEAK 11 · BLP · tax, security, bankruptcy · draw 2",
+   "score": "55% 11/20",
+   "by_subject": {
+    "BUSINESS LAW AND PRACTICE": [
+     20,
+     9
+    ]
+   },
+   "mistakes": [
+    {
+     "q": 13,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "A company granted an all‑assets floating charge to a bank. The security document contained a covenant prohibiting the creation of any later fixed charge without the bank’s prior written consent. The company registered particulars of the charge at Companies House shortly after completion. Six months later, the company granted a fixed charge over identified manufacturing equipment to a different bank. That bank searched the Companies House register before completion and noted the existence of the earlier floating charge. It did not receive a copy of the floating charge instrument and was not told about the covenant. The company did not obtain the first bank’s consent to the fixed charge. The second bank registered its fixed charge within the relevant filing period. The company later experienced cash‑flow difficulties. Both banks asserted claims over the charged equipment. Which of the following statements best describes the priority and effect between the banks’ security interests over the equipment?",
+     "picked": "Priority lies with Bank B’s fixed charge, because a fixed charge outranks an earlier floating charge, and Bank B lacked actual notice of the negative pledge.",
+     "correct": "Priority lies with Bank B’s fixed charge; Bank A’s remedy is a contractual claim against the company for breach of covenant.",
+     "why": "This is the best option. A later fixed charge takes priority over an earlier floating charge unless the later lender had actual notice of a negative pledge, which it did not; Bank A’s remedy is contractual.",
+     "picked_feedback": "No. This correctly identifies priority and the notice point, but it does not address the effect on Bank A. The question asks for priority and effect."
+    },
+    {
+     "q": 10,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "An employee of a UK‑resident company is awarded a discretionary bonus. Before any cash is paid, the employee signs an assignment directing the company to pay any bonus to a third‑party trust established by an offshore trustee. The company pays an equivalent sum into the trust instead of paying the employee. Two months later, the trustee advances a repayable-on‑demand loan to the employee. The employer does not operate PAYE on the loan. The arrangement is not notified under DOTAS. No other payments are made. Which of the following best describes the Income Tax position?",
+     "picked": "The employment income is treated as general earnings under section 62 at the date the employer awards the bonus, despite the diversion to a trust.",
+     "correct": "The employment income is charged to Income Tax under Part 7A when the trustee makes the loan; PAYE applies, and DOTAS disclosure has no bearing.",
+     "why": "This is the best option. A trustee loan funded by the employer is a ‘relevant step’ under Part 7A ITEPA 2003 (s.554C), charging employment income when the loan is made (s.554Z2). That income is subject to PAYE under ITEPA/PAYE Regulations. DOTAS affects disclosure and penalties, not whether the income is chargeable.",
+     "picked_feedback": "No. While s.62 can apply in some cases (cf. Rangers [2017] UKSC 45), the fact pattern targets third‑party provision of a loan. Part 7A is the specific charging code for such disguised remuneration; the loan is the taxable ‘relevant step’, making this option less accurate."
+    },
+    {
+     "q": 14,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "An employer operates a reward plan using an offshore employee benefit trust. An employee receives a letter stating a provisional award of £120,000, subject to trustee discretion and scheme rules. Two weeks later, the employer pays £120,000 into the trust and requests that the trustees allocate the sum to a sub‑trust for the employee. The trustees execute a document allocating the £120,000 to the employee’s sub‑trust and record that the sub‑trust is to make an interest‑free, repayable‑on‑demand loan to the employee upon request. No further conditions remain other than administrative steps by the trustees. One week later, the trustees advance an interest‑free loan of £120,000 to the employee. The loan is not written off. No PAYE has been operated to date. Which of the following statements best identifies when the employment income is taxed on these facts?",
+     "picked": "The employment income is taxed when the employer funds the main trust, before any allocation to a sub‑trust.",
+     "correct": "The employment income is taxed when the trustees allocate the sum to the employee’s sub‑trust with directions to lend on demand.",
+     "why": "This is the best option. Allocation earmarked the £120,000 for the employee and created an immediate enforceable right to an on‑demand loan, a relevant step under ss 554C–554E ITEPA 2003, which triggers the Part 7A charge at that time.",
+     "picked_feedback": "No. Funding the main trust is too early; until value is earmarked for a specific employee there is no relevant step in relation to that employee under Part 7A."
+    },
+    {
+     "q": 3,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "An individual holds 6% of the ordinary share capital in a trading company. They became a director and acquired the shares twenty months ago. They plan to sell the entire holding next month at a gain to an unconnected buyer. They intend to use most of the sale proceeds to purchase plant and machinery for a new sole trade that will start immediately after the sale. No part of the sale will be by way of gift. Which of the following best describes the availability of Business Asset Disposal Relief and any alternative capital gains tax reliefs on this sale?",
+     "picked": "On these facts, BADR applies because the individual holds at least 5% of the ordinary share capital and is currently a director, suggesting active involvement. Reinvestment plans are entirely irrelevant, so the entire gain is charged at the BADR rate.",
+     "correct": "On these facts, BADR is not available because the two‑year qualifying period is not met. Rollover, holdover and incorporation relief do not apply to a straightforward sale of shares for cash.",
+     "why": "This is the best option. BADR requires a two‑year period for share disposals, which is not met, and the other cited reliefs do not apply to a cash sale of shares.",
+     "picked_feedback": "No. BADR for shares requires a two‑year qualifying period ending with disposal. Only twenty months have passed, so the condition is not satisfied."
+    },
+    {
+     "q": 5,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "An individual owned 100% of an unquoted trading company for over two years and was an employee throughout. On 20 June 2025 the individual sold all shares for £500,000. Acquisition cost was £100,000; legal and broker fees on sale were £5,000. There were no other capital disposals in 2025/26 and no capital losses. The individual has used none of the Capital Gains Tax annual exempt amount for 2025/26. For 2025/26: the annual exempt amount is £3,000. Gains qualifying for Business Asset Disposal Relief on disposals on or after 6 April 2025 are charged at 14%. Main CGT rates (non‑BADR) are 18%/24%. The individual’s taxable income places them fully in the higher rate band. Which of the following best states the individual’s Capital Gains Tax payable for 2025/26 on this share sale?",
+     "picked": "The CGT payable is £55,300.",
+     "correct": "The CGT payable is £54,880.",
+     "why": "This is the best option. Proceeds £500,000 less cost £100,000 and fees £5,000 give a gain of £395,000; deduct the £3,000 AEA to £392,000 and apply the 14% BADR rate, yielding £54,880.",
+     "picked_feedback": "No. It applies the 14% BADR rate to £395,000 but fails to deduct the £3,000 annual exempt amount first; the taxable gain is £392,000, not £395,000."
+    },
+    {
+     "q": 16,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "A shareholder in a company sells 40% of her shares to an unrelated third party, resulting in a capital gain. During the same tax year she disposes of a partnership interest as a retiring partner, receiving capital proceeds. She states that she worked over 45 hours per week in both the partnership and in connection with her shareholding. Capital losses from a prior year remain unused. She also received dividend income in the same period. Which of the following best describes the shareholder’s eligibility for reliefs and the application of CGT and income tax to her disposals and gains?",
+     "picked": "She can claim BADR on both disposals because her full‑time involvement and retirement indicate qualifying business disposals, and she can also set off prior capital losses, with both gains then taxed at the reduced BADR CGT rate.",
+     "correct": "BADR may apply to both the share disposal and the partnership disposal if their respective qualifying conditions are met, and non-qualifying gains attract standard CGT rates, with allowable prior capital losses available for set-off.",
+     "why": "BADR may apply to either or both disposals, but each must satisfy its own qualifying conditions. The share disposal generally requires the two-year personal company, trading company and officer or employee conditions, while the partnership disposal generally requires ownership of a qualifying business for two years. Working over 45 hours a week does not establish entitlement to either relief. Non-qualifying gains fall within the standard CGT regime, and unused allowable prior capital losses may reduce gains remaining above the annual exempt amount.",
+     "picked_feedback": "This overstates entitlement. Full‑time involvement and retirement do not automatically make both disposals qualify for BADR, and the 18% rate applies only where all statutory conditions are met. While prior losses may be set off, both gains will not necessarily be taxed at the reduced BADR rate."
+    },
+    {
+     "q": 1,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "A family-run manufacturing company is undergoing restructuring to keep ownership within the family across generations. The director intends to transfer 30% of his shares to his son and to gift a property, used for business storage, with an estimated value of £500,000. The company is an active trading manufacturing business, and the director has owned the shares for more than two years. The company intends this strategy to favour inheritance tax planning. The remaining shareholders hold minor stakes. How might business property relief affect the inheritance tax position arising from the director's transfer of 30% of his shares and his gift of the business-used property to his son?",
+     "picked": "The property gift is automatically a capital gains tax disposal at market value to a connected person, so CGT is the main concern and BPR has no bearing on the inheritance tax position.",
+     "correct": "The share transfer may qualify for up to 100% business property relief if the company is a qualifying trading company and the ownership and other conditions are met.",
+     "why": "This is the best option. Business property relief can provide up to 100% relief from inheritance tax on transfers of qualifying shares in a trading company where the company and the shares meet the statutory conditions (eg the company is trading and required periods of ownership—normally two years—have been satisfied).",
+     "picked_feedback": "No. While a lifetime gift to a connected person is a CGT disposal at market value, CGT and IHT are separate. BPR can still affect the IHT treatment of qualifying business assets; it is not irrelevant to IHT."
+    },
+    {
+     "q": 7,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "A partner in a family partnership owns and operates a bakery business. The partnership’s assets include two freehold properties: one used for the bakery’s retail operations and another let to a local restaurant under a commercial lease. The let property generates significant annual rental income. The partner’s partnership interest is valued at £600,000, with £200,000 attributable to her share of the let property and £400,000 to the trading assets of the bakery. The partner has held her interest for five years. Which of the following best states the extent to which the partner’s partnership interest would qualify for Business Property Relief on her death?",
+     "picked": "Only assets used for trading purposes within the partnership are eligible for Business Property Relief",
+     "correct": "Relief may be available at 100%, but further facts are needed to determine whether the let property element qualifies",
+     "why": "This is the best option. A qualifying partnership interest can attract 100% relief within the available allowance, but excepted assets are excluded. The facts do not establish whether the letting forms part of a qualifying hybrid business, so the £200,000 cannot be excluded automatically.",
+     "picked_feedback": "No. The trading-use restriction is too narrow because assets used in the investment activities of a qualifying hybrid business can also be covered."
+    },
+    {
+     "q": 9,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "A sole trader running a small design studio has been made bankrupt on the petition of an unpaid trade creditor. She has submitted a statement of her assets and liabilities to the Official Receiver (OR), including information about business equipment, a business car, and a personal bank account. Her disclosed liabilities consist of outstanding business bills and a substantial personal loan. She has also told the Official Receiver about a prior payment to family members for a private debt, and the transfer of a valuable painting to her daughter within the last year. All known creditors have been notified of the bankruptcy and the Official Receiver has begun enquiries into her affairs. Which of the following best describes how a trustee in bankruptcy is appointed and their main role in the sole trader's case?",
+     "picked": "Creditors may convene a meeting to choose a trustee; otherwise, the Official Receiver continues as trustee",
+     "correct": "The Official Receiver automatically becomes trustee unless creditors appoint a licensed insolvency practitioner",
+     "why": "This is the best option. It accurately reflects the statutory default that the Official Receiver (OR) becomes trustee on the making of a bankruptcy order unless creditors appoint a licensed insolvency practitioner, and it encompasses both appointment and the trustee’s role.",
+     "picked_feedback": "No. This option correctly states that creditors can appoint an alternative trustee and that the Official Receiver continues otherwise, but it implies a meeting is the only mechanism for creditor action and so is slightly less precise than the best option."
+    }
+   ],
+   "captured": "2026-12-31"
+  },
+  "e3278d56-6331-47cc-a376-e9d9c4e2d7b6": {
+   "title": "MINI MOCK FLK1 · 2 of 5",
+   "score": "52% 13/25",
+   "by_subject": {
+    "BUSINESS LAW AND PRACTICE": [
+     4,
+     2
+    ],
+    "DISPUTE RESOLUTION": [
+     3,
+     1
+    ],
+    "CONTRACT LAW": [
+     4,
+     3
+    ],
+    "TORT LAW": [
+     5,
+     3
+    ],
+    "LEGAL SYSTEM OF ENGLAND AND WALES": [
+     3,
+     1
+    ],
+    "CONSTITUTIONAL AND ADMINISTRATIVE LAW AND EU LAW": [
+     1,
+     0
+    ],
+    "LEGAL SERVICES": [
+     3,
+     2
+    ],
+    "ETHICS AND PROFESSIONAL CONDUCT": [
+     2,
+     0
+    ]
+   },
+   "mistakes": [
+    {
+     "q": 11,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "A sole trader began making taxable supplies earlier in the year. On 1 June, the trader signed a binding supply contract that made it reasonable to expect taxable supplies in the following 30 days to exceed the VAT registration threshold. The trader issued several sales invoices on 15 June bearing the wording “plus VAT”. On 30 June, the trader’s rolling 12‑month taxable turnover exceeded the registration threshold. The trader submitted an online VAT1 on 20 July. There was no prior application for voluntary early registration and no agreement with HMRC to register from an earlier date. Which of the following best states the effective date of registration for VAT?",
+     "picked": "The effective date of registration is 30 June.",
+     "correct": "The effective date of registration is 1 June.",
+     "why": "This is the best option. Under VATA 1994 Sch 1 para 1(1)(b) and para 6(2), the forward look liability arose when the expectation existed (1 June), and that date is the EDR; it precedes any date from the backward look.",
+     "picked_feedback": "No. Although the 12‑month threshold was exceeded by 30 June, under the backward look the EDR would be 1 August, and in any event the forward look produced an earlier EDR of 1 June."
+    },
+    {
+     "q": 6,
+     "status": "wrong",
+     "subject": "BUSINESS LAW AND PRACTICE",
+     "stem": "A private company entered a term loan with a lender on 1 March. The company executed an all‑assets debenture in favour of the lender, creating fixed and floating charges over its undertaking. The lender did not deliver particulars of the charge to the registrar within 21 days. On 10 April, the lender discovered the omission. On 12 April, the company granted a fixed charge over specific production equipment to a second lender. The second lender’s lawyers had reviewed a copy of the earlier debenture before completion. The second lender filed particulars at Companies House on 15 April. The company continues to trade and is not subject to any insolvency process. Which of the following statements best describes the legal position as between the lenders?",
+     "picked": "The first lender’s charge is void against creditors for want of registration, but the underlying debt does not become immediately payable, because acceleration depends on the loan contract’s events of default, not on a Companies Act filing failure.",
+     "correct": "First lender’s unregistered charge is void against creditors; the secured sum is immediately payable; the second lender’s fixed charge ranks ahead; the first lender may seek late registration by court order.",
+     "why": "This is correct. Under CA 2006 s. 859H, the unregistered charge is void against a creditor such as the second lender and the secured money becomes immediately payable; the second lender’s fixed charge therefore has priority. The first lender may apply under s. 859F for a court order permitting late registration, typically without disturbing rights already acquired.",
+     "picked_feedback": "No. Under CA 2006 s. 859H, if a registrable charge is not registered within 21 days, it is void against relevant third parties and the money secured becomes immediately payable as a matter of statute, not only under contractual events of default."
+    },
+    {
+     "q": 15,
+     "status": "wrong",
+     "subject": "DISPUTE RESOLUTION",
+     "stem": "A claimant sues a company for negligent design. The claimant intends to rely on an email written by the company’s former engineer describing the design choices on the project. The email was created contemporaneously. The engineer now works abroad and declines to attend the trial or give video evidence. No hearsay notice was given until the trial was listed. The defendant maintains the email should not be used. Which of the following best describes the legal position on admissibility and weight of the email?",
+     "picked": "The hearsay is inadmissible because notice was not given before trial, contrary to procedural rules.",
+     "correct": "The hearsay is admissible. Weight is assessed under section 4, and lack of cross-examination may reduce it.",
+     "why": "This is the best option. Hearsay is admissible (CEA 1995, s 1) and late notice does not bar it (s 2(4); CPR r 33.2(3)). The judge must assess weight under s 4, and inability to cross-examine the maker will commonly reduce weight, though contemporaneity may increase it.",
+     "picked_feedback": "No. Failure to give timely hearsay notice does not affect admissibility in civil cases, though it may affect weight and costs (CEA 1995, s 2(4); CPR r 33.2(3))."
+    },
+    {
+     "q": 24,
+     "status": "wrong",
+     "subject": "CONTRACT LAW",
+     "stem": "A supplier and a retailer have a written supply agreement for quarterly deliveries at a fixed price of £100,000 per quarter, payable within 30 days of invoice. The retailer places its usual order for the April–June quarter. In mid‑March, the retailer emails that it faces cash‑flow pressure. The supplier replies by email: \"For the April–June quarter we will accept £80,000 in full and final settlement if paid by 30 June.\" No other term is mentioned. The retailer pays £80,000 on 28 June. Relying on the reduction, it refrains from drawing an overdraft and commits funds to a time‑limited marketing purchase. In early July, the supplier issues an invoice seeking the £20,000 balance for the April–June quarter and states that from July the price reverts to the contract rate. The retailer pays the contract rate for the July–September quarter. The supplier continues to demand the £20,000 relating to April–June. No consideration was provided for the reduction. Which of the following statements best describes the legal effect of the March email on the April–June price and the position thereafter?",
+     "picked": "The variation is ineffective because consideration is absent, leaving the retailer liable for the unpaid £20,000 and the full contractual charges for subsequent deliveries.",
+     "correct": "The variation is binding for the April–June quarter under promissory estoppel, extinguishing the £20,000 balance, while the contract price revives thereafter.",
+     "why": "This is the best option. Although part payment lacks consideration (Foakes v Beer), promissory estoppel applies due to a clear promise and reliance, making it inequitable to claim the £20,000 for April–June; the original price revives prospectively for later quarters on notice (High Trees; Tool Metal; Collier).",
+     "picked_feedback": "No. Absence of consideration prevents enforcement of the reduction at common law, but promissory estoppel bars recovery of the £20,000 on these facts. Subsequent deliveries remain payable at the contract rate."
+    },
+    {
+     "q": 16,
+     "status": "wrong",
+     "subject": "CONTRACT LAW",
+     "stem": "A conference organiser hired a university hall for a one‑day technology conference on a Friday in mid‑June, with access from 06:00 for build and vacant possession by 23:00. The written agreement identified the specific hall and date, with no substitution clause. Two days before the event, the university’s estates team discovered structural movement in the hall’s roof trusses during routine inspection. The university closed the hall immediately on safety grounds pending structural assessment. Other rooms on campus remained open, but the hire covered only the hall. Neither party caused the issue. The organiser had booked speakers and equipment for the Friday. Which of the following best describes whether the hire contract is frustrated?",
+     "picked": "The contract is not frustrated because the organiser could use another room on campus with reasonable adjustments and additional planning.",
+     "correct": "The contract is frustrated because the specified hall's closure on the fixed date makes agreed performance impossible without fault.",
+     "why": "This is the best option. The unforeseen safety closure made the specified hall unavailable on the fixed date, rendering the agreed performance impossible without fault, which frustrates the contract (Taylor v Caldwell; Davis Contractors).",
+     "picked_feedback": "No. The contract specified that hall only; using another room would be a different performance and requires a new agreement. Frustration assesses impossibility of the agreed performance, not availability of alternatives outside the contract."
+    },
+    {
+     "q": 9,
+     "status": "wrong",
+     "subject": "CONTRACT LAW",
+     "stem": "A consultancy agreed a fixed fee of £60,000 with a company to deliver a strategic report on entering a new market. The written contract required payment within 30 days of delivery. The consultancy delivered the report with an invoice for £60,000. Two weeks later the company entered compulsory liquidation. The liquidator used the report’s analysis when marketing the business and completed an asset sale. No part of the fee has been paid. The consultancy did not hold any security, retention of title, or escrow. The contract was not rescinded or terminated before delivery. The liquidator invited creditors to submit proofs of debt. Which of the following best describes the proper route for the consultancy to seek recovery and whether a claim in unjust enrichment is available?",
+     "picked": "The consultancy’s recovery is a provable contractual debt that ranks as an expense of the liquidation because the liquidator used the report post‑appointment, implying it was a necessary ongoing service.",
+     "correct": "The consultancy’s recovery is an unsecured provable contractual debt in the liquidation, with the subsisting contract excluding unjust enrichment and the report’s use giving no proprietary right to sale proceeds.",
+     "why": "This is the best option. An operative contract governs the enrichment and fixes the price, so recovery is by proving a contractual debt in the liquidation. Restitution is generally barred and no proprietary remedy or automatic priority arises from use of the report.",
+     "picked_feedback": "No. Use of pre‑appointment services does not transform the claim into an expense of the liquidation, even if beneficial to the liquidator. The proper ranking is as an unsecured provable debt unless a statutory or agreed priority applies."
+    },
+    {
+     "q": 17,
+     "status": "wrong",
+     "subject": "TORT LAW",
+     "stem": "An owner of a disused quarry maintained perimeter fencing with warning notices stating “Danger: Deep water.” Several holes appeared in the fencing over recent weeks. Two weeks ago, security reports recorded groups of teenagers entering the site to swim at dusk. A 15‑year‑old climbed through a hole shortly after sunset and jumped from a low ledge into the water, sustaining a spinal injury. The owner had arranged for a contractor to repair the fencing the following month and had added two further warning signs near the main gate. Site inspections took place weekly. The owner had received an email from the local council noting repeated trespass incidents and the risk of injury around the ledges. Which of the following best states whether a duty to the trespasser arises under the occupiers’ liability regime for non‑visitors on these facts?",
+     "picked": "A duty to the trespasser does not arise because the injury resulted from the teenager’s voluntary jump rather than from the state of the premises at the quarry itself.",
+     "correct": "A duty to the trespasser arises because the owner knew of the danger and of frequent trespass, and it is reasonable to offer protection beyond warnings given the open fencing.",
+     "why": "This is the best option.",
+     "picked_feedback": "No."
+    },
+    {
+     "q": 19,
+     "status": "wrong",
+     "subject": "TORT LAW",
+     "stem": "A local authority manages a coastal country park with unfenced cliff paths above a steep, grassy slope leading to a rock ledge. At the main car park and at a viewpoint, signs warn of unstable cliffs and instruct users to keep to marked paths. A rope barrier was placed that morning across a trodden track that descends from the path towards the ledge after small rockfalls were reported two days earlier. On a dry summer afternoon, an adult visitor leaves the marked path, steps over the rope barrier and clambers down the slope in walking shoes. The slope consists of natural grass, loose scree and exposed rock. Wardens have previously observed some visitors using the track for photographs, and recorded one minor slip two weeks earlier without injury. As the visitor reaches the ledge, he slips on loose gravel and falls, sustaining serious injuries. Which of the following best states the occupier’s duty under the Occupiers’ Liability Act 1984 on these facts?",
+     "picked": "On these facts, the occupier owes a duty but it is discharged by taking reasonable steps to warn and discourage, which were implemented here.",
+     "correct": "On these facts, the occupier owes no duty under the 1984 Act: the risk was an obvious natural feature and reasonable warnings were provided.",
+     "why": "This is the best option. Under s.1(3)(c) and Tomlinson, an occupier is not reasonably expected to protect competent adults from obvious natural risks; clear signage and a rope barrier made the danger plain, so no duty arose.",
+     "picked_feedback": "No. While warnings and the rope barrier would likely discharge any duty (s.1(5)), Tomlinson indicates the better view is that s.1(3)(c) is not met for obvious natural features, so the duty never arises."
+    },
+    {
+     "q": 23,
+     "status": "wrong",
+     "subject": "TORT LAW",
+     "stem": "A quarry company operated a reservoir next to its excavation site. The reservoir stored water used in the quarry's operations. Over several days, record‑breaking rainfall caused the reservoir to overflow, allowing water to escape onto a neighbouring property and flood a logistics company’s warehouse. The rainfall levels exceeded all official regional records and such intensity had not been seen in over ninety years. The reservoir was regularly maintained under local guidelines and inspected annually, with no prior structural defects noted. Emergency pumps were deployed during the rainfall, but the escape still occurred. The logistics warehouse was situated on lower ground. The owners kept goods directly on the floor, despite previous advice to elevate them during potential flood events. The area had no previous record of flood damage. Which of the following statements best describes the quarry company’s potential liability for damage caused by the escape of water under the rule in Rylands v Fletcher?",
+     "picked": "Liability arises because maintaining a reservoir is a non‑natural use of land, even if the rainfall was unprecedented.",
+     "correct": "Liability does not arise if the escape resulted solely from a wholly unforeseeable Act of God.",
+     "why": "This is the best option. Under Rylands v Fletcher and subsequent authority, a wholly unforeseeable natural event that alone caused the escape (an Act of God) can exclude strict liability where the defendant took reasonable care and precautions, which the facts indicate here.",
+     "picked_feedback": "No. Maintaining a reservoir is prima facie a non‑natural use and can give rise to liability, but this ignores available defences (for example a wholly unforeseeable Act of God) which may displace strict liability in appropriate facts."
+    },
+    {
+     "q": 7,
+     "status": "wrong",
+     "subject": "LEGAL SYSTEM OF ENGLAND AND WALES",
+     "stem": "A company is the respondent to an interim application listed in the High Court (King’s Bench Division). It has arranged for its managing director to attend. It will also be accompanied by an employed solicitor who does not hold higher rights of audience, an independent Chartered Legal Executive practitioner who holds civil higher rights of audience, and the company’s retained HR consultant. No barrister has been instructed. Which of the following best states who has a right of audience to address the High Court at this hearing?",
+     "picked": "The employed solicitor without higher rights has a right of audience because this is an interim application.",
+     "correct": "The CILEX practitioner with civil higher rights has a right of audience to address the High Court at this hearing.",
+     "why": "This is the best option. Exercising a right of audience is a reserved legal activity under the Legal Services Act 2007. A CILEX practitioner holding civil higher rights is an authorised person and may appear in the High Court.",
+     "picked_feedback": "No. A solicitor needs higher rights of audience to advocate in the High Court; the nature of the application (interim) does not relax this requirement."
+    },
+    {
+     "q": 21,
+     "status": "wrong",
+     "subject": "LEGAL SERVICES",
+     "stem": "A legal services company is authorised and regulated by CILEx Regulation as an entity. A non‑lawyer investor holds 25% of the shares and is a director. The company employs three chartered legal executives. One holds civil litigation and advocacy practice rights. Another undertakes private client work but does not yet hold probate practice rights. None of the employees is a solicitor. The directors plan to expand work. They intend to offer conveyancing, including drafting transfers and submitting Land Registry applications. They also intend to administer estates for the public, including preparing papers on which to found applications for grants. For existing corporate clients, they plan to issue and run County Court debt claims within the small claims track. They wish to keep CILEx Regulation as their regulator rather than apply to the Solicitors Regulation Authority or the Council for Licensed Conveyancers. They plan to recruit a chartered legal executive with conveyancing and probate practice rights within three months. No changes are proposed to the ownership structure. Which of the following best describes the company’s available licensing route for the planned services under its existing regulatory family?",
+     "picked": "The company must switch to the Solicitors Regulation Authority because only the SRA can authorise conveyancing and probate at entity level, and CILEx Regulation cannot license those reserved activities.",
+     "correct": "The company can be licensed by CILEx Regulation as a licensed body to carry on reserved instrument activities, probate activities, and conduct of litigation where practice‑rights holders supervise and undertake the work. An SRA licence is not required.",
+     "why": "This is the best option. CILEx Regulation can license entities (including ABS) for reserved instrument activities, probate activities, and conduct of litigation, provided authorised Chartered Legal Executives with the relevant practice rights undertake or supervise the work.",
+     "picked_feedback": "No. CILEx Regulation is an approved regulator and licensing authority for conveyancing (reserved instrument) and probate activities as well as conduct of litigation."
+    },
+    {
+     "q": 2,
+     "status": "wrong",
+     "subject": "LEGAL SERVICES",
+     "stem": "An SRA‑authorised firm provides family law services and also runs a ‘Debt Solutions’ microsite that advertises debt counselling and credit broking to the public as a separate service. Some instructions come from individuals who are not otherwise legal clients. Staff receive commission from lenders, which is rebated to clients. The firm is not FCA‑authorised. It is arranging a consolidation loan for a current divorce client and plans wider social‑media advertising for its debt services next month. Which of the following best states the regulatory position on whether the firm can rely on the Part 20 exemption or requires FCA authorisation?",
+     "picked": "The firm can rely on the Part 20 exemption for arranging the loan for the divorce client, but stand‑alone public marketing would fall outside the exemption.",
+     "correct": "The firm requires FCA authorisation because it markets debt services as a stand‑alone offering and accepts non‑client instructions.",
+     "why": "This is the best option. The Part 20 exemption covers only regulated activities that arise out of, or are complementary to, a particular professional service to a particular client, provided in a manner incidental to the firm’s professional services (FSMA 2000 s.327(4); SRA Financial Services (Scope) Rules, rule 2.1). Debt services sold through a stand‑alone microsite to people who are not legal clients meet neither condition. Because the firm carries on and holds itself out as carrying on regulated activities outside the exemption, it fails s.327(5) and needs FCA authorisation.",
+     "picked_feedback": "No. The divorce client’s loan might on its own arise out of the family law retainer, but s.327(5) FSMA 2000 requires that the firm does not carry on, or hold itself out as carrying on, any regulated activity outside the exemption. Its stand‑alone debt services breach that condition, so the exemption is lost for the divorce client’s loan as well."
+    }
+   ],
+   "captured": "2026-12-31"
   }
  }
 }
