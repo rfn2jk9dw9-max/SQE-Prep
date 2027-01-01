@@ -1532,6 +1532,8 @@ const GEN_SITTINGS = [
   { k:2, date:'2027-01-12', paper:'FLK1', mins:30, qs:17 },
   { k:3, date:'2027-01-13', paper:'FLK1', mins:30, qs:17 },
   // Extra sittings, ON TOP of the day's Law Drills set (Ghita, 30 Dec: "I'll do it all, just add them").
+  // Contract, after 55% in contract on the COLP FLK1 practice assessment (31 Dec). Listed before k4 and k5 so it keeps 5 Jan.
+  { k:6, date:'2027-01-05', paper:'FLK1', mins:36, qs:20, extra:true, link:'CONT', title:'Mock tool: Generated, contract' },
   { k:4, date:'2027-01-01', paper:'FLK2', mins:30, qs:17, extra:true },
   { k:5, date:'2027-01-05', paper:'FLK2', mins:30, qs:17, extra:true },
 ];
@@ -1581,14 +1583,14 @@ function makeGenRow(id, status) {
   el.innerHTML =
     '<div class="card-head">'+
       '<span class="card-code" style="color:#2dd4bf">🎯 '+g.paper+'</span>'+
-      '<span class="card-title">Mock tool: Generated, weak chapters</span>'+
+      '<span class="card-title">'+(g.title || 'Mock tool: Generated, weak chapters')+'</span>'+
       '<span class="card-check">'+(ticked ? '✓' : '')+'</span>'+
       '<span class="badge">'+(ticked ? '✓ Done' : g.qs+' q · '+Math.round(g.qs*1.8)+' min')+'</span>'+
     '</div>'+
     '<div class="card-sub">'+
       '<span style="opacity:.75">'+(ticked ? 'Done · tap to undo'
         : (g.extra ? 'On top of the Law Drills set' : 'In place of a repeat Law Drills set')+' · unseen questions first · explanations at the end')+'</span>'+
-      '<a class="card-link" href="SQE1_MockExam_Standalone.html#gen='+g.paper+'-'+g.mins+'" target="_blank" rel="noopener">↗ Open</a>'+
+      '<a class="card-link" href="SQE1_MockExam_Standalone.html#gen='+(g.link || g.paper+'-'+g.mins)+'" target="_blank" rel="noopener">↗ Open</a>'+
     '</div>';
   return el;
 }

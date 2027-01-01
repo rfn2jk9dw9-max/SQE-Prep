@@ -2038,5 +2038,345 @@
   "source": "Generated LAND4.6",
   "chapter": "LAND4.6",
   "explanation": "A section 146 notice is needed before forfeiture for any breach except non-payment of rent. The notice gives the tenant the chance to put the breach right. A forfeiture clause must be in the lease for either breach, but having one does not remove the need for a notice. The rule applies whether the landlord re-enters peaceably or goes to court. (Manual 4.6.5.5)"
+ },
+ {
+  "id": "CONT1.1-1",
+  "question_text": "The owner of a removals business emails a builder: 'I will sell you my spare van for £9,000. Let me know by Friday.' On Wednesday the builder replies: 'Would you be able to deliver it to my yard, or would I have to collect it?' The owner does not answer. On Thursday the builder emails: 'I will take the van for £9,000.' The owner replies that he has changed his mind and that the builder's first email ended the offer. Is there a contract for the sale of the van?",
+  "options": [
+   "Yes, because the builder's first email only asked for information.",
+   "No, because the owner never answered the question about delivery.",
+   "No, because the builder's first email was a counter-offer.",
+   "Yes, because the offer had to stay open until Friday.",
+   "No, because the owner withdrew before the van was delivered."
+  ],
+  "correct_index": 0,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.1",
+  "chapter": "CONT1.1",
+  "explanation": "A counter-offer changes the terms and destroys the original offer. A question about how the deal would work does not. The builder's Wednesday email proposed nothing new, so the offer was still open on Thursday and he accepted it as it stood. The Friday date is not the reason: an offer stated to be open for a set time can be withdrawn earlier unless the other side has paid to keep it open. The owner simply did not withdraw it in time. (Manual 1.1.3.4)"
+ },
+ {
+  "id": "CONT1.1-2",
+  "question_text": "The manager of a conference centre emails a furniture supplier: 'We are looking at stackable chairs for the spring. What is your lowest price?' The supplier replies: 'Lowest price £22 a chair.' The manager answers the same day: 'Agreed. Please supply 300 chairs at £22 each.' Two days later the supplier says that its costs have risen and that the chairs will be £27 each. The manager insists that the price was fixed at £22. Is the supplier bound to supply the chairs at £22 each?",
+  "options": [
+   "No, because the manager's reply was a counter-offer.",
+   "No, because the supplier had only stated a price and had not made an offer.",
+   "No, because the supplier revoked its offer before the chairs were delivered.",
+   "Yes, because the manager accepted the supplier's offer on its exact terms.",
+   "Yes, because a price given to a business customer is binding once it is in writing."
+  ],
+  "correct_index": 1,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.1",
+  "chapter": "CONT1.1",
+  "explanation": "A bare statement of price given in answer to an enquiry is not an offer. It does not show an intention to be bound if the other side says yes. The manager's reply was therefore the first offer, and the supplier was free to refuse it. The first question is always whether there was an offer at all. If there was not, acceptance and revocation do not arise. (Manual 1.1.3.1)"
+ },
+ {
+  "id": "CONT1.1-3",
+  "question_text": "A woman lends her former colleague £6,000 under an agreement that requires repayment by bank transfer on 30 June. On 1 June the woman needs money quickly. She tells him that if he pays her £5,000 that day she will treat the whole debt as settled. He transfers £5,000 the same afternoon. In July the woman asks him for the remaining £1,000. He has not changed his spending or his plans because of what she said. Can the woman recover the £1,000?",
+  "options": [
+   "Yes, because payment of a smaller sum can never settle a larger debt.",
+   "No, because paying early at her request was fresh consideration.",
+   "Yes, because the agreement to accept less was not made by deed.",
+   "No, because she is prevented by promissory estoppel from going back on her promise.",
+   "No, because a creditor who accepts a payment waives the balance."
+  ],
+  "correct_index": 1,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.1",
+  "chapter": "CONT1.1",
+  "explanation": "The basic rule is that part payment on the due date does not settle the whole debt, because the debtor gives nothing new. There are exceptions, and one is where the debtor gives an extra benefit, such as paying on an earlier date. He paid four weeks early because she asked him to, so the new agreement is supported by consideration. Promissory estoppel is not the answer: it needs a change of position in reliance on the promise, and there was none. Look for fresh consideration before turning to estoppel. (Manual 1.1.5.8)"
+ },
+ {
+  "id": "CONT1.1-4",
+  "question_text": "A landlord lets a shop for ten years at £3,000 a month. In the third year nearby roadworks reduce the tenant's trade. The landlord writes: 'Because of the roadworks, I will accept £2,000 a month for the time being.' The tenant gives nothing in return, but relies on the letter and keeps on a member of staff he would otherwise have dismissed. The roadworks finish after eight months and trade returns to normal. The landlord now wants the rent to go back to £3,000 a month for the future. What is the position on future rent?",
+  "options": [
+   "The landlord can charge £3,000 only if it obtains a declaration from the court.",
+   "The landlord cannot charge more than £2,000, because the lease was varied by the letter.",
+   "The landlord can charge £3,000 again after giving reasonable notice.",
+   "The landlord can charge £3,000 only if the tenant agrees and is given something in return.",
+   "The landlord cannot charge more than £2,000, because the tenant relied on the letter."
+  ],
+  "correct_index": 2,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.1",
+  "chapter": "CONT1.1",
+  "explanation": "The letter was not supported by consideration, so it did not vary the lease. The tenant can rely on promissory estoppel, because there was a clear promise and he acted on it. But estoppel generally suspends rights and does not end them. The landlord can return to the full contractual rent for the future by giving reasonable notice. (Manual 1.1.6)"
+ },
+ {
+  "id": "CONT1.1-5",
+  "question_text": "A café owner telephones an electrician he knows and asks him to come at once, because the café has lost power on a busy day. He says: 'You will be paid for this, we can agree the figure later.' The electrician restores the power. A week later the café owner says: 'I will give you £350 for that work.' He then refuses to pay and argues that the work was finished before he promised the £350. Can the electrician enforce the promise to pay £350?",
+  "options": [
+   "No, because work done before a promise is always past consideration.",
+   "Yes, because he did the work at the owner's request and both understood that it would be paid for.",
+   "No, because no price had been agreed when the work was carried out.",
+   "Yes, because the owner's promise was a unilateral offer that the electrician accepted by doing the work.",
+   "Yes, because the owner received a practical benefit when the power came back."
+  ],
+  "correct_index": 1,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.1",
+  "chapter": "CONT1.1",
+  "explanation": "Past consideration is normally no consideration. The exception has three parts: the act was done at the request of the person who later made the promise, both sides understood that it would be paid for, and the payment would have been enforceable if promised in advance. All three are met. Compare the neighbour who mends a window without being asked: there is no prior request, so a later promise to pay is not enforceable. (Manual 1.1.5.4)"
+ },
+ {
+  "id": "CONT1.1-6",
+  "question_text": "Two sisters live near each other. One has a car and the other does not. Over coffee they agree that the first will usually drive the second to the supermarket on Saturdays and that the second will give her about £10 towards the petrol. Nothing is written down. The arrangement works for four months. Then the first sister stops driving without warning, and the second has to pay for taxis. The second sister wants to claim the cost of the taxis for breach of contract. Will the claim succeed?",
+  "options": [
+   "No, because the agreement was not in writing.",
+   "Yes, because the arrangement had been carried out for four months.",
+   "Yes, because the second sister paid money and so there was a binding contract.",
+   "No, because the second sister gave no consideration for the lifts.",
+   "No, because family members are presumed not to intend to be legally bound."
+  ],
+  "correct_index": 4,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.1",
+  "chapter": "CONT1.1",
+  "explanation": "There is an offer, an acceptance and consideration (£10 a week for a lift). What is missing is an intention to create legal relations. In domestic and social arrangements the law presumes that there is none, and nothing here rebuts the presumption. When a social question gives two 'no' answers, ask which element is really missing. Money changed hands, so it is not consideration. (Manual 1.1.7.1)"
+ },
+ {
+  "id": "CONT1.4-1",
+  "question_text": "A couple book a room for three nights in a seaside hotel at the hotel's normal rate. They want to attend a music festival that takes place in the town that weekend, but they do not mention this to the hotel. The week before, the festival is cancelled because its organiser has become insolvent. The hotel is open and the room is available. The couple have paid nothing yet. They tell the hotel that there is no point in coming and that the contract has ended by itself. Is the contract frustrated?",
+  "options": [
+   "No, because frustration applies only when the subject matter is destroyed.",
+   "No, because the couple should have checked whether the organiser was solvent.",
+   "Yes, because neither the couple nor the hotel caused the cancellation.",
+   "No, because the hotel can still provide the room that was booked.",
+   "Yes, because the couple's reason for the booking no longer exists."
+  ],
+  "correct_index": 3,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.4",
+  "chapter": "CONT1.4",
+  "explanation": "Frustration requires the contract to become impossible, illegal or fundamentally different. The contract is for a room, and a room can still be provided. The festival was the couple's own reason for coming, not the central purpose of the contract for both sides. That is the difference from the coronation cases. The last option is wrong because destruction is only one of the ways a contract can be frustrated. (Manual 1.4.5.5)"
+ },
+ {
+  "id": "CONT1.4-2",
+  "question_text": "A city announces that a royal procession will pass along the main street on 12 May. The owner of a flat on that street advertises it as 'Balcony with the best view of the procession, 12 May, 9am to 3pm, £900'. The flat normally lets for £90 a day. A company agrees to hire it for those hours, with payment due on the day. On 10 May the procession is cancelled because of the illness of a member of the royal family. The flat can still be used. What is the effect on the contract?",
+  "options": [
+   "It can be ended by the company, because the owner is in repudiatory breach.",
+   "It is frustrated, because the subject matter of the contract has been destroyed.",
+   "It is frustrated, because the procession was the central purpose of the contract for both parties.",
+   "It continues, because the company can still use the flat on that day.",
+   "It continues, because the contract has only become less valuable to the company."
+  ],
+  "correct_index": 2,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.4",
+  "chapter": "CONT1.4",
+  "explanation": "The non-occurrence of an event central to the contract is a frustrating event, though a rare one. The advertisement, the hours and the price all show that both sides were contracting for a view of the procession. In an ordinary booking where one side merely has a private reason for coming, the contract continues. There is no breach by the owner, and frustration ends the contract automatically, so there is no choice to make. (Manual 1.4.5.4)"
+ },
+ {
+  "id": "CONT1.4-3",
+  "question_text": "A school hires a theatre for one evening in March for £4,000 and pays £1,500 in advance. In February the theatre spends £600 on extra lighting for the school's show. A week before the show the theatre is destroyed by a fire that is nobody's fault. The contract says nothing about such an event. The school asks for its £1,500 back. How will the Law Reform (Frustrated Contracts) Act 1943 apply to the £1,500?",
+  "options": [
+   "The school can recover it, but the court may allow the theatre something for its expenses.",
+   "The school can recover it only if it proves that the theatre was at fault for the fire.",
+   "The theatre can keep all of it, because it was paid before the frustrating event.",
+   "The theatre can keep it and can also claim the remaining £2,500.",
+   "The school can recover all of it, because it received no benefit from the contract."
+  ],
+  "correct_index": 0,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.4",
+  "chapter": "CONT1.4",
+  "explanation": "The contract is frustrated because its subject matter has been destroyed. Under the Act, money paid before the frustrating event is repayable and money not yet paid ceases to be due. The court then has a discretion to let the party who was paid keep or recover a reasonable amount for expenses incurred before the event. The £600 spent on lighting is the kind of expense that the court can take into account. It does not have to allow it. (Manual 1.4.7)"
+ },
+ {
+  "id": "CONT1.4-4",
+  "question_text": "A haulage company agrees to carry machine parts from a factory to a customer once a week for a year at a fixed price. Both parties expect the lorries to use a bridge that is the shortest route, but the contract does not mention it. After two months the bridge is closed for the rest of the year for safety reasons. The only other road adds 50 miles to a journey of 200 miles, and the haulage company will now make a loss on every delivery. It tells the customer that it is no longer bound. Is the contract frustrated?",
+  "options": [
+   "Yes, because the haulage company cannot perform the contract without making a loss.",
+   "No, because the deliveries can still be made by a different route.",
+   "No, because the haulage company should have foreseen that the bridge might close.",
+   "Yes, because the closure of the bridge was not the fault of either party.",
+   "Yes, because performance is now radically different from what both parties expected."
+  ],
+  "correct_index": 1,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.4",
+  "chapter": "CONT1.4",
+  "explanation": "A contract is not frustrated because it has become more difficult, more expensive or less convenient. If there is another way to perform that is not fundamentally different in commercial terms, the contract continues. The parts can still be delivered, by a longer road and at a higher cost, and the company carries that risk because it agreed a fixed price. Lack of fault is necessary for frustration but is never enough on its own. (Manual 1.4.5.5)"
+ },
+ {
+  "id": "CONT1.4-5",
+  "question_text": "A company owns one large crane. It agrees to supply the crane and an operator to a builder for the first week of October. In August it receives a better offer for the same week from another customer and accepts it, expecting to be able to hire in a second crane. No other crane can be found. In late September it tells the builder that it cannot supply a crane and that the contract is frustrated because performance has become impossible. What is the legal position?",
+  "options": [
+   "The contract is not frustrated, because the crane has not been destroyed.",
+   "The contract is frustrated, because the shortage of cranes was outside the company's control.",
+   "The contract is not frustrated, because the company's own decision caused the problem.",
+   "The contract is frustrated, because the crane is no longer available for that week.",
+   "The contract is not frustrated, because the builder can still build without a crane."
+  ],
+  "correct_index": 2,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.4",
+  "chapter": "CONT1.4",
+  "explanation": "Self-induced frustration is no frustration. The crane is unavailable to the builder only because the company chose to promise it to someone else. The company is in breach and the builder can claim damages. The option about destruction reaches the right result for the wrong reason: a contract can be frustrated when the subject matter is merely unavailable, as long as neither party caused it. (Manual 1.4.5.5)"
+ },
+ {
+  "id": "CONT1.4-6",
+  "question_text": "A client engages a caterer to provide lunch at an event in September for £2,400, payable afterwards. In July, before the caterer has bought anything or been paid, the client telephones to say that the event may not go ahead. The caterer has been offered other work for that day. They agree on the telephone that the contract is at an end and that neither owes the other anything. In the end the caterer does not take the other work. Later the client decides to hold the event after all and says that the caterer must provide the lunch. Is the caterer still bound?",
+  "options": [
+   "No, because each gave up its rights against the other.",
+   "Yes, because an agreement to end a contract must be made by deed.",
+   "No, because the client is prevented by promissory estoppel from enforcing the contract.",
+   "No, because there was accord and satisfaction when the client telephoned.",
+   "Yes, because the caterer gave the client no money for the release."
+  ],
+  "correct_index": 0,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.4",
+  "chapter": "CONT1.4",
+  "explanation": "Both sides still had obligations to perform: the caterer to provide lunch and the client to pay. When each releases the other, each gives up something of value, and that is the consideration. This is bilateral discharge by agreement and no deed or writing is needed. Accord and satisfaction describes the other situation, where one side has already performed and the other must give something new to be released. (Manual 1.4.3.1)"
+ },
+ {
+  "id": "CONT1.4-7",
+  "question_text": "A surveyor inspects a house for a client and delivers his report. The agreed fee of £800 is then due. The client says that she did not find the report useful. The surveyor, who wants to avoid an argument, says: 'Forget about the fee, you owe me nothing.' The client does not dispute that the work was properly done, offers nothing in return and does not act on what he said. A month later the surveyor changes his mind and asks for the £800. Can he recover it?",
+  "options": [
+   "Yes, because the client gave nothing in return for the release.",
+   "No, because the surveyor is prevented by promissory estoppel from claiming the fee.",
+   "Yes, because a release must always be made by deed.",
+   "No, because the contract was discharged by mutual agreement.",
+   "No, because the surveyor waived the debt when he told her to forget it."
+  ],
+  "correct_index": 0,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.4",
+  "chapter": "CONT1.4",
+  "explanation": "The surveyor had fully performed and only the client still had something to do. This is unilateral discharge, so the client must give fresh consideration (satisfaction) unless the release is by deed. She gave none. The option that says a release must always be by deed goes too far, because consideration would also have been enough. There is no estoppel, because she did not rely on the promise. Ask who still had obligations left: if both did, the mutual release is its own consideration. (Manual 1.4.3.2)"
+ },
+ {
+  "id": "CONT1.4-8",
+  "question_text": "A joiner agrees to build and fit a wooden staircase for a lump sum of £7,000, payable on completion. He finishes on time. The staircase is safe and in daily use, but two of the handrail posts are the wrong shape and one step has a visible scratch. It would cost £250 to put these things right. The homeowner refuses to pay anything and says that the work does not match the contract exactly. What can the joiner recover?",
+  "options": [
+   "Nothing, until he has replaced the posts and repaired the step.",
+   "£7,000, because the staircase is in daily use.",
+   "A reasonable sum for his work, because the homeowner has accepted partial performance.",
+   "Nothing, because performance of a lump sum contract must be precise and complete.",
+   "£6,750, because he has substantially performed the contract."
+  ],
+  "correct_index": 4,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.4",
+  "chapter": "CONT1.4",
+  "explanation": "A lump sum contract is normally an entire obligation, so nothing is due until performance is complete. Substantial performance is the exception: where the defects are minor, the price is payable less the cost of putting them right. £250 on a £7,000 job is minor. If the work had been so poor that it had to be removed and done again, it would be partial performance only, and the joiner would recover nothing unless the homeowner freely accepted it. (Manual 1.4.2.3)"
+ },
+ {
+  "id": "CONT1.5-1",
+  "question_text": "A production company signs a well-known actor for the leading role in a new play. It then spends £70,000 on a theatre, costumes and advertising. Two weeks before the opening night the actor withdraws in breach of contract. No suitable replacement can be found and the play is cancelled. The play had never been performed before and nobody can say how many tickets would have been sold. On what basis is the court most likely to assess the company's damages?",
+  "options": [
+   "Restitution, because the actor has been unjustly enriched.",
+   "Expectation loss, because that is the usual measure of contract damages.",
+   "Cost of cure, because the company lost its leading actor.",
+   "Reliance interest, because the profit cannot be calculated.",
+   "Loss of a chance, because the play might have been a success."
+  ],
+  "correct_index": 3,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.5",
+  "chapter": "CONT1.5",
+  "explanation": "Contract damages normally aim to put the claimant in the position it would have been in if the contract had been performed (expectation). Here nobody can say what the profit would have been. The court can compensate the company for the money it spent in reliance on the contract and has now wasted. Restitution is about returning a benefit that the defendant received, and the actor received none of the £70,000. (Manual 1.5.2.4)"
+ },
+ {
+  "id": "CONT1.5-2",
+  "question_text": "A homeowner agrees to pay £12,000 for a new kitchen and pays a deposit of £3,000. The fitter never orders any units, does not turn up on the agreed date and says that he will not do the work. The homeowner accepts this as ending the contract. Another fitter then supplies and fits an identical kitchen for £9,000. The first fitter says that he does not have to return the £3,000, because the homeowner has spent £12,000 in total and has lost nothing. On what basis can the homeowner recover the deposit?",
+  "options": [
+   "Expectation loss, because the replacement kitchen cost less.",
+   "Specific performance, because the fitter refused to carry out the work.",
+   "The homeowner cannot recover it, because he suffered no overall loss.",
+   "Loss of a chance, because the homeowner could have had a better kitchen.",
+   "Restitution, because the fitter would otherwise keep a benefit for which he gave nothing."
+  ],
+  "correct_index": 4,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.5",
+  "chapter": "CONT1.5",
+  "explanation": "The contract has been discharged by the fitter's breach, and he is holding £3,000 without having done anything for it. Restitution makes him give back that benefit. It looks at what the defendant received, not at what the claimant lost, so it does not matter that the homeowner spent no more than he expected. Expectation loss would not help him for the same reason: he has an identical kitchen for the £12,000 he agreed to pay. (Manual 1.5.4)"
+ },
+ {
+  "id": "CONT1.5-3",
+  "question_text": "A bakery buys a new oven, to be delivered on 1 March. A week after the contract is signed, the bakery tells the supplier that it has just won an exceptionally profitable contract to supply a film crew during March. The oven arrives on 29 March, in breach of contract. The bakery could not hire another oven. It lost £4,000 of its ordinary trading profits and £15,000 on the film contract. What can the bakery recover?",
+  "options": [
+   "£4,000 and a reasonable part of the profit on the film contract.",
+   "£19,000, because the supplier knew of the film contract before the delivery date.",
+   "£19,000, because both losses were caused by the late delivery.",
+   "Nothing, because loss of profit is too remote.",
+   "£4,000 only, because the supplier did not know of the film contract when it agreed to supply the oven."
+  ],
+  "correct_index": 4,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.5",
+  "chapter": "CONT1.5",
+  "explanation": "Ordinary business profits are a normal loss: they follow naturally from late delivery of equipment that a business needs. Unusually high profits are an abnormal loss. They can be recovered only if both parties had them in contemplation when they made the contract. The bakery told the supplier a week too late. If the supplier had been told before signing, the £15,000 could have been recovered. In remoteness questions, find out what was known and check the date. (Manual 1.5.2.1)"
+ },
+ {
+  "id": "CONT1.5-4",
+  "question_text": "A homeowner pays a contractor £30,000 to build a garden swimming pool that is 2.3 metres deep at the deep end. When it is finished, the deep end is 2.1 metres. The pool is safe for diving, and the house is worth exactly the same as it would have been with the deeper pool. The only way to correct the depth is to demolish the pool and build a new one for £28,000. The homeowner claims £28,000. Will the court award that sum?",
+  "options": [
+   "No, because the contractor substantially performed and is not in breach.",
+   "Yes, because he is entitled to exactly what he contracted for.",
+   "No, because the cost would be out of proportion to the benefit.",
+   "No, because cost of cure applies only to defective goods.",
+   "Yes, if he promises the court that he will rebuild the pool."
+  ],
+  "correct_index": 2,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.5",
+  "chapter": "CONT1.5",
+  "explanation": "Cost of cure is recoverable only where it is reasonable. Spending £28,000 for an extra 20 centimetres, when the pool is safe and the value of the house is unaffected, is not. The contractor is still in breach, so the option about substantial performance is wrong: that doctrine lets him claim the price, less compensation. The homeowner might receive a modest sum for his disappointment, but not the cost of rebuilding. (Manual 1.5.2.3)"
+ },
+ {
+  "id": "CONT1.5-5",
+  "question_text": "A contract for the refurbishment of a hotel says that the builder will pay £2,000 for each day that completion is late. The parties agreed that figure after looking at the hotel's usual daily income of about £2,100. The builder finishes ten days late. It is an unusually quiet month, and the hotel's real loss is only £900 a day. The builder says that it should pay no more than the real loss. How much can the hotel recover for the delay?",
+  "options": [
+   "£9,000, because damages can never be more than the actual loss.",
+   "£20,000, because a sum fixed by the contract is always payable.",
+   "£9,000, because the clause is a penalty and the court will reduce it.",
+   "£20,000, because the daily sum was proportionate to the hotel's legitimate interest.",
+   "Nothing, because the clause is a penalty and so no damages are payable."
+  ],
+  "correct_index": 3,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.5",
+  "chapter": "CONT1.5",
+  "explanation": "A clause that fixes the sum payable on breach is enforceable if that sum is proportionate to a legitimate interest of the innocent party, for example because it was a genuine estimate of the likely loss. This one was. It then fixes the damages, even if the real loss turns out to be lower. It is not true that such clauses are always enforceable: a sum out of all proportion is a penalty. Even then the claimant can still claim ordinary damages for the real loss. (Manual 1.5.2.10)"
+ },
+ {
+  "id": "CONT1.5-6",
+  "question_text": "A designer has a one-year fixed-term contract at £4,000 a month. After four months the company dismisses her in breach of contract. She looks for work straight away. Two months after the dismissal she is offered a similar permanent job nearby, at the same salary and starting at once. She turns it down because she would like a rest. She does no other work and claims eight months' salary. Which of the following best describes what she can recover?",
+  "options": [
+   "Eight months' salary, because the company broke the contract.",
+   "Two months' salary, because that is a reasonable notice period.",
+   "Eight months' salary, unless she earns money from another job.",
+   "Two months' salary, because she could have avoided the later loss by taking the job.",
+   "Nothing, because she failed to mitigate her loss."
+  ],
+  "correct_index": 3,
+  "subject": "Contract Law",
+  "paper": "FLK1",
+  "source": "Generated CONT1.5",
+  "chapter": "CONT1.5",
+  "explanation": "A claimant cannot recover losses that she could have avoided by taking reasonable steps. She looked for work, so the first two months were a real and unavoidable loss. From the moment she refused a similar job at the same pay, the loss was avoidable. Failing to mitigate reduces the damages and does not cancel the claim. It is for the company to prove that she did not act reasonably. (Manual 1.5.2.9)"
  }
 ]
