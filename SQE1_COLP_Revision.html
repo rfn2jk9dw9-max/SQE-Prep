@@ -1056,6 +1056,13 @@ function renderWeakPanel() {
       })();
 }
 
+// Hand-fixed revisit days (Ghita, 1 Jan 2027: TRUS6.4 before TRUS6.1, after the
+// trustee and fiduciary errors in that day's sets). A pinned chapter takes its
+// day and is held off the other days until then. A pin whose date has passed,
+// or whose chapter was revisited since it was set, no longer has any effect.
+const REVISIT_PINS = { '2027-01-07': 'TRUS6.4', '2027-01-11': 'TRUS6.1' };
+const PINS_SET = '2027-01-01';
+
 function buildSecondPass(assignment, doneSet) {
   // Session 2 of each day, from today through to the FLK2 exam. Every module
   // that has already had its first pass becomes eligible again SECOND_PASS_GAP
@@ -1107,12 +1114,18 @@ function buildSecondPass(assignment, doneSet) {
   });
   const weakPriority = c => (weakness[c] ? weakness[c].score : 0) / (1 + (finalVisits[c] || 0));
   const weakSet = new Set(weakSpotList().map(m => m.code));
+  const pins = {};
+  Object.entries(REVISIT_PINS).forEach(([d, c]) => {
+    if (days.includes(d) && !(lastRevisit(c) >= PINS_SET)) pins[d] = c;
+  });
   for (const day of days) {
     // After FLK1 is sat, FLK1 material is finished — that week belongs to FLK2
     // and to ethics, which is examined in both papers.
     const flk2Only = day > FLK1_EXAM;
 
     const eligible = Object.keys(lastSeen).filter(code => {
+      if (pins[day]) return code === pins[day];
+      if (Object.keys(pins).some(d => d > day && pins[d] === code)) return false;
       if (flk2Only && paperOf(code) === 'FLK1') return false;
       // Nothing can be revised before COLP has taught it. Without this check a
       // module with no first-pass slot counted as "never revised" and was
